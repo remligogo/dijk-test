@@ -1,14 +1,22 @@
 # Instellingen voor het beheerscherm Pages CMS (app.pagescms.org).
-# Dit bestand bepaalt wat vrijwilligers kunnen aanpassen. Alles wat hier
-# niet in staat, kunnen zij niet wijzigen.
+# Wat hier niet in staat, kunnen vrijwilligers niet wijzigen.
+# Het menu zit bewust NIET in het beheerscherm: dat past alleen de beheerder aan in index.html.
 
-# Waar foto's worden bewaard en onder welk adres de site ze toont.
 media:
-  input: assets/nieuws
-  output: /assets/nieuws
-  extensions: [jpg, jpeg, png, webp]
-  rename: safe
-  maxsize: 2MB
+  - name: nieuws
+    label: Foto's bij nieuws
+    input: assets/nieuws
+    output: /assets/nieuws
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 2MB
+  - name: paginas
+    label: Foto's bij pagina's
+    input: assets/paginas
+    output: /assets/paginas
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 2MB
 
 content:
   - name: nieuws
@@ -42,3 +50,23 @@ content:
       - name: afbeelding
         label: Foto (niet verplicht)
         type: image
+        options:
+          media: nieuws
+
+  - name: paginas
+    label: Pagina's
+    type: collection
+    path: content/paginas
+    filename: "{primary}.md"
+    view:
+      primary: title
+    fields:
+      - name: title
+        label: Titel van de pagina
+        type: string
+        required: true
+      - name: body
+        label: Tekst
+        type: rich-text
+        options:
+          media: paginas

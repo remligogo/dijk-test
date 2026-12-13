@@ -2,25 +2,22 @@
   {
     "datum": "2026-12-12",
     "label": "Nieuws",
-    "titel": "Nu als rerere",
-    "tekst": "Rerererere"
+    "titel": "Winterstop en kerstagenda (voorbeeld)",
+    "tekst": "Alle data rond de winterstop op een rij, met de laatste en eerste trainingsdag.",
+    "afbeelding": ""
   },
   {
     "datum": "2026-12-08",
     "label": "Actie",
     "titel": "Clubactiviteit (voorbeeld)",
-    "tekst": "Ruimte voor een bericht over een clubactiviteit."
+    "tekst": "Ruimte voor een bericht over een clubactiviteit.",
+    "afbeelding": ""
   },
   {
     "datum": "2026-12-01",
     "label": "Club",
     "titel": "Nieuwe sponsor (voorbeeld)",
-    "tekst": "We zijn blij met onze nieuwe bordsponsor. Lees hoe het partnerschap is ontstaan."
-  },
-  {
-    "datum": "2026-12-13",
-    "label": "Nieuws",
-    "titel": "Nog een poging",
-    "tekst": "Bijna daar!!"
+    "tekst": "We zijn blij met onze nieuwe bordsponsor. Lees hoe het partnerschap is ontstaan.",
+    "afbeelding": ""
   }
 ]
