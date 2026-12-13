@@ -5,7 +5,7 @@ Hieronder staat de contributie per seizoen. Dit is een **voorbeeldtekst** om het
 
 ## Tarieven (voorbeeld)
 
-- Jeugd t/m 12 jaar: bedrag volgt
+- Jeugd t/m 12 jaar: €300
 - Jeugd 13 t/m 18 jaar: bedrag volgt
 - Senioren: bedrag volgt
 
