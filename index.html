@@ -1,124 +1,385 @@
-<!DOCTYPE html>
-<html lang="nl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ASV De Dijk | Voetbalclub Amsterdam-Noord</title>
-  <meta name="description" content="Voorbeeldsite voor een amateurvoetbalclub: nieuws, wedstrijden, sponsors en lid worden.">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+/* ============================================================
+   STIJLBLAD voor de voorbeeldsite van ASV De Dijk
+   Alle kleuren staan bovenaan. Pas ze aan en de hele site verandert mee.
+   ============================================================ */
 
-  <!-- ===== KOP / MENU ===== -->
-  <header class="kop" id="kop">
-    <div class="kop-binnen">
-      <nav aria-label="Hoofdmenu" class="menu" id="menu"><ul class="nav-list"><li class="nav-dropdown"><button aria-controls="nav-sub-0" aria-expanded="false" class="nav-trigger" type="button">Wedstrijden<span aria-hidden="true" class="nav-arrow"></span></button><div class="nav-sub" hidden="" id="nav-sub-0"><div class="nav-group"><ul><li><a href="#volgende-wedstrijd">Programma</a></li><li><a href="onderwerp.html?item=0">Afgelastingen</a></li><li><a href="#wedstrijden">Uitslagen</a></li><li><a href="https://www.asvdedijk.nl/1388/trainingsschema-2026-2027/">Trainingsschema 2026/2027</a></li><li><a href="onderwerp.html?item=29">Toernooiagenda</a></li><li><a href="onderwerp.html?item=3">Voetbalkampen</a></li><li><a href="onderwerp.html?item=30">Jaar Agenda</a></li></ul></div></div></li><li class="nav-dropdown"><button aria-controls="nav-sub-1" aria-expanded="false" class="nav-trigger" type="button">Leden<span aria-hidden="true" class="nav-arrow"></span></button><div class="nav-sub" hidden="" id="nav-sub-1"><div class="nav-group"><ul><li><a href="onderwerp.html?item=31">Proeftrainingen formulier</a></li><li><a href="#lid-in-3-stappen">Hoe inschrijven?</a></li><li><a href="pagina.html?p=contributie">Contributie</a></li><li><a href="onderwerp.html?item=34">Stadspas</a></li><li><a href="#clubkleding">Kleding</a></li><li><a href="onderwerp.html?item=36">Uitschrijven/overschrijven</a></li></ul></div></div></li><li class="nav-dropdown"><button aria-controls="nav-sub-2" aria-expanded="false" class="nav-trigger" type="button">Meiden<span aria-hidden="true" class="nav-arrow"></span></button><div class="nav-sub" hidden="" id="nav-sub-2"><div class="nav-group"><ul><li><a href="onderwerp.html?item=8">Kom kennismaken</a></li><li><a href="onderwerp.html?item=9">Meidenteams (jeugd)</a></li><li><a href="onderwerp.html?item=10">Vrouwen 30+</a></li><li><a href="onderwerp.html?item=11">Meidenhub</a></li><li><a href="onderwerp.html?item=12">Meiden van 't IJ toernooi</a></li></ul></div></div></li><li class="nav-action"><a class="knop knop-rood kop-knop" href="#lid-in-3-stappen">Lid worden</a></li><li class="nav-dropdown"><button aria-controls="nav-sub-3" aria-expanded="false" class="nav-trigger" type="button">Clubinfo<span aria-hidden="true" class="nav-arrow"></span></button><div class="nav-sub" hidden="" id="nav-sub-3"><div class="nav-group"><ul><li><a href="onderwerp.html?item=15">Historie</a></li><li><a href="onderwerp.html?item=37">Missie en Visie</a></li><li><a href="onderwerp.html?item=14">Opleidingsvisie</a></li><li><a href="onderwerp.html?item=38">Sportiviteit en Respect</a></li><li><a href="#sponsors">Sponsors</a></li><li><a href="onderwerp.html?item=19">Het Dijkgilde</a></li></ul></div></div></li><li class="nav-dropdown"><button aria-controls="nav-sub-4" aria-expanded="false" class="nav-trigger" type="button">Overig<span aria-hidden="true" class="nav-arrow"></span></button><div class="nav-sub" hidden="" id="nav-sub-4"><div class="nav-group"><ul><li><a href="onderwerp.html?item=40">Inschrijven voor de nieuwsbrief</a></li><li><a href="onderwerp.html?item=41">Formulieren</a></li><li><a href="onderwerp.html?item=4">Veldindeling</a></li><li><a href="https://www.asvdedijk.nl/965/protocol-scouts/">Protocol scouts</a></li><li><a href="onderwerp.html?item=42">Documenten</a></li><li><a href="onderwerp.html?item=21">Gedragscodes</a></li><li><a href="pagina.html?p=vertrouwenspersoon">Vertrouwenspersoon</a></li></ul></div></div></li></ul></nav>
-      <a class="logo" href="index.html" aria-label="ASV De Dijk homepage"><img class="clublogo" src="assets/clublogo.png" alt="ASV De Dijk 1921"></a>
-      <button class="menu-knop" id="menu-knop" aria-controls="menu" aria-label="Menu openen" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+:root {
+  --kleur-hoofd: #e4002b;      /* rood */
+  --kleur-donker: #10069f;     /* blauw */
+  --kleur-tekst: #1b1b2a;
+  --kleur-grijs: #5b5b6b;
+  --kleur-licht: #f4f5fa;
+  --kleur-lijn: #dcdde8;
+  --rand: 14px;
+  --breedte: 1120px;
+  --lettertype: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
 
-  </header>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body {
+  margin: 0;
+  font-family: var(--lettertype);
+  color: var(--kleur-tekst);
+  line-height: 1.6;
+  background: #fff;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3 { line-height: 1.15; margin: 0; }
+p { margin: 0 0 1em; }
 
-  <main id="hoofdinhoud">
+.binnen { max-width: var(--breedte); margin: 0 auto; padding: 0 24px; }
+.midden { text-align: center; }
+.klein { font-size: .85rem; opacity: .8; }
+.wit { color: #fff; }
 
-    <!-- ===== HERO ===== -->
-    <section class="sectie club-intro" id="waarden" aria-labelledby="club-intro-titel">
-      <div class="binnen">
-      <div class="intro"><div><h1 id="club-intro-titel">WIJ ZIJN<br>DE DIJK</h1></div><p>ASV De Dijk is een voetbalvereniging in Amsterdam-Noord.<br>Van jeugd tot senioren: samen maken we de club.</p></div>
-      </div>
-    </section>
-    <section class="sectie waarden" id="clubwaarden" aria-label="Clubwaarden">
-      <div class="binnen">
-      <div class="waarden-rij"><article class="waarde"><span class="waarde-icoon" aria-hidden="true"><img src="assets/icoon-plezier.png" alt=""></span><h3>Plezier</h3><p>Samen genieten van voetbal.</p></article><article class="waarde"><span class="waarde-icoon" aria-hidden="true"><img src="assets/icoon-sportiviteit.png" alt=""></span><h3>Sportiviteit</h3><p>Respect voor elkaar en het spel.</p></article><article class="waarde"><span class="waarde-icoon" aria-hidden="true"><img src="assets/icoon-ontwikkeling.png" alt=""></span><h3>Ontwikkeling</h3><p>Ruimte om te groeien.</p></article><article class="waarde"><span class="waarde-icoon" aria-hidden="true"><img src="assets/icoon-verbinding.png" alt=""></span><h3>Verbinding</h3><p>Samen een vereniging vormen.</p></article><article class="waarde"><span class="waarde-icoon" aria-hidden="true"><img src="assets/icoon-prestatie.png" alt=""></span><h3>Prestatie</h3><p>Het beste uit jezelf halen.</p></article></div></div></section>
-    <section class="sectie" id="lid-in-3-stappen" aria-labelledby="stappen-titel">
-      <div class="binnen">
-        <h2 class="sectie-titel" id="stappen-titel">Lid in 3 stappen</h2>
-        <p class="stappen-intro">Wil je voetballen bij ASV De Dijk? Zo ziet een aanmelding eruit.</p>
-        <ol class="stappen-rij">
-          <li class="stap"><span class="stap-nummer" aria-hidden="true">01</span><h3>Kies je lidmaatschap</h3><p>Kies de categorie die bij jou of je kind past.</p></li>
-          <li class="stap"><span class="stap-nummer" aria-hidden="true">02</span><h3>Vul je gegevens in</h3><p>Vul je persoonlijke gegevens in. Voor jeugdleden doet een ouder of verzorger dit.</p></li>
-          <li class="stap"><span class="stap-nummer" aria-hidden="true">03</span><h3>Rond je aanmelding af</h3><p>Controleer je gegevens en volg de instructies voor de contributie en bevestiging.</p></li>
-        </ol>
-        <a class="knop knop-rood" href="#lid-worden">Meer over lid worden</a>
-      </div>
-    </section>
+/* ---------- Knoppen ---------- */
+.knop {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: transform .15s, background .15s;
+}
+.knop:hover { transform: translateY(-2px); }
+.knop-rood { background: var(--kleur-hoofd); color: #fff; }
+.knop-rand { border-color: #fff; color: #fff; }
+.knop-wit { background: #fff; color: var(--kleur-donker); }
 
-    
-    <!-- ===== NIEUWS ===== -->
-    <section class="sectie sectie-licht" id="nieuws">
-      <div class="binnen">
-        <div class="sectie-kop">
-          <h2 class="sectie-titel">Nieuws</h2>
-          <a class="link-pijl" href="#nieuws">Meer nieuws</a>
-        </div>
-        <div class="kaarten" id="nieuws-lijst"></div>
-      </div>
-    </section>
+/* ---------- Kop en menu ---------- */
+.kop {
+  position: sticky; top: 0; z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid var(--kleur-lijn);
+}
+.kop-binnen {
+  max-width: var(--breedte); margin: 0 auto; padding: 10px 24px;
+  display: flex; align-items: center; gap: 24px;
+}
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; }
+.logo-cirkel {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--kleur-donker); color: #fff;
+  display: grid; place-items: center; font-size: .95rem;
+  border: 3px solid var(--kleur-hoofd);
+}
+.menu { display: flex; gap: 22px; margin-left: auto; }
+.menu a { text-decoration: none; font-weight: 600; color: var(--kleur-grijs); }
+.menu a:hover { color: var(--kleur-hoofd); }
+.kop-knop { padding: 9px 20px; }
+.menu-knop { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
+.menu-knop span { display: block; width: 24px; height: 3px; background: var(--kleur-tekst); margin: 4px 0; }
 
-    <section class="clubshop" id="clubkleding"><div class="binnen shop-inner"><div><span class="eyebrow">Clubkleding</span><h2>IN DE KLEUREN<br>VAN DE DIJK</h2><p>Ruimte voor de officiële clubshop.</p></div><div class="kit"><img src="assets/tenue.png" alt="Officieel tenue van ASV De Dijk, voor- en achterkant"></div></div></section>
-    <!-- ===== WEDSTRIJDEN ===== -->
-    <section class="sectie" id="wedstrijden">
-      <div class="binnen">
-        <h2 class="sectie-titel">Wedstrijduitslagen</h2>
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 560px;
+  display: flex; align-items: center;
+  background:
+    linear-gradient(100deg, rgba(16,6,159,.92) 0%, rgba(16,6,159,.6) 55%, rgba(228,0,43,.45) 100%),
+    repeating-linear-gradient(90deg, #1a8a3a 0 70px, #1f9a43 70px 140px);
+  color: #fff;
+}
+.hero-inhoud { max-width: var(--breedte); margin: 0 auto; padding: 60px 24px; width: 100%; }
+.hero-klein { text-transform: uppercase; letter-spacing: .14em; font-weight: 700; font-size: .85rem; }
+.hero h1 { font-size: clamp(2.6rem, 7vw, 5rem); text-transform: uppercase; margin: 8px 0 18px; }
+.hero-tekst { font-size: 1.2rem; max-width: 520px; }
+.hero-knoppen { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 24px; }
 
-        <div class="uitslagen" id="uitslagen-lijst"></div>
-        <h3 class="sub-titel">Volgende wedstrijd</h3><div class="volgende" id="volgende-wedstrijd"></div>
-        <p class="data-melding" id="data-melding"></p>
-      </div>
-    </section>
+/* ---------- Secties ---------- */
+.sectie { padding: 72px 0; }
+.sectie-licht { background: var(--kleur-licht); }
+.sectie-titel { font-size: clamp(1.8rem, 4vw, 2.6rem); text-transform: uppercase; margin-bottom: 28px; }
+.sectie-kop { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.link-pijl { font-weight: 700; color: var(--kleur-hoofd); text-decoration: none; }
+.link-pijl::after { content: " →"; }
+.sub-titel { font-size: 1.3rem; margin: 40px 0 16px; }
 
-    <!-- ===== KALENDER ===== -->
-    <section class="sectie kalender" id="kalender">
-      <div class="binnen kalender-binnen">
-        <div>
-          <h2 class="sectie-titel wit">Kalender</h2>
-          <p class="wit">Bekijk aankomende wedstrijden, trainingen en evenementen op één plek.</p>
-          <a class="knop knop-wit" href="#kalender">Bekijk de kalender</a>
-        </div>
-        <ul class="agenda" id="agenda-lijst"></ul>
-      </div>
-    </section>
+/* ---------- Waarden ---------- */
+.waarden-rij { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.waarde { padding: 24px; border: 1px solid var(--kleur-lijn); border-radius: var(--rand); }
+.waarde-icoon {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--kleur-hoofd); color: #fff;
+  display: grid; place-items: center; font-weight: 800; margin-bottom: 12px;
+}
+.waarde h3 { margin-bottom: 8px; }
+.waarde p { color: var(--kleur-grijs); margin: 0; }
 
-<!-- ===== LID WORDEN ===== -->
-    <section class="sectie lid-worden" id="lid-worden">
-      <div class="binnen">
-        <h2 class="sectie-titel wit">Sluit je aan</h2>
-        <div class="aansluit-rij">
-          <a class="aansluit" href="#lid-worden"><span>Spelers</span></a>
-          <a class="aansluit" href="#lid-worden"><span>Trainers</span></a>
-          <a class="aansluit" href="#lid-worden"><span>Vrijwilligers</span></a>
-          <a class="aansluit" href="#lid-worden"><span>Scheidsrechters</span></a>
-        </div>
-        <p class="wit midden">Word deel van onze gemeenschap. Speler, supporter of vrijwilliger: iedereen is welkom.</p>
-        <p class="midden"><a class="knop knop-wit" href="#lid-worden">Word nu lid</a></p>
-        <p class="midden klein wit">Later koppelen we deze knop aan het officiële aanmeldformulier van de KNVB.</p>
-      </div>
-    </section>
+/* ---------- Nieuwskaarten ---------- */
+.kaarten { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.kaart { background: #fff; border-radius: var(--rand); overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.07); text-decoration: none; display: flex; flex-direction: column; transition: transform .15s; }
+.kaart:hover { transform: translateY(-4px); }
+.kaart-beeld { height: 170px; background: linear-gradient(135deg, var(--kleur-donker), var(--kleur-hoofd)); }
+.kaart-beeld.b2 { background: linear-gradient(135deg, #1a8a3a, #0d5a24); }
+.kaart-beeld.b3 { background: linear-gradient(135deg, #ff9d2e, var(--kleur-hoofd)); }
+.kaart-tekst { padding: 18px 20px 22px; }
+.label { display: inline-block; font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--kleur-hoofd); margin-bottom: 6px; }
+.kaart h3 { font-size: 1.15rem; margin-bottom: 8px; }
+.kaart p { color: var(--kleur-grijs); margin: 0; font-size: .95rem; }
 
-    <section class="sponsor-band binnen" id="sponsors"><div class="sponsors" id="sponsor-onder"></div></section>
-  </main>
+/* ---------- Wedstrijden ---------- */
+.volgende {
+  background: var(--kleur-donker); color: #fff; border-radius: var(--rand);
+  padding: 28px; display: grid; grid-template-columns: 1fr auto 1fr; gap: 20px; align-items: center; text-align: center;
+}
+.volgende .ploeg { font-size: 1.3rem; font-weight: 800; }
+.volgende .midden-blok { font-size: .95rem; }
+.volgende .midden-blok strong { display: block; font-size: 1.8rem; }
+.uitslagen { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.uitslag {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px;
+  padding: 14px 18px; border: 1px solid var(--kleur-lijn); border-radius: var(--rand);
+}
+.uitslag .thuis { text-align: right; font-weight: 700; }
+.uitslag .uit { font-weight: 700; }
+.uitslag .stand {
+  background: var(--kleur-hoofd); color: #fff; font-weight: 800;
+  padding: 6px 14px; border-radius: 8px; min-width: 64px; text-align: center;
+}
+.data-melding { color: var(--kleur-grijs); font-size: .85rem; margin-top: 18px; }
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="voet" id="contact">
-    <div class="binnen voet-rij">
-      <div>
-        <strong>ASV De Dijk</strong>
-        <p>Contactgegevens volgen</p>
-      </div>
-      <div>
-        <strong>Snelle links</strong>
-        <p><a href="#nieuws">Nieuws</a><br><a href="#wedstrijden">Wedstrijden</a><br><a href="#lid-worden">Lid worden</a></p>
-      </div>
-      <div>
-        <strong>Informatie</strong>
-        <p><a href="#">Privacyverklaring</a><br><a href="#">Contact</a></p>
-      </div>
-    </div>
-    <p class="voet-onder">ASV De Dijk · Ontwerpconcept — voorbeeldgegevens</p>
-  </footer>
+/* ---------- Kalender ---------- */
+.kalender { background: linear-gradient(120deg, var(--kleur-donker), #2a1fc7); }
+.kalender-binnen { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.agenda { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.agenda li { background: rgba(255,255,255,.12); color: #fff; border-radius: var(--rand); padding: 14px 18px; display: flex; gap: 16px; }
+.agenda .tijd { font-weight: 800; min-width: 56px; }
 
-  <script src="script.js"></script>
-</body>
-</html>
+/* ---------- Sponsors ---------- */
+.sponsors { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.sponsor {
+  border: 1px dashed var(--kleur-lijn); border-radius: var(--rand);
+  height: 90px; display: grid; place-items: center; color: var(--kleur-grijs); font-weight: 700; text-align: center; padding: 8px;
+}
+
+/* ---------- Lid worden ---------- */
+.lid-worden { background: var(--kleur-hoofd); }
+.aansluit-rij { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 28px; }
+.aansluit {
+  background: rgba(0,0,0,.18); border-radius: var(--rand); height: 150px;
+  display: flex; align-items: flex-end; padding: 18px; color: #fff; font-weight: 800; font-size: 1.2rem; text-decoration: none; transition: background .15s;
+}
+.aansluit:hover { background: rgba(0,0,0,.32); }
+
+/* ---------- Footer ---------- */
+.voet { background: #14142a; color: #cfd0e6; padding: 48px 0 0; }
+.voet-rij { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.voet strong { color: #fff; }
+.voet a { text-decoration: none; }
+.voet a:hover { color: #fff; text-decoration: underline; }
+.voet-onder { text-align: center; padding: 24px; margin: 32px 0 0; border-top: 1px solid rgba(255,255,255,.12); font-size: .85rem; }
+
+/* ---------- Mobiel ---------- */
+@media (max-width: 900px) {
+  .waarden-rij, .aansluit-rij { grid-template-columns: repeat(2, 1fr); }
+  .kaarten { grid-template-columns: 1fr; }
+  .uitslagen { grid-template-columns: 1fr; }
+  .kalender-binnen { grid-template-columns: 1fr; }
+  .sponsors { grid-template-columns: repeat(2, 1fr); }
+  .volgende { grid-template-columns: 1fr; }
+  .voet-rij { grid-template-columns: 1fr; }
+  .menu-knop { display: block; margin-left: auto; }
+  .kop-knop { display: none; }
+  .menu {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; background: #fff; padding: 16px 24px; border-bottom: 1px solid var(--kleur-lijn);
+  }
+  .menu.open { display: flex; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .knop, .kaart, .aansluit { transition: none; }
+}
+/* Concept 03 — referentiegerichte indeling */
+:root{--kleur-hoofd:#E30128;--kleur-donker:#060E96;--kleur-tekst:#111;--kleur-grijs:#555;--kleur-licht:#f5f5f5;--breedte:1320px;--rand:6px;--lettertype:Arial,Helvetica,sans-serif}
+body{line-height:1.5}.kop{background:white;border:0}.kop-binnen{height:92px;gap:32px}.logo-cirkel{background:#eee;color:#555;border:1px dashed #bbb;font-size:10px;width:62px;height:62px;border-radius:4px}.logo-tekst{font-size:20px;color:var(--kleur-donker)}.menu a{color:#111}.knop{border-radius:4px}.hero{min-height:clamp(280px,43vw,660px);background:#d9dce1;justify-content:center;position:relative;margin:0 24px;border-radius:8px;overflow:hidden;color:#555}.hero-placeholder{text-align:center;letter-spacing:.1em;font-size:22px;font-weight:bold}.hero-placeholder small{font-size:13px;font-weight:normal;letter-spacing:0}.sponsor-band{padding-top:30px;padding-bottom:30px}.sponsors{display:flex;overflow-x:auto;gap:24px;scroll-snap-type:x mandatory}.sponsor{flex:1 0 150px;border:0;background:#f6f6f6;height:70px;scroll-snap-align:start}.sectie{padding:80px 0}.intro{display:grid;grid-template-columns:1.3fr 1fr;align-items:end;gap:40px;margin-bottom:50px}.intro h1,.shop-inner h2{font-size:clamp(38px,6.4vw,92px);line-height:.95;letter-spacing:-.055em;font-weight:900;color:var(--kleur-donker)}.intro p{font-size:20px;max-width:500px;margin:0}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:12px;display:block;margin-bottom:16px}.waarden-rij{grid-template-columns:repeat(5,1fr);gap:26px}.waarde{border:0;padding:0}.waarde-icoon{width:58px;height:58px;background:transparent;color:var(--kleur-hoofd);font-size:40px;border-radius:0;justify-content:start}.waarde h3{font-size:22px}.sectie-titel{text-transform:none;letter-spacing:-.045em;font-size:clamp(32px,4vw,54px)}.kaarten{gap:20px}.kaart{box-shadow:none;border-radius:6px;background:white}.kaart-beeld,.kaart-beeld.b2,.kaart-beeld.b3{height:auto;aspect-ratio:16/10;background:#dedfe2;display:grid;place-items:center}.kaart-beeld:after{content:'CLUBFOTO';color:#70747b;font-size:11px;letter-spacing:.15em}.kaart h3{font-size:24px;letter-spacing:-.03em}.kaart-tekst{padding:22px}.clubshop{background:var(--kleur-donker);color:white;padding:65px 0}.shop-inner{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:32px}.shop-inner h2{color:white;font-size:clamp(30px,5vw,70px)}.shop-inner p{margin-top:20px}.kit svg{width:100%;max-height:300px}.uitslagen{display:flex;overflow:auto;gap:16px;padding-bottom:12px;scroll-snap-type:x mandatory}.uitslag{flex:1 0 250px;min-height:165px;grid-template-columns:1fr;justify-items:center;gap:7px;scroll-snap-align:start}.uitslag .thuis{text-align:center}.uitslag .stand{background:transparent;color:var(--kleur-donker);font-size:30px}.volgende{background:#f4f4f4;color:#111}.kalender{background:#f4f4f4}.kalender .wit{color:#111}.kalender .knop{background:var(--kleur-donker);color:white}.agenda li{background:white;color:#111}.lid-worden{background:var(--kleur-donker)}.aansluit{background:#ffffff18;height:220px}.voet{background:#111;color:#ddd}.voet-rij{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.hero{margin:0 12px}.kop-binnen{height:75px}.menu{z-index:10}.intro,.shop-inner{grid-template-columns:1fr;gap:20px}.waarden-rij{grid-template-columns:repeat(2,1fr)}.kaarten{grid-template-columns:repeat(2,1fr)}.sectie{padding:48px 0}.aansluit{height:130px}.voet-rij{grid-template-columns:1fr}}@media(max-width:540px){.kaarten{grid-template-columns:1fr}.logo-tekst{font-size:16px}.logo-cirkel{width:48px;height:48px}.intro p{font-size:17px}.sectie-kop{align-items:flex-start}.link-pijl{font-size:13px;white-space:nowrap}}
+/* Concept 04 — gecentreerde referentie-indeling */
+:root{--breedte:1200px;--grid-blauw:url('assets/grid-blauw.png');--grid-rood:url('assets/grid-rood.png')}
+body{background:#fff;text-align:center}.kop{background:white;border-bottom:1px solid #eee}.kop-binnen{position:relative;display:grid;grid-template-columns:150px 1fr 150px;align-items:center;gap:12px;height:112px;max-width:var(--breedte);padding:0 24px}.kop-knop{grid-column:1;grid-row:1;justify-self:start}.menu{grid-column:2;grid-row:1;display:grid;grid-template-columns:1fr 1fr 154px 1fr 1fr;gap:12px;margin:0;align-items:center}.menu a:nth-child(3){grid-column:4}.menu a:nth-child(4){grid-column:5}.logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;justify-content:center}.logo-cirkel{width:128px;height:128px;background:white;border:1px dashed #bbb;border-radius:4px;color:#777;font-size:12px;line-height:1.4;text-align:center}.kop-tools{grid-column:3;grid-row:1;display:flex;align-items:center;justify-content:flex-end;gap:18px}.help-link{text-decoration:none;font-weight:600;white-space:nowrap}.zoek-knop{background:none;border:0;cursor:pointer;padding:6px;display:grid;place-items:center}.zoek-paneel{max-width:var(--breedte);margin:auto;padding:16px 24px;text-align:center;background:white}.zoek-paneel input{padding:10px;border:1px solid #aaa;margin:0 8px;max-width:90%}.zoek-paneel button{padding:10px;background:var(--kleur-donker);color:white;border:0}.zoek-paneel a{display:block;color:var(--kleur-donker)}.hero{max-width:calc(var(--breedte) - 48px);margin:24px auto 0;min-height:0;aspect-ratio: 1150/470}.intro{display:flex;flex-direction:column;align-items:center;gap:24px;margin-bottom:50px}.intro p{max-width:680px}.intro h1{line-height:1}.waarde-icoon{justify-content:center;margin:0 auto 12px}.sectie-kop{position:relative;justify-content:center}.sectie-kop .link-pijl{position:absolute;right:0;top:15px}.kaart-tekst{text-align:center}.clubshop,.lid-worden,.voet{background-color:var(--kleur-donker);background-image:var(--grid-blauw);background-size:1156px 392px;background-position:center top}.lid-worden{background-color:var(--kleur-hoofd);background-image:var(--grid-rood)}.shop-inner{grid-template-columns:1fr 1fr;text-align:center}.kalender-binnen{text-align:center}.kalender-binnen p{max-width:460px;margin:0 auto 20px}.aansluit{justify-content:center;align-items:center}.voet-rij{text-align:center}.voet-onder{background:#0002}.menu-knop{display:none}
+@media(max-width:900px){.kop-binnen{height:88px;display:flex;justify-content:space-between;padding:0 18px}.logo-cirkel{width:84px;height:84px;font-size:10px}.kop-knop{display:inline-block;padding:8px 12px;font-size:13px}.kop-tools{margin-left:auto;gap:8px}.help-link{display:none}.menu-knop{display:block;margin-left:0}.menu{display:none;position:absolute;top:100%;left:0;right:0;background:white;flex-direction:column;padding:20px;gap:14px}.menu.open{display:flex}.hero{margin:12px auto 0;max-width:calc(100% - 24px);aspect-ratio:16/9}.shop-inner{grid-template-columns:1fr}.sectie-kop .link-pijl{position:static}.sectie-kop{flex-wrap:wrap;align-items:center}.sectie-kop .sectie-titel{margin-bottom:0}.sectie-kop{margin-bottom:24px}}
+
+/* Concept 05 — originele clubassets en doorlopend raster */
+:root { --grid-wit:url('assets/grid-wit.png'); --grid-grijs:url('assets/grid-grijs.png'); --grid-zwart:url('assets/grid-zwart.png'); }
+body,.kop,.zoek-paneel,.sectie:not(.lid-worden),.sponsor-band,.kaart,.agenda li,.knop-wit {background-color:#fff;background-image:var(--grid-wit);}
+.sectie-licht,.kalender,.sponsor,.volgende,.hero,.kaart-beeld,.kaart-beeld.b2,.kaart-beeld.b3 {background-color:#f4f4f4;background-image:var(--grid-grijs);}
+.clubshop,.voet,.kalender .knop,.uitslag {background-color:var(--kleur-donker);background-image:var(--grid-blauw);}
+.lid-worden,.knop-rood,.aansluit,.label {background-color:var(--kleur-hoofd);background-image:var(--grid-rood);}
+body,.kop,.zoek-paneel,.sectie,.sponsor-band,.kaart,.agenda li,.knop,.sponsor,.volgende,.hero,.kaart-beeld,.clubshop,.voet,.uitslag,.aansluit,.label {background-size:1156px 392px;background-position:center top;background-repeat:repeat;}
+.aansluit {border:1px solid #ffffff55;}.aansluit:hover {background-image:var(--grid-rood);filter:brightness(.92);}
+.clublogo {display:block;width:auto;height:138px;max-width:145px;object-fit:contain;}
+.kop-binnen {height:132px;}.hero {margin-top:24px;}.kit img {display:block;width:100%;height:auto;object-fit:contain;max-height:560px;margin:0 auto;}
+.voet-onder {background-image:var(--grid-zwart);background-color:#000;color:white;}
+@media(max-width:900px){.kop-binnen{height:88px}.clublogo{height:88px;max-width:80px}.menu{background-color:white;background-image:var(--grid-wit)}.hero{margin-top:12px}}
+
+/* Concept 06 — floating navigation, alternating club colour panels */
+html{scroll-padding-top:145px}
+.kop{top:26px;margin:26px auto 0;width:calc(100% - 48px);max-width:1152px;background:none;border:0;isolation:isolate;}
+.kop-binnen{height:82px;padding:0 40px;position:relative;}
+.kop-binnen::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--grid-wit) center top / 1156px 392px repeat;mask-image:linear-gradient(to right,transparent 0%,#000b 5%,#000 15%,#000 85%,#000b 95%,transparent 100%);border-radius:8px;}
+.kop-binnen{filter:drop-shadow(0 7px 12px #00000012);}
+.clublogo{height:142px;max-width:130px;filter:drop-shadow(0 3px 4px #0002)}
+.hero{margin-top:42px;}
+.zoek-paneel{position:absolute;top:calc(100% + 35px);left:0;right:0;box-shadow:0 8px 24px #0002;}
+main>.sectie,main>.clubshop,main>.sponsor-band,.voet{max-width:1152px;width:calc(100% - 48px);margin:0 auto;}
+main>.hero{margin-bottom:0;width:calc(100% - 48px);}
+main>.sponsor-band{padding:30px 24px;background-color:#fff;background-image:var(--grid-wit);}
+main>.sectie.waarden{background-color:var(--kleur-donker);background-image:var(--grid-blauw);color:#fff;}
+.waarden .intro h1,.waarden .waarde p,.waarden .waarde-icoon{color:#fff;}
+.waarden .waarde{padding:18px 10px;background:#ffffff0b;border:1px solid #ffffff30;}
+main>#nieuws{background-color:var(--kleur-hoofd);background-image:var(--grid-rood);color:#fff;}
+#nieuws .link-pijl{color:white;}
+#nieuws .kaart{color:#111;}
+.label{color:#fff;padding:3px 7px;border-radius:3px;}
+main>.clubshop{background-color:var(--kleur-donker);background-image:var(--grid-blauw);}
+main>#wedstrijden{background-color:#fff;background-image:var(--grid-wit);color:#111;}
+.uitslag{color:white;border-color:#ffffff30;}
+.uitslag:nth-child(even){background-color:var(--kleur-hoofd);background-image:var(--grid-rood);}
+.uitslag .stand{color:white;}
+main>.kalender{background-color:var(--kleur-donker);background-image:var(--grid-blauw);color:white;}
+.kalender .wit{color:white;}
+.kalender .knop{background-color:white;background-image:var(--grid-wit);color:var(--kleur-donker);}
+.agenda li:nth-child(even){background-color:var(--kleur-hoofd);background-image:var(--grid-rood);color:white;}
+main>.lid-worden{background-color:var(--kleur-hoofd);background-image:var(--grid-rood);}
+.aansluit:nth-child(odd){background-color:var(--kleur-donker);background-image:var(--grid-blauw);}
+.aansluit:nth-child(even){background-color:#000;background-image:var(--grid-zwart);}
+.aansluit:hover{filter:brightness(.85);}
+.voet{background-color:var(--kleur-donker);background-image:var(--grid-blauw);}
+@media(max-width:900px){.kop{top:18px;margin-top:18px;width:calc(100% - 24px)}.kop-binnen{height:66px;padding:0 18px}.clublogo{height:98px;max-width:88px}.hero{margin-top:30px}main>.sectie,main>.clubshop,main>.sponsor-band,.voet,main>.hero{width:calc(100% - 24px)}.menu{top:calc(100% + 20px);box-shadow:0 8px 16px #0002}.zoek-paneel{top:calc(100% + 22px)}}
+@media(max-width:380px){.kop-binnen{padding:0 10px}.kop-knop{font-size:11px;padding:7px}.kop-tools{gap:0}.clublogo{height:88px;max-width:76px}}
+
+/* Concept 07 — blauwe bovenrand en zelfstandige kalender */
+body{position:relative;isolation:isolate;display:flow-root;}
+body::before{content:"";position:absolute;z-index:-1;top:0;left:0;right:0;height:clamp(210px,30vw,420px);background:var(--kleur-donker) var(--grid-blauw) center top / 1156px 392px repeat;pointer-events:none;}
+main>#kalender{background:#000 var(--grid-zwart) center top / 1156px 392px repeat;color:#fff;}
+#kalender .agenda li{background:var(--kleur-donker) var(--grid-blauw) center top / 1156px 392px repeat;color:#fff;border:1px solid #ffffff35;}
+#kalender .agenda li:nth-child(even){background:var(--kleur-hoofd) var(--grid-rood) center top / 1156px 392px repeat;}
+
+/* Concept 08 — één doorlopend raster, verankerd aan de pagina. */
+body::before,.kop-binnen::before{background-position:var(--grid-x,0px) var(--grid-y,0px);background-size:1070px 378px;}
+.grid-doorlopend{background-position:var(--grid-x,0px) var(--grid-y,0px)!important;background-size:1070px 378px!important;background-repeat:repeat!important;}
+:root{--grid-blauw:url('assets/grid-blauw-tegel.png');--grid-rood:url('assets/grid-rood-tegel.png');--grid-wit:url('assets/grid-wit-tegel.png');--grid-grijs:url('assets/grid-grijs-tegel.png');--grid-zwart:url('assets/grid-zwart-tegel.png');}
+main>#lid-in-3-stappen{background-color:white;background-image:var(--grid-wit);color:#111;text-align:center;}
+.stappen-intro{max-width:620px;margin:0 auto 34px;}
+.stappen-rij{list-style:none;padding:0;margin:0 auto 32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;text-align:left;}
+.stap{padding:30px 24px;min-height:220px;border-radius:6px;color:white;background-color:var(--kleur-donker);background-image:var(--grid-blauw);}
+.stap:nth-child(2){background-color:var(--kleur-hoofd);background-image:var(--grid-rood);}
+.stap:nth-child(3){background-color:#000;background-image:var(--grid-zwart);}
+.stap-nummer{display:block;font-size:clamp(48px,7vw,80px);font-weight:900;line-height:1;margin-bottom:18px;}
+.stap h3{font-size:1.35rem;margin:0 0 10px;color:white;}.stap p{margin:0;color:white;}
+@media(max-width:700px){.stappen-rij{grid-template-columns:1fr;}.stap{min-height:0;}}
+
+/* Concept 09 */
+.kop{top:64px;margin-top:64px;}
+html{scroll-padding-top:205px;}
+main>.hero{aspect-ratio:auto;min-height:0;background:none;display:block;}
+.hero .clubfoto{display:block;width:100%;height:auto;}
+.waarden .waarde-icoon{width:112px;height:112px;border-radius:20px;overflow:hidden;background:white;display:block;margin:0 auto 18px;}
+.waarde-icoon img{display:block;width:100%;height:100%;object-fit:contain;}
+@media(max-width:900px){.kop{top:40px;margin-top:40px;}html{scroll-padding-top:150px;}.waarden .waarde-icoon{width:88px;height:88px;}}
+
+/* Concept 10 — clubfoto en introductie als één geheel, afzonderlijke waardetegels */
+main>.sectie.waarden{position:relative;isolation:isolate;overflow:hidden;margin-top:42px;padding:0 0 32px;}
+
+.waarden::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,100,.10),rgba(6,14,100,.25) 42%,rgba(6,14,100,.76));z-index:-1;pointer-events:none;}
+.waarden>.binnen{position:relative;z-index:1;}
+.waarden .intro{min-height:clamp(340px,43vw,540px);justify-content:center;margin:0;padding:52px 0 38px;gap:22px;text-shadow:0 2px 14px #0008;}
+.waarden .intro p{color:#fff;}
+.waarden .waarden-rij{gap:14px;align-items:stretch;grid-template-columns:repeat(5,minmax(0,1fr));}
+.waarden .waarde{background-color:#fff;background-image:var(--grid-wit);border:0;border-radius:6px;padding:24px 12px 22px;color:var(--kleur-donker);box-shadow:0 4px 12px #0002;}
+.waarden .waarde p{color:#333;}
+.waarden .waarde h3{color:var(--kleur-donker);font-size:clamp(16px,1.8vw,22px);}
+.waarden .waarde-icoon{background:#fff;margin-bottom:14px;}
+@media(max-width:900px){main>.sectie.waarden{margin-top:30px;}.waarden .waarden-rij{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}.waarden .waarde:last-child{grid-column:1/-1;max-width:calc((100% - 12px)/2);width:100%;justify-self:center;}.waarden .intro{min-height:360px;}.waarden>.clubfoto{height:460px;object-position:center;}.waarden::before{background:linear-gradient(180deg,#060e6420 0px,#060e6480 320px,#060e64 460px,transparent 461px);}}
+@media(max-width:380px){.waarden>.binnen{padding-inline:12px;}.waarden .waarde{padding-inline:8px;}.waarden .intro{min-height:300px;}}
+
+/* Concept 11 — zelfstandige clubintro en waardensectie */
+main>.sectie.club-intro{margin-top:42px;padding:64px 0;background-color:var(--kleur-donker);background-image:var(--grid-blauw);color:#fff;}
+.club-intro .intro{margin:0;gap:22px;justify-content:center;}
+.club-intro .intro h1,.club-intro .intro p{color:#fff;}
+main>.sectie.waarden{margin-top:16px;margin-bottom:16px;padding:24px 0;background-color:var(--kleur-donker);background-image:var(--grid-blauw);}
+.waarden::before{content:none;}
+@media(max-width:900px){main>.sectie.club-intro{margin-top:30px;padding:44px 0;}main>.sectie.waarden{margin-top:12px;margin-bottom:12px;padding:16px 0;}}
+
+/* Concept 12 — compacte blauwe kop, consistente ruimte tussen alle vlakken */
+body::before{height:172px;}
+main{display:flex;flex-direction:column;gap:16px;padding-top:42px;padding-bottom:16px;}
+main>.sectie,main>.clubshop,main>.sponsor-band,main>.sectie.club-intro,main>.sectie.waarden{margin:0 auto;}
+.club-intro .intro p{max-width:760px;}
+@media(max-width:900px){body::before{height:126px;}main{gap:12px;padding-top:32px;padding-bottom:12px;}}
+
+/* Concept 13: vijf hoofdmenu-items, rond het centrale logo */
+@media(min-width:901px){.menu{grid-template-columns:repeat(3,minmax(0,1fr)) 154px repeat(2,minmax(0,1.5fr));gap:7px}.menu a{font-size:clamp(11px,1.13vw,15px);white-space:nowrap}.menu a:nth-child(3){grid-column:3}.menu a:nth-child(4){grid-column:5}.menu a:nth-child(5){grid-column:6}}
+
+/* Concept 14 — zes posities, vijf dropdowns en centraal logo */
+.menu .nav-dropdown{position:relative;min-width:0;}
+.menu summary{display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;list-style:none;font-weight:600;color:#111;white-space:nowrap;font-size:clamp(12px,1.3vw,16px);padding:12px 0;}
+.menu summary::-webkit-details-marker{display:none;}
+.menu summary::after{content:'';width:6px;height:6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg);margin-top:-4px;}
+.menu details[open]>summary::after{transform:rotate(225deg);margin-top:3px;}
+.menu summary:hover,.menu details[open]>summary{color:var(--kleur-hoofd);}
+.menu .nav-sub{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:190px;background:white;background-image:var(--grid-wit);box-shadow:0 10px 24px #0003;border-top:3px solid var(--kleur-hoofd);border-radius:0 0 5px 5px;padding:7px;z-index:20;text-align:left;}
+.menu .nav-sub a,.menu .nav-sub span{display:block;padding:10px 12px;font-size:14px;white-space:nowrap;border-radius:3px;}
+.menu .nav-sub a:hover{background:#eee;}
+.menu .nav-sub span{color:#777;cursor:default;}
+.menu .nav-sub small{font-size:10px;margin-left:5px;}
+.menu .kop-knop{color:white;white-space:nowrap;grid-column:auto;grid-row:auto;justify-self:center;padding:9px 14px;}
+.menu .kop-knop:hover{color:white;background:#b80020;}
+.menu summary:focus-visible,.menu a:focus-visible{outline:2px solid var(--kleur-hoofd);outline-offset:3px;}
+@media(min-width:901px){.kop-binnen{display:block;}.menu{height:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 154px repeat(3,minmax(0,1fr));gap:7px;align-items:center;}.menu>.kop-knop{grid-column:5;}.menu>.nav-dropdown:nth-child(5){grid-column:6;}.menu>.nav-dropdown:nth-child(6){grid-column:7;}.menu>.nav-dropdown:last-child .nav-sub{left:auto;right:0;transform:none;}}
+@media(max-width:900px){.kop-binnen{display:flex;justify-content:flex-end;}.menu{gap:4px;max-height:calc(100dvh - 135px);overflow:auto;align-items:stretch;text-align:left;}.menu summary{justify-content:space-between;font-size:16px;padding:12px;}.menu .nav-sub{position:static;transform:none;box-shadow:none;border-top:1px solid #ddd;background:none;margin:0 10px;}.menu .kop-knop{align-self:center;display:inline-block;margin:8px 0;}.menu-knop{margin-left:auto;}}
+
+/* Concept 15 — toegankelijke disclosure-navigatie */
+.menu .nav-list,.menu .nav-group ul{list-style:none;margin:0;padding:0;}
+.menu .nav-trigger{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;width:100%;border:0;background:transparent;color:#111;font:inherit;font-weight:700;font-size:clamp(12px,1.3vw,16px);cursor:pointer;padding:6px 3px;white-space:nowrap;}
+.menu .nav-arrow{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .15s;margin-top:-4px;flex-shrink:0;}
+.menu .nav-trigger[aria-expanded=true]{color:#060E96;background:#e8e9f8;border-radius:4px;box-shadow:inset 0 -3px #E30128;}
+.menu .nav-trigger[aria-expanded=true] .nav-arrow{transform:rotate(225deg);margin-top:3px;}
+.menu .nav-sub[hidden]{display:none!important;}
+.menu .nav-sub{min-width:235px;background-color:#fff;}
+.menu .nav-sub a{white-space:normal;min-height:44px;display:flex;align-items:center;color:#111;font-size:14px;line-height:1.35;}
+.menu .nav-sub a:hover{background:#e8e9f8;color:#060E96;}
+.menu .nav-group h2{font-size:15px;color:#060E96;margin:8px 12px;border-bottom:1px solid #ccc;padding-bottom:8px;text-align:left;}
+.menu .mega .nav-sub{width:min(720px,calc(100vw - 100px));display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:14px;}
+.kop :focus-visible{outline:3px solid #060E96;outline-offset:3px;box-shadow:0 0 0 2px white;}
+.menu-knop{min-width:44px;min-height:44px;}
+@media(min-width:900px){.kop-binnen{display:block;}.menu{display:block;position:static;height:100%;padding:0;background:none;box-shadow:none;overflow:visible;}.menu .nav-list{height:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 154px repeat(2,minmax(0,1.5fr));gap:6px;align-items:center;}.menu .nav-action{grid-column:5;}.menu .mega{grid-column:6;}.menu .nav-action .kop-knop{display:inline-flex;min-height:44px;align-items:center;justify-content:center;}.menu .mega .nav-sub{left:auto;right:0;transform:none;}.menu .nav-dropdown:first-child .nav-sub{left:0;transform:none;}.menu-knop{display:none;}}
+@media(width < 900px){.menu .nav-list{display:flex;flex-direction:column;gap:4px;}.menu .nav-action{order:-1;text-align:center;}.menu .nav-action .kop-knop{display:inline-flex;min-height:44px;align-items:center;justify-content:center;min-width:160px;}.menu .nav-trigger{justify-content:space-between;font-size:16px;padding:10px 12px;}.menu .nav-sub,.menu .mega .nav-sub{position:static;transform:none;width:auto;min-width:0;display:block;padding:4px;margin:0 8px;}.menu .nav-group{padding-bottom:5px;}}
+@media(prefers-reduced-motion:reduce){.kop *{transition:none!important;animation:none!important;}}
+
+/* Concept 16: six balanced menu positions around the central logo. */
+@media(min-width:900px){.menu .nav-list{grid-template-columns:repeat(3,minmax(0,1fr)) 154px repeat(3,minmax(0,1fr));}.menu .nav-list > li:nth-child(5){grid-column:6;}.menu .nav-list > li:nth-child(6){grid-column:7;}.menu .nav-list > li:nth-child(n+5) .nav-sub{left:auto;right:0;transform:none;}}
+
+/* Concept 19 — clublogo 150%, originele afbeelding ongewijzigd. */
+.clublogo{height:213px;max-width:195px;}
+@media(min-width:900px){
+ .menu .nav-list{grid-template-columns:repeat(3,minmax(0,1fr)) 195px repeat(3,minmax(0,1fr));}
+ .kop{top:84px;margin-top:84px;}
+ body::before{height:192px;}
+ main{padding-top:78px;}
+ html{scroll-padding-top:245px;}
+}
+@media(width < 900px){
+ .clublogo{height:147px;max-width:132px;}
+ .kop{top:56px;margin-top:56px;}
+ body::before{height:142px;}
+ main{padding-top:57px;}
+ html{scroll-padding-top:190px;}
+ .menu{top:calc(100% + 45px);max-height:calc(100dvh - 180px);}
+}
+@media(max-width:380px){.clublogo{height:132px;max-width:114px;}}
+
+/* ---------- Foto's bij nieuwsberichten (via het beheerscherm) ---------- */
+.kaart-beeld.heeft-foto:after { content: none; }
+
+/* ---------- Tekstpagina's uit het beheerscherm ---------- */
+.pagina-tekst { max-width: 46rem; margin: 0 auto 2rem; text-align: left; line-height: 1.6; }
+.pagina-tekst h2, .pagina-tekst h3, .pagina-tekst h4 { margin: 1.6em 0 .5em; }
+.pagina-tekst p, .pagina-tekst ul, .pagina-tekst ol { margin: 0 0 1em; }
+.pagina-tekst ul, .pagina-tekst ol { padding-left: 1.4em; }
+.pagina-tekst img { max-width: 100%; height: auto; }
+.pagina-tekst a { text-decoration: underline; }
