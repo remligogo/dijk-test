@@ -103,7 +103,7 @@ function toonNieuws(lijst) {
   gesorteerd.slice(0, AANTAL_NIEUWS_OP_HOME).forEach((n) => nieuwsLijst.appendChild(maakNieuwsKaart(n)));
 }
 
-fetch("data/nieuws.json")
+fetch("data/nieuws.json", { cache: "no-cache" })
   .then((antwoord) => {
     if (!antwoord.ok) throw new Error("Bestand niet gevonden");
     return antwoord.json();
