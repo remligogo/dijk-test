@@ -383,3 +383,9 @@ main>.sectie,main>.clubshop,main>.sponsor-band,main>.sectie.club-intro,main>.sec
 .pagina-tekst ul, .pagina-tekst ol { padding-left: 1.4em; }
 .pagina-tekst img { max-width: 100%; height: auto; }
 .pagina-tekst a { text-decoration: underline; }
+
+/* ---------- Uitgebreid nieuwsbericht ---------- */
+.nieuws-label { color: #fff; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; margin: 12px 0 6px; }
+.pagina-tekst .nieuws-foto { width: 100%; border-radius: 6px; margin-bottom: 1.5rem; }
+.kaart-zonder-link { cursor: default; }
+.kaart-zonder-link:hover { transform: none; }

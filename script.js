@@ -62,9 +62,11 @@ function formatteerDatum(tekst) {
 
 function maakNieuwsKaart(n) {
   /* We gebruiken textContent in plaats van innerHTML, zodat een bericht nooit code kan bevatten. */
-  const kaart = document.createElement("a");
-  kaart.className = "kaart";
-  kaart.href = "#nieuws";
+  /* Alleen een kaart met uitgebreide tekst is een link naar nieuws.html */
+  const metLink = Boolean(n.uitgebreid && n.slug);
+  const kaart = document.createElement(metLink ? "a" : "div");
+  kaart.className = metLink ? "kaart" : "kaart kaart-zonder-link";
+  if (metLink) kaart.href = "nieuws.html?n=" + encodeURIComponent(n.slug);
 
   const beeld = document.createElement("div");
   beeld.className = "kaart-beeld";
