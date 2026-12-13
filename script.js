@@ -138,27 +138,72 @@ fetch("data/wedstrijden.json", { cache: "no-cache" })
     melding.textContent = "Let op: voorbeeldgegevens uit de reserve. Zie de README om het echte bestand te laden.";
   });
 
+/* Logo van een team: eerst het opgegeven logo, anders het De Dijk-logo, anders een rondje met initialen */
+function maakTeamLogo(naam, logo) {
+  const bestand = logo || (/^de dijk\b/i.test(naam) ? "assets/logos/de-dijk.svg" : "");
+  const wrap = document.createElement("span");
+  wrap.className = "team-logo";
+  const initialen = () => {
+    wrap.textContent = naam.replace(/[^A-Za-z]/g, "").slice(0, 2).toUpperCase();
+    wrap.classList.add("team-logo-initialen");
+  };
+  if (bestand) {
+    const img = document.createElement("img");
+    img.src = bestand;
+    img.alt = "";
+    img.addEventListener("error", () => { img.remove(); initialen(); });
+    wrap.appendChild(img);
+  } else {
+    initialen();
+  }
+  return wrap;
+}
+
+function maakTeam(naam, logo, klasse) {
+  const el = document.createElement("div");
+  el.className = klasse;
+  const tekst = document.createElement("span");
+  tekst.className = "team-naam";
+  tekst.textContent = naam;
+  el.append(maakTeamLogo(naam, logo), tekst);
+  return el;
+}
+
 function toonWedstrijden(data) {
   const v = data.volgende;
-  document.getElementById("volgende-wedstrijd").innerHTML = `
-    <div class="ploeg">${v.thuis}</div>
-    <div class="midden-blok"><strong>${v.datum}</strong>${v.tijd} uur<br>${v.locatie}</div>
-    <div class="ploeg">${v.uit}</div>`;
+  const blok = document.getElementById("volgende-wedstrijd");
+  blok.textContent = "";
+  const midden = document.createElement("div");
+  midden.className = "midden-blok";
+  const datum = document.createElement("strong");
+  datum.textContent = v.datum;
+  midden.append(datum, document.createTextNode(v.tijd + " uur"), document.createElement("br"), document.createTextNode(v.locatie));
+  blok.append(maakTeam(v.thuis, v.thuis_logo, "ploeg"), midden, maakTeam(v.uit, v.uit_logo, "ploeg"));
 
   const lijst = document.getElementById("uitslagen-lijst");
-  lijst.innerHTML = "";
+  lijst.textContent = "";
   data.uitslagen.forEach((u) => {
     const rij = document.createElement("div");
     rij.className = "uitslag";
-    rij.innerHTML = `<span class="thuis">${u.thuis}</span><span class="stand">${u.stand}</span><span class="uit">${u.uit}</span>`;
+    const stand = document.createElement("span");
+    stand.className = "stand";
+    stand.textContent = u.stand;
+    rij.append(maakTeam(u.thuis, u.thuis_logo, "thuis"), stand, maakTeam(u.uit, u.uit_logo, "uit"));
     lijst.appendChild(rij);
   });
 
   const agenda = document.getElementById("agenda-lijst");
-  agenda.innerHTML = "";
+  agenda.textContent = "";
   data.agenda.forEach((a) => {
     const li = document.createElement("li");
-    li.innerHTML = `<span class="tijd">${a.tijd}</span><span><strong>${a.titel}</strong><br>${a.tekst}</span>`;
+    const tijd = document.createElement("span");
+    tijd.className = "tijd";
+    tijd.textContent = a.tijd;
+    const tekst = document.createElement("span");
+    const titel = document.createElement("strong");
+    titel.textContent = a.titel;
+    tekst.append(titel, document.createElement("br"), document.createTextNode(a.tekst));
+    li.append(tijd, tekst);
     agenda.appendChild(li);
   });
 }
