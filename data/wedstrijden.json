@@ -1,19 +1,19 @@
 {
-  "_uitleg": "Dit zijn verzonnen voorbeeldgegevens. Later vervangt de koppeling met Sportlink Club.Dataservice dit bestand.",
+  "_uitleg": "Voorbeeldgegevens: een momentopname van asvdedijk.nl op 13 december 2026. Later vervangt de koppeling met Sportlink Club.Dataservice dit bestand.",
   "volgende": {
-    "thuis": "De Dijk O13-3",
-    "uit": "AFC Voorbeeld O13-6",
-    "datum": "19-12-2026",
-    "tijd": "10:00",
-    "locatie": "Sportpark Voorbeeld"
+    "thuis": "De Dijk O12-3",
+    "uit": "DRC O12-2",
+    "datum": "14-12-2026",
+    "tijd": "17:30",
+    "locatie": "Schellingwouderdijk 220, Amsterdam"
   },
   "uitslagen": [
-    { "thuis": "De Dijk O14-2", "uit": "Kadoelen MO15-2", "stand": "2-13" },
-    { "thuis": "De Dijk O17-1", "uit": "Breukelen O17-3", "stand": "6-2" },
-    { "thuis": "De Dijk 1", "uit": "FC Medemblik 1", "stand": "0-5" },
-    { "thuis": "Purmersteijn O14-3", "uit": "De Dijk O14-1", "stand": "2-1" },
-    { "thuis": "De Dijk MO15-1", "uit": "IVV MO15-1", "stand": "4-4" },
-    { "thuis": "De Dijk O16-2", "uit": "CTO O16-1", "stand": "2-0" }
+    { "thuis": "De Dijk 1", "uit": "SVW 27 1", "stand": "3-4" },
+    { "thuis": "De Dijk MO17-1", "uit": "OSV MO17-1", "stand": "5-2" },
+    { "thuis": "AFC IJburg MO15-1", "uit": "De Dijk MO15-1", "stand": "4-0" },
+    { "thuis": "De Dijk MO11-1", "uit": "ASC De Volewijckers MO11-1", "stand": "6-4" },
+    { "thuis": "De Dijk O15-1", "uit": "NFC O15-1", "stand": "4-5" },
+    { "thuis": "De Dijk O16-2", "uit": "FC Weesp O16-1", "stand": "0-2" }
   ],
   "agenda": [
     { "tijd": "16:00", "titel": "Training", "tekst": "Balcontrole, passeren en positiespel." },
