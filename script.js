@@ -123,7 +123,7 @@ sponsors.forEach((naam) => {
 
 /* ---------- 3. Wedstrijden ---------- */
 const melding = document.getElementById("data-melding");
-melding.textContent = "Alle wedstrijdgegevens zijn uitsluitend voorbeelden.";
+melding.textContent = "Voorbeeldgegevens: momentopname van asvdedijk.nl op 13 december 2026. De agenda is verzonnen.";
 
 fetch("data/wedstrijden.json")
   .then((antwoord) => {
