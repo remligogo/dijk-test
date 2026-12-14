@@ -1,29 +1,21 @@
 [
   {
-    "slug": "2026-12-12-winterstop-en-kerstagenda",
     "datum": "2026-12-12",
     "label": "Nieuws",
     "titel": "Winterstop en kerstagenda (voorbeeld)",
     "tekst": "Alle data rond de winterstop op een rij, met de laatste en eerste trainingsdag.",
-    "afbeelding": "",
-    "uitgebreid": true
+    "afbeelding": "/assets/nieuws/winterstop.jpg"
   },
   {
-    "slug": "2026-12-08-clubactiviteit",
     "datum": "2026-12-08",
     "label": "Actie",
     "titel": "Clubactiviteit (voorbeeld)",
-    "tekst": "Ruimte voor een kort bericht zonder uitgebreide tekst. Deze kaart linkt nergens naartoe.",
-    "afbeelding": "",
-    "uitgebreid": false
+    "tekst": "Ruimte voor een kort bericht zonder uitgebreide tekst. Deze kaart linkt nergens naartoe."
   },
   {
-    "slug": "2026-12-01-nieuwe-sponsor",
     "datum": "2026-12-01",
     "label": "Club",
     "titel": "Nieuwe sponsor (voorbeeld)",
-    "tekst": "We zijn blij met onze nieuwe bordsponsor. Lees hoe het partnerschap is ontstaan.",
-    "afbeelding": "",
-    "uitgebreid": true
+    "tekst": "We zijn blij met onze nieuwe bordsponsor. Lees hoe het partnerschap is ontstaan."
   }
 ]
