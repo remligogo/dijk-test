@@ -2,8 +2,10 @@
 title: Nieuwe sponsor (voorbeeld)
 date: 2026-12-01
 label: Club
-summary: We zijn blij met onze nieuwe bordsponsor. Lees hoe het partnerschap is ontstaan.
-image: ""
+summary: >-
+  We zijn blij met onze nieuwe bordsponsor. Lees hoe het partnerschap is
+  ontstaan.
+image: /assets/nieuws/vlekkeloos.jpg
 ---
 Een uitgebreid bericht over de nieuwe sponsor. Dit is **voorbeeldtekst**.
 
