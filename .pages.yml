@@ -61,49 +61,6 @@ content:
           media: nieuws
 
   - name: paginas
-    label: Foto's bij pagina's
-    input: assets/paginas
-    output: /assets/paginas
-    extensions: [jpg, jpeg, png, webp]
-    rename: safe
-    maxsize: 2MB
-
-content:
-  - name: nieuws
-    label: Nieuwsberichten
-    type: file
-    path: data/nieuws.json
-    list: true
-    fields:
-      - name: datum
-        label: Datum
-        type: date
-        required: true
-        options:
-          format: yyyy-MM-dd
-      - name: label
-        label: Soort bericht
-        type: select
-        default: Nieuws
-        options:
-          values: [Nieuws, Actie, Club, Wedstrijdverslag, Jeugd]
-      - name: titel
-        label: Titel
-        type: string
-        required: true
-        description: Kort en duidelijk, bijvoorbeeld "Kersttoernooi op 20 december".
-      - name: tekst
-        label: Korte tekst
-        type: text
-        required: true
-        description: Twee of drie zinnen. Dit staat op de kaart op de homepage.
-      - name: afbeelding
-        label: Foto (niet verplicht)
-        type: image
-        options:
-          media: nieuws
-
-  - name: paginas
     label: Pagina's
     type: collection
     path: content/paginas
