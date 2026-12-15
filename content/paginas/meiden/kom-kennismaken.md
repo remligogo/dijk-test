@@ -1,10 +1,9 @@
 ---
-title: "Kom kennismaken!"
+title: Kom kennismaken!
 ---
-
 ![](https://website.storage/Data/AsvDeDijk/RTE/Afbeeldingen/MenuItem/1374/MeidenvantIJ.png)
 
-**⚽ Meiden gezocht! Kom jij een keer meetrainen?**
+# **⚽ Meiden gezocht! Kom jij een keer meetrainen?**
 
 Ben jij een meisje dat van sporten houdt?
 
@@ -14,7 +13,7 @@ Dan zijn wij op zoek naar jou!
 
 Bij asv De Dijk hebben we gezellige en enthousiaste meidenteams waar plezier en sportiviteit voorop staan. Of je nu al ervaring hebt of nog nooit hebt gevoetbald: iedereen is welkom!
 
-**Waarom meetrainen?**
+# **Waarom meetrainen?**
 
 - Lekker sporten met vriendinnen
 - Nieuwe meiden leren kennen
@@ -22,7 +21,7 @@ Bij asv De Dijk hebben we gezellige en enthousiaste meidenteams waar plezier en 
 - Training van leuke en betrokken trainers
 - Geen verplichtingen, gewoon een keer proberen!
 
-**Kom vrijblijvend een keer meedoen**
+# **Kom vrijblijvend een keer meedoen**
 
 Je mag altijd gratis en vrijblijvend een paar keer meetrainen om te kijken of voetbal bij jou past. Trek sportkleding aan, neem voetbalschoenen mee (als je die hebt), en wij regelen de rest.
 
@@ -32,7 +31,7 @@ Je mag altijd gratis en vrijblijvend een paar keer meetrainen om te kijken of vo
 
 **Interesse?**
 
-Stuur ons een berichtje via sportlink@asvdedijk.nl of meld je aan via het [Proeftrainingen formulier](pagina.html?p=leden/proeftrainingen-formulier)
+Stuur ons een berichtje via [sportlink@asvdedijk.nl](mailto:sportlink@asvdedijk.nl) of meld je aan via het [Proeftrainingen formulier](pagina.html?p=leden/proeftrainingen-formulier)
 
 👉 Kom erbij en ontdek hoe leuk meidenvoetbal is!
 
