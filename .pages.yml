@@ -77,3 +77,41 @@ content:
         type: rich-text
         options:
           media: paginas
+
+  - name: jaaragenda
+    label: Jaaragenda
+    type: file
+    path: data/jaaragenda.json
+    list: true
+    description: Deze lijst voedt zowel de pagina Jaar Agenda als het blok Kalender op de homepage.
+    fields:
+      - name: week
+        label: Weeknummer
+        type: number
+        required: true
+      - name: datum
+        label: Datum (zaterdag)
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: zaterdag
+        label: Korte datum
+        type: string
+        required: true
+        description: Zoals die in de tabel staat, bijvoorbeeld "19 dec".
+      - name: training
+        label: Training
+        type: select
+        default: Training
+        options:
+          values: [Training, Vrije keuze, Winterstop, Zomerstop]
+      - name: wedstrijddag
+        label: Wedstrijddag
+        type: string
+        required: true
+        description: Bijvoorbeeld "Competitie", "Vrij" of "Vrij / Inhaal".
+      - name: bijzonderheden
+        label: Bijzonderheden
+        type: text
+        description: Laat leeg als er niets bijzonders is.
