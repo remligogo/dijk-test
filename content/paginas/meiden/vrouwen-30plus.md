@@ -22,7 +22,7 @@ Ons gezellige en sportieve vrouwenteam speelt in de 7 tegen 7 competitie op vrij
 
 Je bent van harte welkom!
 Lijkt het je leuk om een keer mee te trainen of gewoon sfeer te komen proeven?
-Stuur ons een berichtje via sportlink@asvdedijk.nl of meld je aan via het [Proeftrainingen formulier](pagina.html?p=leden/proeftrainingen-formulier)
+Stuur ons een berichtje via sportlink@asvdedijk.nl of meld je aan via het [Proeftrainingen formulier](proeftraining.html)
 
 Samen maken we het vrouwenvoetbal bij asv De Dijk nóg sterker en gezelliger!
 

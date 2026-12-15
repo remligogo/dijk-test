@@ -45,6 +45,6 @@ Of je nu net begint met voetballen of al jaren ervaring hebt: bij asv De Dijk be
 
 Wil je een keer meetrainen of heb je vragen over onze teams?
 
-Stuur ons een berichtje via sportlink@asvdedijk.nl of meld je aan via het [Proeftrainingen formulier](pagina.html?p=leden/proeftrainingen-formulier)
+Stuur ons een berichtje via sportlink@asvdedijk.nl of meld je aan via het [Proeftrainingen formulier](proeftraining.html)
 
 Samen bouwen we aan sterk en zichtbaar meidenvoetbal bij asv De Dijk!

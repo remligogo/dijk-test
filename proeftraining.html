@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Testsite: houd zoekmachines weg. Weghalen zodra dit de echte site wordt. -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Proeftraining aanvragen | ASV De Dijk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="kop-plek"></div>
+  <main id="hoofdinhoud">
+
+    <section class="sectie club-intro paginakop">
+      <div class="binnen">
+        <span class="eyebrow">Leden</span>
+        <h1>Proeftraining aanvragen</h1>
+      </div>
+    </section>
+
+    <section class="sectie">
+      <div class="binnen">
+        <div class="pagina-tekst">
+          <p>Kom gerust een keer meetrainen om te kijken of voetbal bij je past. Vul hieronder je gegevens in, dan neemt de coördinator van jouw leeftijdsgroep contact met je op.</p>
+          <p>Op dit moment nemen wij proeftrainingen aan voor het nieuwe seizoen vanaf de O8. Voor de mini's en de instuif kun je het formulier ook invullen; we kijken dan of er dit seizoen nog plek is.</p>
+        </div>
+
+        <form class="formulier" id="proeftraining-formulier" novalidate>
+
+          <fieldset>
+            <legend>Over de speler</legend>
+
+            <div class="veld">
+              <label for="naam">Volledige naam <span class="verplicht" aria-hidden="true">*</span></label>
+              <input type="text" id="naam" name="naam" autocomplete="name" required>
+              <p class="veld-uitleg">Voornaam, eventueel tussenvoegsel, en achternaam.</p>
+              <p class="veld-fout" id="fout-naam" hidden></p>
+            </div>
+
+            <div class="veld">
+              <label for="geboortedatum">Geboortedatum <span class="verplicht" aria-hidden="true">*</span></label>
+              <input type="date" id="geboortedatum" name="geboortedatum" required min="1930-01-01">
+              <p class="veld-uitleg">Hiermee bepalen we bij welke leeftijdsgroep je hoort.</p>
+              <p class="veld-fout" id="fout-geboortedatum" hidden></p>
+            </div>
+
+            <div class="veld">
+              <span class="veld-kop" id="label-geslacht">Speelt bij <span class="verplicht" aria-hidden="true">*</span></span>
+              <div class="keuzes" role="radiogroup" aria-labelledby="label-geslacht">
+                <label class="keuze"><input type="radio" name="geslacht" value="man" required> <span>Jongens / heren</span></label>
+                <label class="keuze"><input type="radio" name="geslacht" value="vrouw"> <span>Meiden / vrouwen</span></label>
+              </div>
+              <p class="veld-fout" id="fout-geslacht" hidden></p>
+            </div>
+
+            <div class="indeling-melding" id="indeling" hidden></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Contactgegevens</legend>
+            <p class="veld-uitleg veld-uitleg-boven" id="contact-uitleg">Is de speler jonger dan 18 jaar? Vul dan de gegevens van een ouder of verzorger in.</p>
+
+            <div class="veld">
+              <label for="telefoon">Mobiel telefoonnummer <span class="verplicht" aria-hidden="true">*</span></label>
+              <input type="tel" id="telefoon" name="telefoon" autocomplete="tel" required>
+              <p class="veld-fout" id="fout-telefoon" hidden></p>
+            </div>
+
+            <div class="veld">
+              <label for="email">E-mailadres <span class="verplicht" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <p class="veld-uitleg">Hier sturen we de bevestiging naartoe.</p>
+              <p class="veld-fout" id="fout-email" hidden></p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Voetbalervaring</legend>
+
+            <div class="veld">
+              <label for="huidige-club">Huidige of laatste voetbalclub <span class="verplicht" aria-hidden="true">*</span></label>
+              <input type="text" id="huidige-club" name="huidige-club" required>
+              <p class="veld-uitleg">Nog nooit gevoetbald? Vul dan "n.v.t." in.</p>
+              <p class="veld-fout" id="fout-huidige-club" hidden></p>
+            </div>
+
+            <div class="veld">
+              <span class="veld-kop" id="label-ingelicht">Is de vorige club ingelicht over deze aanvraag? <span class="verplicht" aria-hidden="true">*</span></span>
+              <div class="keuzes" role="radiogroup" aria-labelledby="label-ingelicht">
+                <label class="keuze"><input type="radio" name="ingelicht" value="Ja" required> <span>Ja</span></label>
+                <label class="keuze"><input type="radio" name="ingelicht" value="Nee"> <span>Nee</span></label>
+                <label class="keuze"><input type="radio" name="ingelicht" value="Niet van toepassing"> <span>Niet van toepassing</span></label>
+              </div>
+              <p class="veld-uitleg">De KNVB vraagt om een proeftraining bij je huidige club te melden.</p>
+              <p class="veld-fout" id="fout-ingelicht" hidden></p>
+            </div>
+
+            <div class="veld">
+              <label for="team">Ik heb gespeeld in team</label>
+              <input type="text" id="team" name="team">
+              <p class="veld-uitleg">Bijvoorbeeld O13-2. Laat leeg als je nog niet hebt gevoetbald.</p>
+            </div>
+
+            <div class="veld">
+              <label for="positie">Welke positie speel je? <span class="verplicht" aria-hidden="true">*</span></label>
+              <select id="positie" name="positie" required>
+                <option value="">Kies een positie</option>
+                <option>Keeper</option>
+                <option>Verdediger</option>
+                <option>Middenvelder</option>
+                <option>Aanvaller</option>
+                <option>Nooit gevoetbald</option>
+              </select>
+              <p class="veld-fout" id="fout-positie" hidden></p>
+            </div>
+
+            <div class="veld">
+              <label for="been">Ben je <span class="verplicht" aria-hidden="true">*</span></label>
+              <select id="been" name="been" required>
+                <option value="">Maak een keuze</option>
+                <option>Linksbenig</option>
+                <option>Rechtsbenig</option>
+                <option>Tweebenig</option>
+                <option>Geen idee</option>
+              </select>
+              <p class="veld-fout" id="fout-been" hidden></p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Meehelpen bij de club</legend>
+            <div class="veld">
+              <label for="vrijwilliger">Wat zou je willen doen als vrijwilliger?</label>
+              <textarea id="vrijwilliger" name="vrijwilliger" rows="3"></textarea>
+              <p class="veld-uitleg">Wij verwachten van leden en hun ouders dat zij een vrijwilligerstaak verrichten, want we hebben een tekort aan vrijwilligers. Denk aan rijden, vlaggen of een bardienst. Weet je het nog niet? Laat het veld dan leeg.</p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Toestemming</legend>
+            <div class="veld">
+              <label class="keuze keuze-blok" id="toestemming-blok">
+                <input type="checkbox" id="toestemming" name="toestemming" required>
+                <span id="toestemming-tekst">Ik ga ermee akkoord dat asv De Dijk deze gegevens gebruikt om contact met mij op te nemen over een proeftraining.</span>
+              </label>
+              <p class="veld-fout" id="fout-toestemming" hidden></p>
+            </div>
+            <p class="veld-uitleg">De club gebruikt je gegevens alleen voor deze aanvraag en bewaart ze niet langer dan nodig. Wil je ze eerder laten verwijderen, mail dan naar ledenadministratie@asvdedijk.nl.</p>
+          </fieldset>
+
+          <!-- Spamval: mensen zien dit veld niet, bots vullen het wel in. -->
+          <div class="honingpot" aria-hidden="true">
+            <label for="website">Laat dit veld leeg</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p class="formulier-fout" id="formulier-fout" hidden role="alert"></p>
+
+          <p class="midden">
+            <button class="knop knop-rood" type="submit" id="verzendknop">Aanvraag versturen</button>
+          </p>
+        </form>
+
+        <div class="formulier-uitkomst" id="uitkomst" hidden tabindex="-1"></div>
+
+        <p class="midden"><a class="knop knop-wit knop-rand" href="index.html">Terug naar de homepage</a></p>
+      </div>
+    </section>
+  </main>
+  <div id="voet-plek"></div>
+  <script src="kop.js"></script>
+  <script src="formulier-instellingen.js"></script>
+  <script src="versturen.js"></script>
+  <script src="formulier.js"></script>
+</body>
+</html>

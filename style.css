@@ -539,3 +539,90 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
 }
 .proefbalk strong { color: #fff; }
 @media (max-width: 600px) { .proefbalk { font-size: 13px; padding: 8px 12px; } }
+
+/* ============================================================
+   Formulieren (proeftraining en later andere)
+   ============================================================ */
+.formulier { max-width: 46rem; margin: 0 auto 2rem; text-align: left; }
+.formulier fieldset { border: 0; margin: 0 0 28px; padding: 0; }
+.formulier legend {
+  font-weight: 900; font-size: clamp(19px, 2.1vw, 24px); letter-spacing: -.02em;
+  color: var(--kleur-donker); padding: 0 0 4px; margin-bottom: 14px;
+  border-bottom: 3px solid var(--kleur-hoofd); width: 100%;
+}
+.veld { margin: 0 0 20px; }
+.veld label, .veld-kop { display: block; font-weight: 700; margin-bottom: 6px; }
+.verplicht { color: var(--kleur-hoofd); }
+.veld input[type="text"], .veld input[type="tel"], .veld input[type="email"],
+.veld input[type="date"], .veld select, .veld textarea {
+  width: 100%; padding: 11px 13px; font: inherit; color: var(--kleur-tekst);
+  background: #fff; border: 2px solid #c9ccd4; border-radius: 10px;
+}
+.veld textarea { resize: vertical; }
+.veld input:focus-visible, .veld select:focus-visible, .veld textarea:focus-visible {
+  outline: 3px solid var(--kleur-donker); outline-offset: 1px; border-color: var(--kleur-donker);
+}
+.veld [aria-invalid="true"] { border-color: var(--kleur-hoofd); background: #fff6f7; }
+.veld-uitleg { font-size: .88rem; color: var(--kleur-grijs); margin: 6px 0 0; }
+.veld-uitleg-boven { margin: 0 0 16px; }
+.veld-fout { font-size: .9rem; font-weight: 700; color: var(--kleur-hoofd); margin: 6px 0 0; }
+
+.keuzes { display: flex; flex-wrap: wrap; gap: 10px; }
+.keuze {
+  display: inline-flex; align-items: center; gap: 9px; font-weight: 500; margin: 0;
+  padding: 10px 15px; border: 2px solid #c9ccd4; border-radius: 10px; background: #fff; cursor: pointer;
+}
+.keuze:hover { border-color: var(--kleur-donker); }
+.keuze input { accent-color: var(--kleur-hoofd); width: 18px; height: 18px; flex: none; }
+.keuze:has(input:checked) { border-color: var(--kleur-donker); background: #eef0ff; }
+.keuze:has(input:focus-visible) { outline: 3px solid var(--kleur-donker); outline-offset: 2px; }
+.keuze-blok { display: flex; align-items: flex-start; width: 100%; }
+.keuze-blok span { font-weight: 500; }
+
+/* Het vakje dat laat zien waar de aanvraag heen gaat */
+.indeling-melding {
+  background: #eef0ff; border-left: 6px solid var(--kleur-donker);
+  border-radius: 10px; padding: 14px 16px; margin: 0 0 20px; line-height: 1.45;
+}
+.indeling-melding strong { color: var(--kleur-donker); }
+
+.formulier-fout {
+  background: #fff1f3; border-left: 6px solid var(--kleur-hoofd);
+  color: #8c0f22; font-weight: 700; padding: 13px 16px; border-radius: 10px; margin: 0 0 18px;
+}
+
+/* Spamval: onzichtbaar voor mensen, wel invulbaar voor bots */
+.honingpot { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* Wat je ziet nadat je hebt verstuurd */
+.formulier-uitkomst {
+  max-width: 46rem; margin: 0 auto 2rem; text-align: left;
+  background: var(--kleur-donker); color: #fff;
+  border-radius: var(--rand); padding: clamp(24px, 4vw, 44px);
+}
+.formulier-uitkomst:focus-visible { outline: 3px solid var(--kleur-hoofd); outline-offset: 3px; }
+.formulier-uitkomst h2 { color: #fff; margin-top: 0; font-size: clamp(22px, 2.6vw, 30px); }
+.formulier-uitkomst .uitkomst-melding { background: rgba(255,255,255,.12); border-radius: 10px; padding: 12px 15px; }
+.formulier-uitkomst .uitkomst-naar { font-size: 1.05rem; line-height: 1.6; }
+.formulier-uitkomst strong { color: #fff; }
+.formulier-uitkomst .pagina-tabel th { width: 42%; background: #0a046b; }
+.formulier-uitkomst .pagina-tabel td { color: var(--kleur-tekst); }
+.knop-rand { box-shadow: inset 0 0 0 2px var(--kleur-donker); }
+@media (max-width: 600px) { .keuzes { flex-direction: column; } .keuze { width: 100%; } }
+
+/* ---------- Kop leesbaar houden tijdens scrollen ----------
+   De kop zweeft over de pagina en is doorzichtig. Boven aan de pagina
+   is dat mooi, maar zodra je langs tekst scrolt, loopt het door elkaar.
+   Daarom krijgt de kop een witte ondergrond zodra er gescrold wordt. */
+.kop.kop-vast { top: 0; margin-top: 0; width: 100%; max-width: none; }
+.kop.kop-vast .kop-binnen::before {
+  inset: 0 -50vw;
+  background-color: #fff;
+  mask-image: none;
+  -webkit-mask-image: none;
+  box-shadow: 0 4px 16px rgba(10, 4, 107, .10);
+}
+/* Het clublogo hangt onder de balk uit; bij scrollen maken we het kleiner
+   zodat het binnen de balk past en de tekst eronder leesbaar blijft. */
+.clublogo { transition: height .18s ease; }
+.kop.kop-vast .clublogo { height: 58px; }
