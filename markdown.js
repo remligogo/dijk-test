@@ -40,7 +40,8 @@ function maakInline(tekst, ouder) {
 
 function maakMarkdown(tekst, doel) {
   const regels = tekst.replace(/\r\n?/g, "\n").split("\n");
-  let alinea = [], lijst = null;
+  let alinea = [], lijst = null, tabel = null, tabelRegels = 0, tabelKop = false;
+  const sluitTabel = () => { tabel = null; tabelRegels = 0; tabelKop = false; };
   const sluitAlinea = () => {
     if (!alinea.length) return;
     const p = document.createElement("p");
@@ -50,13 +51,40 @@ function maakMarkdown(tekst, doel) {
   const sluitLijst = () => { lijst = null; };
   for (const regel of regels) {
     let m;
-    if (!regel.trim()) { sluitAlinea(); sluitLijst(); continue; }
+    if (!regel.trim()) { sluitAlinea(); sluitLijst(); sluitTabel(); continue; }
     if ((m = regel.match(/^(#{1,4})\s+(.*)$/))) {
-      sluitAlinea(); sluitLijst();
+      sluitAlinea(); sluitLijst(); sluitTabel();
       const niveau = Math.min(m[1].length + 1, 4); /* # wordt h2: de paginatitel is al de h1 */
       const h = document.createElement("h" + niveau);
       maakInline(m[2], h); doel.append(h); continue;
     }
+    /* Tabel: regels die met | beginnen en eindigen. Een regel met alleen
+       streepjes (| --- | --- |) is de scheiding onder de kop. */
+    if (/^\s*\|.*\|\s*$/.test(regel)) {
+      sluitAlinea(); sluitLijst();
+      const cellen = regel.trim().slice(1, -1).split("|").map((c) => c.trim());
+      if (cellen.every((c) => /^:?-{2,}:?$/.test(c))) { if (tabel) tabelKop = true; continue; }
+      if (!tabel) {
+        tabel = document.createElement("table");
+        tabel.className = "pagina-tabel";
+        const omhulsel = document.createElement("div");
+        omhulsel.className = "tabel-schuif";
+        omhulsel.append(tabel);
+        doel.append(omhulsel);
+        tabelRegels = 0; tabelKop = false;
+      }
+      const tr = document.createElement("tr");
+      cellen.forEach((c) => {
+        const td = document.createElement(tabelRegels === 0 ? "th" : "td");
+        maakInline(c, td);
+        tr.append(td);
+      });
+      tabel.append(tr);
+      tabelRegels++;
+      continue;
+    }
+    sluitTabel();
+
     if ((m = regel.match(/^\s*([-*+]|\d+\.)\s+(.*)$/))) {
       sluitAlinea();
       const soort = /\d/.test(m[1]) ? "ol" : "ul";

@@ -1,45 +1,13 @@
 /* ============================================================
    SCRIPT voor de voorbeeldsite van ASV De Dijk
    Doet drie dingen:
-   1. Opent en sluit het menu op de telefoon.
-   2. Zet nieuwskaarten en sponsors op de pagina.
-   3. Laadt wedstrijden uit data/wedstrijden.json.
+   1. Zet nieuwskaarten en sponsors op de pagina.
+   2. Laadt wedstrijden uit data/wedstrijden.json.
+   3. Vult het blok Kalender met de eerstvolgende items uit de jaaragenda.
+   Het menu, de kop en de voet staan in kop.js.
    ============================================================ */
 
-/* ---------- 1. Menu op de telefoon ---------- */
-const menuKnop = document.getElementById('menu-knop');
-const menu = document.getElementById('menu');
-const mobile = matchMedia('(width < 900px)');
-const dropdowns = [...menu.querySelectorAll('.nav-dropdown')];
-let active = null, timer = null, suppressFocus = false;
-const trigger = d => d.querySelector('.nav-trigger');
-const panel = d => d.querySelector('.nav-sub');
-function cancelClose(){clearTimeout(timer);}
-function closeDropdown(){cancelClose();if(active){trigger(active).setAttribute('aria-expanded','false');panel(active).hidden=true;active=null;}}
-function openDropdown(d){cancelClose();if(active===d)return;closeDropdown();active=d;trigger(d).setAttribute('aria-expanded','true');panel(d).hidden=false;planRaster();}
-function delayedClose(d){cancelClose();timer=setTimeout(()=>{if(active===d&&!d.matches(':hover')&&!d.contains(document.activeElement))closeDropdown();},180);}
-function closeMenu(){closeDropdown();menu.classList.remove('open');menuKnop.setAttribute('aria-expanded','false');menuKnop.setAttribute('aria-label','Menu openen');}
-function restore(d){closeDropdown();suppressFocus=true;trigger(d).focus();suppressFocus=false;}
-menuKnop.addEventListener('click',()=>{if(menu.classList.contains('open'))closeMenu();else{menu.classList.add('open');menuKnop.setAttribute('aria-expanded','true');menuKnop.setAttribute('aria-label','Menu sluiten');menu.querySelector('.nav-trigger').focus();}});
-dropdowns.forEach(d=>{
- const btn=trigger(d);
- d.addEventListener('pointerenter',e=>{if(!mobile.matches&&e.pointerType!=='touch')openDropdown(d);});
- d.addEventListener('pointerleave',()=>{if(!mobile.matches)delayedClose(d);});
- d.addEventListener('focusin',()=>{if(!mobile.matches&&!suppressFocus)openDropdown(d);});
- d.addEventListener('focusout',e=>{if(!d.contains(e.relatedTarget)&&active===d)closeDropdown();});
- btn.addEventListener('click',()=>{if(mobile.matches&&active===d)closeDropdown();else openDropdown(d);});
- d.addEventListener('keydown',e=>{
-  const links=[...panel(d).querySelectorAll('a')], idx=links.indexOf(document.activeElement);
-  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();openDropdown(d);const next=idx<0?(e.key==='ArrowDown'?0:links.length-1):(idx+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;links[next].focus();}
-  if(!mobile.matches&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();const controls=[...menu.querySelectorAll('.nav-trigger,.kop-knop')];const pos=controls.indexOf(btn);controls[(pos+(e.key==='ArrowRight'?1:-1)+controls.length)%controls.length].focus();}
- });
-});
-menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{if(a.hash&&a.pathname===location.pathname){const target=document.querySelector(a.hash);if(target){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}}closeMenu();}));
-document.addEventListener('pointerdown',e=>{if(!e.target.closest('.kop'))closeMenu();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(active){e.preventDefault();restore(active);}else if(menu.classList.contains('open')){closeMenu();menuKnop.focus();}}});
-mobile.addEventListener('change',closeMenu);
-
-/* ---------- 2. Nieuws en sponsors ---------- */
+/* ---------- 1. Nieuws en sponsors ---------- */
 /* Het nieuws staat in data/nieuws.json. Vrijwilligers passen dat bestand aan
    via het beheerscherm (Pages CMS). Je hoeft dit script daarvoor niet te wijzigen. */
 
@@ -105,7 +73,7 @@ function toonNieuws(lijst) {
   gesorteerd.slice(0, AANTAL_NIEUWS_OP_HOME).forEach((n) => nieuwsLijst.appendChild(maakNieuwsKaart(n)));
 }
 
-fetch("data/nieuws.json", { cache: "no-cache" })
+if (nieuwsLijst) fetch("data/nieuws.json", { cache: "no-cache" })
   .then((antwoord) => {
     if (!antwoord.ok) throw new Error("Bestand niet gevonden");
     return antwoord.json();
@@ -114,18 +82,20 @@ fetch("data/nieuws.json", { cache: "no-cache" })
   .catch(() => toonNieuws(reserveNieuws));
 
 const sponsorLijst = document.getElementById("sponsor-onder");
-sponsors.forEach((naam) => {
-  const vak = document.createElement("div");
-  vak.className = "sponsor";
-  vak.textContent = naam;
-  sponsorLijst.appendChild(vak);
-});
+if (sponsorLijst) {
+  sponsors.forEach((naam) => {
+    const vak = document.createElement("div");
+    vak.className = "sponsor";
+    vak.textContent = naam;
+    sponsorLijst.appendChild(vak);
+  });
+}
 
-/* ---------- 3. Wedstrijden ---------- */
+/* ---------- 2. Wedstrijden ---------- */
 const melding = document.getElementById("data-melding");
-melding.textContent = "Voorbeeldgegevens: momentopname van asvdedijk.nl op 13 december 2026. De agenda is verzonnen.";
+if (melding) melding.textContent = "Voorbeeldgegevens: momentopname van asvdedijk.nl op 13 december 2026. De agenda is verzonnen.";
 
-fetch("data/wedstrijden.json", { cache: "no-cache" })
+if (document.getElementById("volgende-wedstrijd")) fetch("data/wedstrijden.json", { cache: "no-cache" })
   .then((antwoord) => {
     if (!antwoord.ok) throw new Error("Bestand niet gevonden");
     return antwoord.json();
@@ -192,20 +162,6 @@ function toonWedstrijden(data) {
     lijst.appendChild(rij);
   });
 
-  const agenda = document.getElementById("agenda-lijst");
-  agenda.textContent = "";
-  data.agenda.forEach((a) => {
-    const li = document.createElement("li");
-    const tijd = document.createElement("span");
-    tijd.className = "tijd";
-    tijd.textContent = a.tijd;
-    const tekst = document.createElement("span");
-    const titel = document.createElement("strong");
-    titel.textContent = a.titel;
-    tekst.append(titel, document.createElement("br"), document.createTextNode(a.tekst));
-    li.append(tijd, tekst);
-    agenda.appendChild(li);
-  });
 }
 
 /* Reserve voor als het JSON-bestand niet kan laden */
@@ -216,35 +172,70 @@ const reserveData = {
     { thuis: "De Dijk O17-1", uit: "Breukelen O17-3", stand: "6-2" },
     { thuis: "De Dijk 1", uit: "FC Medemblik 1", stand: "0-5" },
     { thuis: "Purmersteijn O14-3", uit: "De Dijk O14-1", stand: "2-1" }
-  ],
-  agenda: [
-    { tijd: "16:00", titel: "Training", tekst: "Balcontrole, passeren en positiespel." },
-    { tijd: "14:00", titel: "Evaluatie", tekst: "Opbouwen van achteruit en drukmomenten." }
   ]
 };
-/* Rasterfase: alle gekleurde vlakken delen dezelfde documentcoördinaten. */
-let rasterFrame=0;
-function planRaster(){if(!rasterFrame)rasterFrame=requestAnimationFrame(lijnRasterUit);}
-function lijnRasterUit(){
- rasterFrame=0;
- const origin=document.body.getBoundingClientRect();
- const elementen=[document.body,...document.body.querySelectorAll('*')];
- const vlakken=elementen.filter(el=>getComputedStyle(el).backgroundImage.includes('grid-'));
- vlakken.push(document.querySelector('.kop-binnen'));
- for(const el of new Set(vlakken)){
-  if(!el)continue;
-  const r=el.getBoundingClientRect(), c=getComputedStyle(el);
-  const x=r.left-origin.left+parseFloat(c.borderLeftWidth||0);
-  const y=r.top-origin.top+parseFloat(c.borderTopWidth||0);
-  el.style.setProperty('--grid-x',`${-x}px`);
-  el.style.setProperty('--grid-y',`${-y}px`);
-  if(c.backgroundImage.includes('grid-'))el.classList.add('grid-doorlopend');
- }
+
+/* ---------- 3. Kalender: de eerstvolgende items uit de jaaragenda ----------
+   Eén bestand voedt zowel dit blok als de pagina jaaragenda.html.
+   Pas je data/jaaragenda.json aan, dan verandert allebei mee. */
+const MAANDEN = ["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"];
+const AANTAL_AGENDA = 3;
+
+function korteDatum(iso) {
+  const d = new Date(iso + "T00:00:00");
+  return d.getDate() + " " + MAANDEN[d.getMonth()].slice(0, 3);
 }
-window.addEventListener('resize',planRaster);
-window.addEventListener('scroll',planRaster,{passive:true});
-window.addEventListener('load',planRaster);
-new ResizeObserver(planRaster).observe(document.body);
-new MutationObserver(planRaster).observe(document.querySelector('main'),{childList:true,subtree:true});
-if(document.fonts)document.fonts.ready.then(planRaster);
-planRaster();
+
+/* De eerstvolgende items vanaf vandaag; is het seizoen voorbij, dan de laatste items. */
+function kiesKomend(items, aantal) {
+  const vandaag = new Date().toISOString().slice(0, 10);
+  const gesorteerd = [...items].sort((a, b) => String(a.datum).localeCompare(String(b.datum)));
+  const komend = gesorteerd.filter((i) => String(i.datum) >= vandaag);
+  return (komend.length ? komend : gesorteerd.slice(-aantal)).slice(0, aantal);
+}
+
+function agendaRegel(item) {
+  const li = document.createElement("li");
+  const tijd = document.createElement("span");
+  tijd.className = "tijd";
+  tijd.textContent = korteDatum(item.datum);
+  const tekst = document.createElement("span");
+  const titel = document.createElement("strong");
+  titel.textContent = item.bijzonderheden || item.wedstrijddag || item.training;
+  const onder = "Week " + item.week + " · training: " + item.training + " · " + item.wedstrijddag;
+  tekst.append(titel, document.createElement("br"), document.createTextNode(onder));
+  li.append(tijd, tekst);
+  return li;
+}
+
+const agendaLijst = document.getElementById("agenda-lijst");
+if (agendaLijst) {
+  fetch("data/jaaragenda.json", { cache: "no-cache" })
+    .then((a) => { if (!a.ok) throw new Error(); return a.json(); })
+    .then((doc) => {
+      const items = Array.isArray(doc) ? doc : (doc.items || []);
+      agendaLijst.textContent = "";
+      kiesKomend(items, AANTAL_AGENDA).forEach((i) => agendaLijst.appendChild(agendaRegel(i)));
+    })
+    .catch(() => {
+      agendaLijst.textContent = "";
+      const li = document.createElement("li");
+      li.textContent = "De jaaragenda kon niet worden geladen.";
+      agendaLijst.appendChild(li);
+    });
+}
+
+/* ---------- 4. Sponsors: doorlopende carrousel ----------
+   De lijst wordt verdubbeld zodat hij naadloos kan rondlopen. */
+function maakCarrousel(vak) {
+  const origineel = [...vak.children];
+  if (!origineel.length) return;
+  const spoor = document.createElement("div");
+  spoor.className = "sponsor-spoor";
+  origineel.forEach((el) => spoor.appendChild(el));
+  const kopie = spoor.cloneNode(true);
+  kopie.setAttribute("aria-hidden", "true");
+  vak.classList.add("sponsors-carrousel");
+  vak.append(spoor, kopie);
+}
+if (sponsorLijst) maakCarrousel(sponsorLijst);

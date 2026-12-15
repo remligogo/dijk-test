@@ -1,0 +1,474 @@
+[
+  {
+    "week": 32,
+    "datum": "2026-08-08",
+    "zaterdag": "8 aug",
+    "training": "Zomerstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Zomervakantie"
+  },
+  {
+    "week": 33,
+    "datum": "2026-08-15",
+    "zaterdag": "15 aug",
+    "training": "Vrije keuze",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Tweede zomervoetbalkamp: 11 t/m 14 augustus 2026"
+  },
+  {
+    "week": 34,
+    "datum": "2026-08-22",
+    "zaterdag": "22 aug",
+    "training": "Training",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "17 aug 2026 start trainingen, 18 aug Kickoff avond trainers"
+  },
+  {
+    "week": 35,
+    "datum": "2026-08-29",
+    "zaterdag": "29 aug",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Start bekerwedstrijden, Teamavonden"
+  },
+  {
+    "week": 36,
+    "datum": "2026-09-05",
+    "zaterdag": "5 sep",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Start fase 1 pupillen / junioren, 3 sep Kickoff TB"
+  },
+  {
+    "week": 37,
+    "datum": "2026-09-12",
+    "zaterdag": "12 sep",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 38,
+    "datum": "2026-09-19",
+    "zaterdag": "19 sep",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 39,
+    "datum": "2026-09-26",
+    "zaterdag": "26 sep",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 40,
+    "datum": "2026-10-03",
+    "zaterdag": "3 okt",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 41,
+    "datum": "2026-10-10",
+    "zaterdag": "10 okt",
+    "training": "Training",
+    "wedstrijddag": "Vrij / Inhaal",
+    "bijzonderheden": "Welkomstprogramma jeugdtrainers"
+  },
+  {
+    "week": 42,
+    "datum": "2026-10-17",
+    "zaterdag": "17 okt",
+    "training": "Vrije keuze",
+    "wedstrijddag": "Vrij / Competitie",
+    "bijzonderheden": "Voetbalkamp di 13 t/m do 15 okt 2026, herfstvakantie: 10 t/m 18 okt 2026"
+  },
+  {
+    "week": 43,
+    "datum": "2026-10-24",
+    "zaterdag": "24 okt",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Start fase 2 pupillen / junioren"
+  },
+  {
+    "week": 44,
+    "datum": "2026-10-31",
+    "zaterdag": "31 okt",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 45,
+    "datum": "2026-11-07",
+    "zaterdag": "7 nov",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 46,
+    "datum": "2026-11-14",
+    "zaterdag": "14 nov",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 47,
+    "datum": "2026-11-21",
+    "zaterdag": "21 nov",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 48,
+    "datum": "2026-11-28",
+    "zaterdag": "28 nov",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 49,
+    "datum": "2026-12-05",
+    "zaterdag": "5 dec",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Sinterklaasfeest woe 2 december 2026"
+  },
+  {
+    "week": 50,
+    "datum": "2026-12-12",
+    "zaterdag": "12 dec",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 51,
+    "datum": "2026-12-19",
+    "zaterdag": "19 dec",
+    "training": "Winterstop",
+    "wedstrijddag": "Vrij / Inhaal",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 52,
+    "datum": "2026-12-26",
+    "zaterdag": "26 dec",
+    "training": "Winterstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Kerstvakantie: 19 dec 2026 t/m 3 jan 2027"
+  },
+  {
+    "week": 1,
+    "datum": "2027-01-02",
+    "zaterdag": "2 jan",
+    "training": "Winterstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Kerstvakantie: 19 dec 2026 t/m 3 jan 2027"
+  },
+  {
+    "week": 2,
+    "datum": "2027-01-09",
+    "zaterdag": "9 jan",
+    "training": "Winterstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Oliebollentoernooi, 9 januari 2027"
+  },
+  {
+    "week": 3,
+    "datum": "2027-01-16",
+    "zaterdag": "16 jan",
+    "training": "Training",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 4,
+    "datum": "2027-01-23",
+    "zaterdag": "23 jan",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Start fase 3 pupillen / junioren"
+  },
+  {
+    "week": 5,
+    "datum": "2027-01-30",
+    "zaterdag": "30 jan",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 6,
+    "datum": "2027-02-06",
+    "zaterdag": "6 feb",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 7,
+    "datum": "2027-02-13",
+    "zaterdag": "13 feb",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "1e dag Ramadan maandag (8 feb)"
+  },
+  {
+    "week": 8,
+    "datum": "2027-02-20",
+    "zaterdag": "20 feb",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Iftar dinsdag 16 februari 2027"
+  },
+  {
+    "week": 9,
+    "datum": "2027-02-27",
+    "zaterdag": "27 feb",
+    "training": "Vrije keuze",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Voetbalkamp, vakantie: 20 feb t/m 28 feb 2027"
+  },
+  {
+    "week": 10,
+    "datum": "2027-03-06",
+    "zaterdag": "6 mrt",
+    "training": "Training",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Begin maart tot half mei renovatie veld 2"
+  },
+  {
+    "week": 11,
+    "datum": "2027-03-13",
+    "zaterdag": "13 mrt",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Ramadan feest dinsdag (9 mrt 2027)"
+  },
+  {
+    "week": 12,
+    "datum": "2027-03-20",
+    "zaterdag": "20 mrt",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 13,
+    "datum": "2027-03-27",
+    "zaterdag": "27 mrt",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Pasen"
+  },
+  {
+    "week": 14,
+    "datum": "2027-04-03",
+    "zaterdag": "3 apr",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Start fase 4 pupillen / junioren"
+  },
+  {
+    "week": 15,
+    "datum": "2027-04-10",
+    "zaterdag": "10 apr",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 16,
+    "datum": "2027-04-17",
+    "zaterdag": "17 apr",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Meidenvoetbaldag, zondag 18 april 2027"
+  },
+  {
+    "week": 17,
+    "datum": "2027-04-24",
+    "zaterdag": "24 apr",
+    "training": "Training",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 18,
+    "datum": "2027-05-01",
+    "zaterdag": "1 mei",
+    "training": "Vrije keuze",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Voetbalkamp, meivakantie: 24 april t/m 2 mei 2027"
+  },
+  {
+    "week": 19,
+    "datum": "2027-05-08",
+    "zaterdag": "8 mei",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Hemelvaart (6 mei 2027), Start selectietrainingen"
+  },
+  {
+    "week": 20,
+    "datum": "2027-05-15",
+    "zaterdag": "15 mei",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 20,
+    "datum": "2027-05-15",
+    "zaterdag": "15 mei",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "asv De Dijk Cup, 16 en 17 mei 2027"
+  },
+  {
+    "week": 21,
+    "datum": "2027-05-22",
+    "zaterdag": "22 mei",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Pinksteren (16 mei), Offerfeest zondag (16 mei 2027)"
+  },
+  {
+    "week": 22,
+    "datum": "2027-05-29",
+    "zaterdag": "29 mei",
+    "training": "Training",
+    "wedstrijddag": "Competitie",
+    "bijzonderheden": "Selectietrainingen t/m 29 mei 2027"
+  },
+  {
+    "week": 23,
+    "datum": "2027-06-05",
+    "zaterdag": "5 jun",
+    "training": "Training",
+    "wedstrijddag": "Laatste competitie",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 24,
+    "datum": "2027-06-12",
+    "zaterdag": "12 jun",
+    "training": "Vrije keuze",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Teamindeling volgend seizoen"
+  },
+  {
+    "week": 24,
+    "datum": "2027-06-12",
+    "zaterdag": "12 jun",
+    "training": "Vrije keuze",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "asv De Dijk Bovenbouw toernooi, zondag 13 juni 2027"
+  },
+  {
+    "week": 25,
+    "datum": "2027-06-19",
+    "zaterdag": "19 jun",
+    "training": "Vrije keuze",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "asv De Dijk Mary Soetebier Mini's toernooi, zondag 20 juni 2027"
+  },
+  {
+    "week": 26,
+    "datum": "2027-06-26",
+    "zaterdag": "26 jun",
+    "training": "Vrije keuze",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "asv De Dijk Meiden Boven 't IJ Toernooi, zondag 27 juni 2027"
+  },
+  {
+    "week": 27,
+    "datum": "2027-07-03",
+    "zaterdag": "3 jul",
+    "training": "Vrije keuze",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 28,
+    "datum": "2027-07-10",
+    "zaterdag": "10 jul",
+    "training": "Zomerstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": ""
+  },
+  {
+    "week": 29,
+    "datum": "2027-07-17",
+    "zaterdag": "17 jul",
+    "training": "Zomerstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Voetbalkamp; Zomervakantie: 12 juli t/m 16 juli 2027"
+  },
+  {
+    "week": 30,
+    "datum": "2027-07-24",
+    "zaterdag": "24 jul",
+    "training": "Zomerstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Zomervakantie: 10 juli t/m 22 augustus 2027"
+  },
+  {
+    "week": 31,
+    "datum": "2027-07-31",
+    "zaterdag": "31 jul",
+    "training": "Zomerstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Zomervakantie: 10 juli t/m 22 augustus 2027"
+  },
+  {
+    "week": 32,
+    "datum": "2027-08-07",
+    "zaterdag": "7 aug",
+    "training": "Zomerstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Zomervakantie: 10 juli t/m 22 augustus 2027"
+  },
+  {
+    "week": 33,
+    "datum": "2027-08-14",
+    "zaterdag": "14 aug",
+    "training": "Zomerstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Zomervakantie: 10 juli t/m 22 augustus 2027"
+  },
+  {
+    "week": 34,
+    "datum": "2027-08-21",
+    "zaterdag": "21 aug",
+    "training": "Zomerstop",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "Voetbalkamp; Zomervakantie: 16 augustus t/m 20 augustus 2027"
+  },
+  {
+    "week": 35,
+    "datum": "2027-08-28",
+    "zaterdag": "28 aug",
+    "training": "Training",
+    "wedstrijddag": "Vrij",
+    "bijzonderheden": "23 aug start trainingen, 24 aug 2027 Kickoff avond trainers"
+  },
+  {
+    "week": 36,
+    "datum": "2027-09-04",
+    "zaterdag": "4 sep",
+    "training": "Training",
+    "wedstrijddag": "Competitie 2027-2028",
+    "bijzonderheden": "Start fase 1 pupillen / junioren"
+  }
+]

@@ -7,10 +7,10 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <section class="sectie club-intro">
+  <div id="kop-plek"></div>
+  <main id="hoofdinhoud">
+    <section class="sectie club-intro paginakop">
       <div class="binnen">
-        <a href="index.html"><img src="assets/clublogo.png" alt="ASV De Dijk" width="100"></a>
         <p class="nieuws-label" id="nieuws-label"></p>
         <h1 id="pagina-titel">Laden…</h1>
       </div>
@@ -18,10 +18,12 @@
     <section class="sectie">
       <div class="binnen">
         <article class="pagina-tekst" id="pagina-inhoud"></article>
-        <p><a class="knop knop-rood" href="index.html#nieuws">Terug naar het nieuws</a></p>
+        <p class="midden"><a class="knop knop-rood" href="index.html#nieuws">Terug naar het nieuws</a></p>
       </div>
     </section>
   </main>
+  <div id="voet-plek"></div>
+  <script src="kop.js"></script>
   <script src="markdown.js"></script>
   <script src="nieuws.js"></script>
 </body>

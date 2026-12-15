@@ -405,3 +405,69 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
 #lid-worden .aansluit span{display:block;padding:12px 4px;color:#fff;font-size:clamp(.85rem,1.5vw,1.2rem);text-align:center;overflow-wrap:anywhere;}
 #lid-worden .aansluit:hover{background-image:none;filter:brightness(.92);}
 #lid-worden .aansluit:focus-visible{outline:3px solid white;outline-offset:3px;}
+
+/* ============================================================
+   Aanvullingen: subpagina's, tabellen, jaaragenda,
+   sponsorcarrousel en de witte agenda-items in de kalender.
+   ============================================================ */
+
+/* ---------- Subpagina's krijgen dezelfde kop als de homepage ---------- */
+.pagina-tekst { max-width: 52rem; }
+.pagina-tekst h2:first-child, .pagina-tekst h3:first-child { margin-top: 0; }
+.paginakop h1 { font-size: clamp(30px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -.045em; font-weight: 900; color: #fff; margin: 0; }
+.paginakop .eyebrow { color: #fff; }
+.paginakop .nieuws-label { color: #fff; }
+
+/* ---------- Tabellen in paginateksten en op de jaaragenda ---------- */
+.tabel-schuif { overflow-x: auto; margin: 0 0 1.5em; -webkit-overflow-scrolling: touch; }
+.pagina-tabel { border-collapse: collapse; width: 100%; min-width: 34rem; text-align: left; font-size: .95rem; background: #fff; }
+.pagina-tabel th, .pagina-tabel td { border: 1px solid #d8dade; padding: 10px 12px; vertical-align: top; }
+.pagina-tabel th { background: var(--kleur-donker); color: #fff; font-weight: 800; }
+.pagina-tabel tbody tr:nth-child(even) td { background: #f4f5f7; }
+.pagina-tabel a { text-decoration: underline; }
+
+/* ---------- Jaaragenda ---------- */
+.agenda-week { font-weight: 800; white-space: nowrap; }
+.pagina-tabel tr.agenda-geweest td { color: #8a8d93; }
+.pagina-tabel tr.agenda-nu td { background: #fff3f5; box-shadow: inset 0 0 0 2px var(--kleur-hoofd); font-weight: 700; color: #111; }
+
+/* ---------- Kalender: witte agenda-items met zwarte letters ---------- */
+#kalender .agenda li,
+#kalender .agenda li:nth-child(even),
+.kalender .agenda li,
+.kalender .agenda li:nth-child(even) {
+  background: #fff;
+  background-image: none;
+  color: #111;
+  border: 1px solid #ffffff;
+}
+#kalender .agenda li .tijd, .kalender .agenda li .tijd { color: var(--kleur-hoofd); }
+#kalender .agenda li strong, .kalender .agenda li strong { color: #111; }
+
+/* ---------- Clubshop: tekst en afbeelding klikbaar ---------- */
+.shop-link { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.shop-link:hover { text-decoration-thickness: 2px; }
+.kit a { display: block; }
+.kit a:focus-visible, .shop-link:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+
+/* ---------- Veelgestelde vragen op de pagina Lid worden ---------- */
+.vragen { display: grid; gap: 12px; max-width: 54rem; margin: 0 auto; text-align: left; }
+.vraag { background: #fff; border: 1px solid #dfe1e5; border-radius: var(--rand); padding: 0; }
+.vraag > summary { cursor: pointer; list-style: none; padding: 16px 48px 16px 18px; font-weight: 800; position: relative; }
+.vraag > summary::-webkit-details-marker { display: none; }
+.vraag > summary::after { content: "+"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-size: 1.4rem; line-height: 1; color: var(--kleur-hoofd); font-weight: 700; }
+.vraag[open] > summary::after { content: "–"; }
+.vraag > summary:focus-visible { outline: 3px solid var(--kleur-donker); outline-offset: -3px; }
+.vraag p { margin: 0; padding: 0 18px 18px; }
+.vraag a { text-decoration: underline; }
+
+/* ---------- Sponsors: doorlopende carrousel van rechts naar links ---------- */
+.sponsors-carrousel { display: flex; gap: 0; overflow: hidden; grid-template-columns: none; width: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.sponsors-carrousel .sponsor-spoor { display: flex; gap: 24px; padding-right: 24px; flex: 0 0 auto; animation: sponsors-rollen 36s linear infinite; }
+.sponsors-carrousel:hover .sponsor-spoor, .sponsors-carrousel:focus-within .sponsor-spoor { animation-play-state: paused; }
+.sponsors-carrousel .sponsor { flex: 0 0 200px; }
+@keyframes sponsors-rollen { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .sponsors-carrousel .sponsor-spoor { animation: none; }
+  .sponsors-carrousel { overflow-x: auto; }
+}
