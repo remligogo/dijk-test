@@ -261,23 +261,12 @@ function startMenu() {
 }
 
 /* De pagina's zetten <div id="kop-plek"></div> en <div id="voet-plek"></div> neer. */
-/* De kop krijgt een witte ondergrond zodra de pagina gescrold is,
-   anders loopt het menu door de tekst eronder. */
-function volgScrollen() {
-  const kop = document.querySelector(".kop");
-  if (!kop) return;
-  const bijwerken = () => kop.classList.toggle("kop-vast", window.scrollY > 24);
-  bijwerken();
-  addEventListener("scroll", bijwerken, { passive: true });
-}
-
 bouwProefbalk();
 const kopPlek = document.getElementById("kop-plek");
 if (kopPlek) bouwKop(kopPlek);
 const voetPlek = document.getElementById("voet-plek");
 if (voetPlek) bouwVoet(voetPlek);
 startMenu();
-volgScrollen();
 
 /* Rasterfase: alle gekleurde vlakken delen dezelfde documentcoördinaten. */
 let rasterFrame=0;

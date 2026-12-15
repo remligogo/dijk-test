@@ -610,15 +610,3 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
 .knop-rand { box-shadow: inset 0 0 0 2px var(--kleur-donker); }
 @media (max-width: 600px) { .keuzes { flex-direction: column; } .keuze { width: 100%; } }
 
-/* ---------- Kop leesbaar houden tijdens scrollen ----------
-   De kop zweeft over de pagina en is doorzichtig. Boven aan de pagina
-   is dat mooi, maar zodra je langs tekst scrolt, loopt het door elkaar.
-   Daarom krijgt de kop een witte ondergrond zodra er gescrold wordt. */
-.kop.kop-vast { top: 0; margin-top: 0; width: 100%; max-width: none; }
-.kop.kop-vast .kop-binnen::before {
-  inset: 0 -50vw;
-  background-color: #fff;
-  mask-image: none;
-  -webkit-mask-image: none;
-  box-shadow: 0 4px 16px rgba(10, 4, 107, .10);
-}
