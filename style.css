@@ -610,3 +610,24 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
 .knop-rand { box-shadow: inset 0 0 0 2px var(--kleur-donker); }
 @media (max-width: 600px) { .keuzes { flex-direction: column; } .keuze { width: 100%; } }
 
+
+/* ---------- Het formulier in een blauw vlak, net als de paginateksten ----------
+   De invulvelden zelf blijven wit: daarin typ je, en dat moet goed leesbaar zijn. */
+.formulier {
+  background: var(--kleur-donker);
+  color: #fff;
+  border-radius: var(--rand);
+  padding: clamp(24px, 4vw, 48px);
+}
+.formulier legend { color: #fff; }
+.formulier .veld label, .formulier .veld-kop { color: #fff; }
+.formulier .verplicht { color: #ff8fa3; }
+.formulier .veld-uitleg { color: #ccd0f2; }
+.formulier .veld-fout { color: #ffd3da; }
+.formulier .veld [aria-invalid="true"] { border-color: #ff8fa3; }
+.formulier label.keuze, .formulier label.keuze span { color: var(--kleur-tekst); }
+.formulier .keuze:hover { border-color: #fff; }
+.formulier .keuze:has(input:focus-visible),
+.formulier .veld input:focus-visible,
+.formulier .veld select:focus-visible,
+.formulier .veld textarea:focus-visible { outline-color: #fff; border-color: #fff; }
