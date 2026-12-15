@@ -631,3 +631,33 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
 .formulier .veld input:focus-visible,
 .formulier .veld select:focus-visible,
 .formulier .veld textarea:focus-visible { outline-color: #fff; border-color: #fff; }
+
+/* ============================================================
+   Pagina Lid worden: het overzicht en de veelgestelde vragen
+   in blauwe vlakken, met een rode kop boven de tabel.
+   ============================================================ */
+#lidmaatschappen .tabel-schuif {
+  background: var(--kleur-donker);
+  border-radius: var(--rand);
+  padding: clamp(16px, 3vw, 30px);
+}
+#lidmaatschappen .pagina-tabel { background: transparent; color: #fff; }
+#lidmaatschappen .pagina-tabel td { color: #fff; border-color: rgba(255, 255, 255, .28); }
+#lidmaatschappen .pagina-tabel tbody tr:nth-child(even) td { background: rgba(255, 255, 255, .08); }
+#lidmaatschappen .pagina-tabel tbody tr:nth-child(odd) td { background: transparent; }
+#lidmaatschappen .pagina-tabel thead th {
+  background: var(--kleur-hoofd);
+  color: #fff;
+  border-color: var(--kleur-hoofd);
+}
+
+/* Het blok In 3 stappen lid stond te ver van het overzicht af. */
+#in-3-stappen { padding-top: clamp(20px, 2.4vw, 34px); }
+
+/* De vragen in blauwe vlakken met witte letters. */
+#goed-om-te-weten .vraag { background: var(--kleur-donker); border-color: var(--kleur-donker); }
+#goed-om-te-weten .vraag > summary { color: #fff; }
+#goed-om-te-weten .vraag > summary::after { color: #fff; }
+#goed-om-te-weten .vraag p { color: #fff; }
+#goed-om-te-weten .vraag a { color: #fff; }
+#goed-om-te-weten .vraag > summary:focus-visible { outline-color: #fff; }
