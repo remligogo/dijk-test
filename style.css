@@ -661,3 +661,67 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
 #goed-om-te-weten .vraag p { color: #fff; }
 #goed-om-te-weten .vraag a { color: #fff; }
 #goed-om-te-weten .vraag > summary:focus-visible { outline-color: #fff; }
+
+/* ---------- Volgende wedstrijd even groot als Wedstrijduitslagen ---------- */
+.sub-titel {
+  text-transform: none;
+  letter-spacing: -.045em;
+  font-size: clamp(32px, 4vw, 54px);
+  margin: 56px 0 28px;
+}
+
+/* ============================================================
+   Trainingsschema: zoeken, dagknoppen en de regels per veld
+   ============================================================ */
+.ts-zoek { max-width: 46rem; margin: 0 auto 24px; text-align: left; }
+.ts-zoek label { display: block; font-weight: 700; margin-bottom: 6px; }
+.ts-zoek input {
+  width: 100%; padding: 13px 15px; font: inherit; color: var(--kleur-tekst);
+  background: #fff; border: 2px solid var(--kleur-donker); border-radius: 12px;
+}
+.ts-zoek input:focus-visible { outline: 3px solid var(--kleur-hoofd); outline-offset: 2px; }
+
+.ts-dagen { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 0 0 14px; }
+.ts-dag {
+  font: inherit; font-weight: 800; cursor: pointer;
+  padding: 11px 18px; border-radius: 999px;
+  border: 2px solid var(--kleur-donker); background: #fff; color: var(--kleur-donker);
+}
+.ts-dag:hover { background: #eef0ff; }
+.ts-dag:focus-visible { outline: 3px solid var(--kleur-hoofd); outline-offset: 2px; }
+.ts-dag-actief { background: var(--kleur-donker); color: #fff; }
+.ts-vandaag {
+  font-size: .7rem; text-transform: uppercase; letter-spacing: .07em;
+  background: var(--kleur-hoofd); color: #fff; border-radius: 999px; padding: 2px 7px; vertical-align: 2px;
+}
+.ts-dag-actief .ts-vandaag { background: #fff; color: var(--kleur-hoofd); }
+
+.ts-telling { text-align: center; color: var(--kleur-grijs); margin: 0 0 24px; font-size: .92rem; }
+
+.ts-veldvak {
+  background: var(--kleur-donker); color: #fff;
+  border-radius: var(--rand); padding: clamp(18px, 3vw, 28px);
+  margin: 0 auto 18px; max-width: 52rem; text-align: left;
+}
+.ts-veldkop {
+  color: #fff; font-size: clamp(19px, 2.2vw, 25px); margin: 0 0 14px;
+  padding-bottom: 8px; border-bottom: 3px solid var(--kleur-hoofd); letter-spacing: -.02em;
+}
+.ts-regel {
+  display: grid; grid-template-columns: 7.5rem 1fr auto; gap: 4px 18px; align-items: baseline;
+  padding: 11px 0; border-bottom: 1px solid rgba(255, 255, 255, .18);
+}
+.ts-regel:last-child { border-bottom: 0; padding-bottom: 0; }
+.ts-tijd { font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ts-wie { font-weight: 500; }
+.ts-plek { font-size: .82rem; color: #ccd0f2; text-align: right; white-space: nowrap; }
+.ts-leeg { color: #ccd0f2; margin: 0; }
+
+@media (max-width: 640px) {
+  .ts-regel { grid-template-columns: 1fr auto; }
+  .ts-tijd { grid-column: 1; }
+  .ts-plek { grid-column: 2; grid-row: 1; }
+  .ts-wie { grid-column: 1 / -1; }
+  .ts-dagen { gap: 6px; }
+  .ts-dag { padding: 9px 13px; font-size: .9rem; }
+}

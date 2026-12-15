@@ -21,7 +21,7 @@ const MENU = [
       { tekst: "Programma", link: "programma.html" },
       { tekst: "Afgelastingen", link: "pagina.html?p=wedstrijden/afgelastingen" },
       { tekst: "Uitslagen", link: "uitslagen.html" },
-      { tekst: "Trainingsschema 2026/2027", link: "pagina.html?p=wedstrijden/trainingsschema" },
+      { tekst: "Trainingsschema 2026/2027", link: "trainingsschema.html" },
       { tekst: "Toernooiagenda", link: "pagina.html?p=wedstrijden/toernooiagenda" },
       { tekst: "Voetbalkampen", link: "pagina.html?p=wedstrijden/voetbalkampen" },
       { tekst: "Jaar Agenda", link: "jaaragenda.html" }

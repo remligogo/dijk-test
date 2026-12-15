@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Testsite: houd zoekmachines weg. Weghalen zodra dit de echte site wordt. -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Trainingsschema | ASV De Dijk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="kop-plek"></div>
+  <main id="hoofdinhoud">
+
+    <section class="sectie club-intro paginakop">
+      <div class="binnen">
+        <span class="eyebrow">Wedstrijden</span>
+        <h1>Trainingsschema <span id="ts-seizoen"></span></h1>
+      </div>
+    </section>
+
+    <section class="sectie">
+      <div class="binnen">
+
+        <div class="ts-zoek">
+          <label for="ts-veld">Zoek je team of training</label>
+          <input type="search" id="ts-veld" placeholder="Bijvoorbeeld O13, MO12 of keeper" autocomplete="off" spellcheck="false">
+          <p class="veld-uitleg" id="ts-hint">Typ een team om alle trainingen van dat team te zien, op alle dagen.</p>
+        </div>
+
+        <div class="ts-dagen" id="ts-dagen" role="tablist" aria-label="Kies een dag"></div>
+
+        <p class="ts-telling" id="ts-telling" role="status"></p>
+
+        <div id="ts-lijst">Laden…</div>
+
+        <p class="klein midden" id="ts-voet"></p>
+        <p class="midden"><a class="knop knop-rood" href="index.html">Terug naar de homepage</a></p>
+      </div>
+    </section>
+  </main>
+  <div id="voet-plek"></div>
+  <script src="kop.js"></script>
+  <script src="trainingsschema.js"></script>
+</body>
+</html>

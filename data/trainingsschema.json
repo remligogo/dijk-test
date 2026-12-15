@@ -1,0 +1,656 @@
+{
+  "seizoen": "2026/2027",
+  "versie": "M11 · 9 december 2026",
+  "bron": "Overgenomen van de vijf dagafbeeldingen op asvdedijk.nl",
+  "velddelen": "A + B = beide delen · A–D = het hele veld",
+  "trainingen": [
+    {
+      "dag": "Maandag",
+      "veld": "Veld 1",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "A + B",
+      "wie": "O8-1 t/m O8-4"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 1",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "C + D",
+      "wie": "O10-4 t/m O10-6"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 1",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B",
+      "wie": "O13-2"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 1",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "C + D",
+      "wie": "O13-1"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "A + B",
+      "wie": "O14-1za"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "C + D",
+      "wie": "O15-1za"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 2",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "A + B",
+      "wie": "O10-2 en O10-3"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 2",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "C + D",
+      "wie": "WZ"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 2",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B",
+      "wie": "O10-1 en O11-6"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 2",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "C + D",
+      "wie": "O12-1 en O12-2"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 2",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "A + B",
+      "wie": "O16-1za"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 2",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "C + D",
+      "wie": "O16-2za"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 3",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "A–D",
+      "wie": "Minileague en instuif"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 3",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B",
+      "wie": "O13-4 en O13-5"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 3",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "C + D",
+      "wie": "O11-1 en O11-2"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 3",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "A + B",
+      "wie": "O14-2za"
+    },
+    {
+      "dag": "Maandag",
+      "veld": "Veld 3",
+      "van": "18:45",
+      "tot": "20:00",
+      "velddeel": "C",
+      "wie": "Kicks Fit"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 1",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "A–D",
+      "wie": "O9-1 t/m O9-5"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 1",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B",
+      "wie": "O12-3 en O12-4"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 1",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "C + D",
+      "wie": "O13-3"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "A + B",
+      "wie": "O16-1za"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "C + D",
+      "wie": "O14-1za"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 1",
+      "van": "20:30",
+      "tot": "22:00",
+      "velddeel": "A–D",
+      "wie": "Za. 1"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 2",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "C + D",
+      "wie": "WZ"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 2",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B + C",
+      "wie": "O11-3 t/m O11-5"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 2",
+      "van": "20:30",
+      "tot": "22:00",
+      "velddeel": "A + B",
+      "wie": "Vr 30+"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 2",
+      "van": "20:30",
+      "tot": "22:00",
+      "velddeel": "C + D",
+      "wie": "Zo.2"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 3",
+      "van": "16:30",
+      "tot": "17:00",
+      "velddeel": "A–D",
+      "wie": "Techniektraining MO8 t/m MO11"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 3",
+      "van": "17:00",
+      "tot": "18:00",
+      "velddeel": "A",
+      "wie": "MO9"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 3",
+      "van": "17:00",
+      "tot": "18:00",
+      "velddeel": "B",
+      "wie": "MO10"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 3",
+      "van": "17:00",
+      "tot": "18:00",
+      "velddeel": "C + D",
+      "wie": "MO11-1"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 3",
+      "van": "18:00",
+      "tot": "19:15",
+      "velddeel": "A + B",
+      "wie": "MO12-1"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 3",
+      "van": "18:00",
+      "tot": "19:15",
+      "velddeel": "C + D",
+      "wie": "MO12-2"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 3",
+      "van": "19:15",
+      "tot": "20:30",
+      "velddeel": "A + B",
+      "wie": "MO15-1"
+    },
+    {
+      "dag": "Dinsdag",
+      "veld": "Veld 3",
+      "van": "19:15",
+      "tot": "20:30",
+      "velddeel": "C + D",
+      "wie": "MO17-1"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 1",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "A + B",
+      "wie": "O8-1 t/m O8-4"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 1",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "C + D",
+      "wie": "O10-4 t/m O10-6"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 1",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B",
+      "wie": "O13-2"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 1",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "C + D",
+      "wie": "O13-1"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:00",
+      "velddeel": "A + B",
+      "wie": "O16-1zo"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:00",
+      "velddeel": "C + D",
+      "wie": "O14-2za"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 2",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "A + B",
+      "wie": "O10-2 en O10-3"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 2",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "C + D",
+      "wie": "WZ"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 2",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B",
+      "wie": "O10-1 en O11-6"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 2",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "C + D",
+      "wie": "O12-1 en O12-2"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 2",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "A–D",
+      "wie": "O15-1za"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 3",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "A–D",
+      "wie": "Minileague en instuif"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 3",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B",
+      "wie": "O13-4 en O13-5"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 3",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "C + D",
+      "wie": "O11-1 en O11-2"
+    },
+    {
+      "dag": "Woensdag",
+      "veld": "Veld 3",
+      "van": "19:00",
+      "tot": "20:00",
+      "velddeel": "A–D",
+      "wie": "45+2 7x7"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 1",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "A–D",
+      "wie": "O9-1 t/m O9-5"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 1",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B",
+      "wie": "O13-2"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 1",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "C + D",
+      "wie": "O13-3"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "A + B",
+      "wie": "O15-1za"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "C + D",
+      "wie": "O14-1za"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 1",
+      "van": "20:30",
+      "tot": "22:00",
+      "velddeel": "A–D",
+      "wie": "Za. 1"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 2",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "C + D",
+      "wie": "WZ"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 2",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "A + B + C",
+      "wie": "O11-3 t/m O11-5"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 2",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "D",
+      "wie": "O12-3 + O12-4"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 2",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "A + B",
+      "wie": "O16-1za"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 2",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "C + D",
+      "wie": "O16-2za"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 3",
+      "van": "16:30",
+      "tot": "17:00",
+      "velddeel": "A–D",
+      "wie": "Techniektraining MO8 t/m MO11"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 3",
+      "van": "17:00",
+      "tot": "18:00",
+      "velddeel": "A",
+      "wie": "MO9"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 3",
+      "van": "17:00",
+      "tot": "18:00",
+      "velddeel": "B",
+      "wie": "MO10"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 3",
+      "van": "17:00",
+      "tot": "18:00",
+      "velddeel": "C + D",
+      "wie": "MO11-1"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 3",
+      "van": "18:00",
+      "tot": "19:15",
+      "velddeel": "A + B",
+      "wie": "MO12-1"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 3",
+      "van": "18:00",
+      "tot": "19:15",
+      "velddeel": "C + D",
+      "wie": "MO13-1"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 3",
+      "van": "19:15",
+      "tot": "20:30",
+      "velddeel": "A + B",
+      "wie": "MO15-1"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 3",
+      "van": "19:15",
+      "tot": "20:30",
+      "velddeel": "C + D",
+      "wie": "MO17-1"
+    },
+    {
+      "dag": "Donderdag",
+      "veld": "Veld 3",
+      "van": "20:30",
+      "tot": "21:45",
+      "velddeel": "C + D",
+      "wie": "Kicks Fit"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 1",
+      "van": "16:30",
+      "tot": "17:30",
+      "velddeel": "A–D",
+      "wie": "Techniektraining O8 en O9"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 1",
+      "van": "17:45",
+      "tot": "18:45",
+      "velddeel": "A–D",
+      "wie": "Techniektraining O10 en O11"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "A + B",
+      "wie": "O16-1zo"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 1",
+      "van": "18:45",
+      "tot": "20:15",
+      "velddeel": "C + D",
+      "wie": "O14-2za"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 1",
+      "van": "20:30",
+      "tot": "22:00",
+      "velddeel": "A–D",
+      "wie": "45+-1 7x7"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 2",
+      "van": "16:00",
+      "tot": "17:00",
+      "velddeel": "A + B",
+      "wie": "Keepertraining O8 t/m O10"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 2",
+      "van": "16:00",
+      "tot": "17:15",
+      "velddeel": "C + D",
+      "wie": "WZ"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 2",
+      "van": "17:00",
+      "tot": "18:00",
+      "velddeel": "A + B",
+      "wie": "Keepertraining O11 t/m O13"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 2",
+      "van": "17:15",
+      "tot": "18:30",
+      "velddeel": "C + D",
+      "wie": "O13-1"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 2",
+      "van": "18:00",
+      "tot": "19:00",
+      "velddeel": "A + B",
+      "wie": "Keepertraining bovenbouw"
+    },
+    {
+      "dag": "Vrijdag",
+      "veld": "Veld 2",
+      "van": "19:30",
+      "tot": "21:00",
+      "velddeel": "A–D",
+      "wie": "Zo.2, 3 en 4"
+    }
+  ]
+}
