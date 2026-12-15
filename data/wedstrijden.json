@@ -1,23 +1,301 @@
 {
-  "_uitleg": "Voorbeeldgegevens: een momentopname van asvdedijk.nl op 13 december 2026. Later vervangt de koppeling met Sportlink Club.Dataservice dit bestand.",
+  "_uitleg": "Momentopname van de wedstrijdgegevens van asvdedijk.nl op 15 december 2026. Later komt dit uit Sportlink Club.Dataservice.",
   "volgende": {
-    "thuis": "De Dijk O12-3",
-    "uit": "DRC O12-2",
-    "datum": "14-12-2026",
-    "tijd": "17:30",
-    "locatie": "Schellingwouderdijk 220, Amsterdam"
+    "thuis": "Meer De sv. O13-1",
+    "uit": "De Dijk O13-3",
+    "datum": "15-12-2026",
+    "tijd": "18:00",
+    "locatie": "Uitwedstrijd"
   },
-  "uitslagen": [
-    { "thuis": "De Dijk 1", "uit": "SVW 27 1", "stand": "3-4" },
-    { "thuis": "De Dijk MO17-1", "uit": "OSV MO17-1", "stand": "5-2" },
-    { "thuis": "AFC IJburg MO15-1", "uit": "De Dijk MO15-1", "stand": "4-0" },
-    { "thuis": "De Dijk MO11-1", "uit": "ASC De Volewijckers MO11-1", "stand": "6-4" },
-    { "thuis": "De Dijk O15-1", "uit": "NFC O15-1", "stand": "4-5" },
-    { "thuis": "De Dijk O16-2", "uit": "FC Weesp O16-1", "stand": "0-2" }
+  "programma": [
+    {
+      "thuis": "De Dijk MO17-1",
+      "uit": "AFC IJburg MO17-1",
+      "datum": "2026-12-19",
+      "tijd": "12:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "KFC MO15-2",
+      "uit": "De Dijk MO15-1",
+      "datum": "2026-12-15",
+      "tijd": "18:45",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "ASV Arsenal O16-2 (zon)",
+      "uit": "De Dijk O16-1 (zon)",
+      "datum": "2026-12-20",
+      "tijd": "12:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "ASC De Volewijckers O16-1",
+      "uit": "De Dijk O16-2",
+      "datum": "2026-12-19",
+      "tijd": "12:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "ASC De Volewijckers O14-1",
+      "uit": "De Dijk O14-2",
+      "datum": "2026-12-19",
+      "tijd": "12:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "Meer De sv. O13-1",
+      "uit": "De Dijk O13-3",
+      "datum": "2026-12-15",
+      "tijd": "18:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "Zuidoost United O13-1",
+      "uit": "De Dijk O13-4",
+      "datum": "2026-12-19",
+      "tijd": "11:45",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk O13-5",
+      "uit": "Buitenboys sc. O13-8",
+      "datum": "2026-12-19",
+      "tijd": "12:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "ZVC '22 O11-1",
+      "uit": "De Dijk O11-1",
+      "datum": "2026-12-19",
+      "tijd": "10:15",
+      "soort": "Competitie"
+    }
   ],
-  "agenda": [
-    { "tijd": "16:00", "titel": "Training", "tekst": "Balcontrole, passeren en positiespel." },
-    { "tijd": "14:00", "titel": "Evaluatie", "tekst": "Opbouwen van achteruit en drukmomenten." },
-    { "tijd": "10:00", "titel": "Kersttoernooi", "tekst": "Jeugd speelt een toernooi in de hal." }
+  "uitslagen": [
+    {
+      "thuis": "De Dijk 1",
+      "uit": "SVW 27 1",
+      "stand": "3 - 4",
+      "datum": "2026-12-12",
+      "tijd": "14:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "CTO '70 vv 2 (zon)",
+      "uit": "De Dijk 2 (zon)",
+      "stand": "1 - 1",
+      "datum": "2026-12-13",
+      "tijd": "11:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "Meteoor De sv. 3 (zon)",
+      "uit": "De Dijk 4 (zon)",
+      "stand": "1 - 4",
+      "datum": "2026-12-13",
+      "tijd": "12:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk Flamingo's",
+      "uit": "De Dijk Kolibries",
+      "stand": "-",
+      "datum": "2026-12-12",
+      "tijd": "12:15",
+      "soort": "Vriendschappelijk"
+    },
+    {
+      "thuis": "De Dijk IJsvogels",
+      "uit": "De Dijk Toekans",
+      "stand": "-",
+      "datum": "2026-12-12",
+      "tijd": "12:15",
+      "soort": "Vriendschappelijk"
+    },
+    {
+      "thuis": "De Dijk MO17-1",
+      "uit": "OSV MO17-1",
+      "stand": "5 - 2",
+      "datum": "2026-12-12",
+      "tijd": "14:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "AFC IJburg MO15-1",
+      "uit": "De Dijk MO15-1",
+      "stand": "4 - 0",
+      "datum": "2026-12-12",
+      "tijd": "13:40",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "IVV MO12-1",
+      "uit": "De Dijk MO12-1",
+      "stand": "2 - 5",
+      "datum": "2026-12-12",
+      "tijd": "9:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk MO11-1",
+      "uit": "ASC De Volewijckers MO11-1",
+      "stand": "6 - 4",
+      "datum": "2026-12-12",
+      "tijd": "10:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "Abcoude fc O16-1 (zon)",
+      "uit": "De Dijk O16-1 (zon)",
+      "stand": "7 - 3",
+      "datum": "2026-12-13",
+      "tijd": "11:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk O16-1",
+      "uit": "RODA '23 Rksv O16-1",
+      "stand": "1 - 3",
+      "datum": "2026-12-12",
+      "tijd": "19:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk O16-2",
+      "uit": "FC Weesp O16-1",
+      "stand": "0 - 2",
+      "datum": "2026-12-12",
+      "tijd": "10:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk O15-1",
+      "uit": "NFC O15-1",
+      "stand": "4 - 5",
+      "datum": "2026-12-12",
+      "tijd": "12:45",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "Buitenboys sc. O14-2",
+      "uit": "De Dijk O14-1",
+      "stand": "3 - 2",
+      "datum": "2026-12-08",
+      "tijd": "19:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "AS'80 O14-4",
+      "uit": "De Dijk O14-2",
+      "stand": "3 - 3",
+      "datum": "2026-12-12",
+      "tijd": "8:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk O13-1",
+      "uit": "Onze Gezellen O13-1",
+      "stand": "Afgelast",
+      "datum": "",
+      "tijd": "",
+      "soort": "Beker"
+    },
+    {
+      "thuis": "AFC IJburg O13-1",
+      "uit": "De Dijk O13-1",
+      "stand": "5 - 3",
+      "datum": "2026-12-08",
+      "tijd": "18:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk O13-2",
+      "uit": "AFC IJburg O13-3",
+      "stand": "2 - 0",
+      "datum": "2026-12-12",
+      "tijd": "12:45",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk O13-2",
+      "uit": "Swift O13-3",
+      "stand": "0 - 3",
+      "datum": "2026-12-08",
+      "tijd": "18:45",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "DTA Fortius asv O13-6",
+      "uit": "De Dijk O13-3",
+      "stand": "2 - 3",
+      "datum": "2026-12-12",
+      "tijd": "10:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "Diemen sv. O13-2",
+      "uit": "De Dijk O13-4",
+      "stand": "11 - 1",
+      "datum": "2026-12-12",
+      "tijd": "11:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "ASC De Volewijckers O13-3",
+      "uit": "De Dijk O13-5",
+      "stand": "15 - 1",
+      "datum": "2026-12-12",
+      "tijd": "12:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk O12-1",
+      "uit": "De Dijk O12-4",
+      "stand": "-",
+      "datum": "2026-12-12",
+      "tijd": "12:15",
+      "soort": "Vriendschappelijk"
+    },
+    {
+      "thuis": "De Dijk O12-3",
+      "uit": "DRC O12-2",
+      "stand": "8 - 3",
+      "datum": "2026-12-14",
+      "tijd": "17:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "ZVC '22 VR30+2",
+      "uit": "De Dijk VR30+1",
+      "stand": "1 - 0",
+      "datum": "2026-12-11",
+      "tijd": "20:30",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "Kadoelen sv. VR30+1",
+      "uit": "De Dijk VR30+1",
+      "stand": "1 - 0",
+      "datum": "2026-12-11",
+      "tijd": "22:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "De Dijk VR30+1",
+      "uit": "Purmerend VR30+2",
+      "stand": "0 - 1",
+      "datum": "2026-12-11",
+      "tijd": "21:00",
+      "soort": "Competitie"
+    },
+    {
+      "thuis": "Westzaan VR30+2",
+      "uit": "De Dijk VR30+1",
+      "stand": "1 - 0",
+      "datum": "2026-12-11",
+      "tijd": "21:30",
+      "soort": "Competitie"
+    }
   ]
 }

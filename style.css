@@ -471,3 +471,56 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
   .sponsors-carrousel .sponsor-spoor { animation: none; }
   .sponsors-carrousel { overflow-x: auto; }
 }
+
+/* ============================================================
+   Blauwe tekstvlakken op de subpagina's, en de pagina's
+   Programma en Uitslagen.
+   ============================================================ */
+
+/* De tekst van een subpagina staat in een blauw vlak met witte letters. */
+.pagina-tekst,
+.wed-vlak {
+  background: var(--kleur-donker);
+  color: #fff;
+  border-radius: var(--rand);
+  padding: clamp(24px, 4vw, 48px);
+  margin: 0 auto 2rem;
+}
+.pagina-tekst h2, .pagina-tekst h3, .pagina-tekst h4,
+.pagina-tekst h5, .pagina-tekst h6, .pagina-tekst strong { color: #fff; }
+.pagina-tekst h2 { font-size: clamp(22px, 2.6vw, 32px); letter-spacing: -.02em; }
+.pagina-tekst h3 { font-size: clamp(19px, 2.1vw, 25px); }
+.pagina-tekst a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.pagina-tekst a:hover { text-decoration-thickness: 2px; }
+.pagina-tekst a:focus-visible, .wed-vlak a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.pagina-tekst li::marker { color: #fff; }
+.pagina-tekst img { max-width: 100%; height: auto; border-radius: 8px; background: #fff; }
+
+/* Tabellen blijven licht, anders zijn ze onleesbaar op het blauw. */
+.pagina-tekst .pagina-tabel th { background: #0a046b; }
+.pagina-tekst .pagina-tabel td { color: var(--kleur-tekst); }
+.pagina-tekst .pagina-tabel a { color: var(--kleur-donker); }
+
+/* ---------- Programma en Uitslagen ---------- */
+.wed-vlak { text-align: left; }
+.wed-datum { color: #fff; font-size: clamp(18px, 2.2vw, 24px); margin: 1.6em 0 .6em; letter-spacing: -.02em; }
+.wed-datum:first-child { margin-top: 0; }
+.wed-tabel { min-width: 30rem; }
+.wed-tabel td { vertical-align: middle; color: var(--kleur-tekst); }
+.wed-team { width: 40%; }
+.wed-team span { display: inline-block; vertical-align: middle; max-width: calc(100% - 56px); }
+.wed-team .team-logo { vertical-align: middle; width: 34px; height: 34px; }
+.wed-team-rechts { text-align: right; }
+.wed-team-rechts .team-logo { margin-left: 10px; }
+.wed-team-links { text-align: left; }
+.wed-team-links .team-logo { margin-right: 10px; }
+.wed-eigen { font-weight: 800; }
+.wed-midden { text-align: center; white-space: nowrap; width: 20%; }
+.wed-stand { font-size: 1.25rem; font-weight: 900; color: var(--kleur-donker); }
+.wed-tijd { font-size: 1.1rem; font-weight: 800; color: var(--kleur-donker); }
+.wed-afgelast { font-size: .95rem; color: var(--kleur-hoofd); }
+.wed-soort { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--kleur-grijs); }
+@media (max-width: 600px) {
+  .wed-team span { max-width: calc(100% - 44px); font-size: .9rem; }
+  .wed-team .team-logo { width: 26px; height: 26px; }
+}

@@ -93,7 +93,6 @@ if (sponsorLijst) {
 
 /* ---------- 2. Wedstrijden ---------- */
 const melding = document.getElementById("data-melding");
-if (melding) melding.textContent = "Voorbeeldgegevens: momentopname van asvdedijk.nl op 13 december 2026. De agenda is verzonnen.";
 
 if (document.getElementById("volgende-wedstrijd")) fetch("data/wedstrijden.json", { cache: "no-cache" })
   .then((antwoord) => {
@@ -105,7 +104,7 @@ if (document.getElementById("volgende-wedstrijd")) fetch("data/wedstrijden.json"
     /* Als je het bestand dubbelklikt, blokkeert de browser het laden van losse bestanden.
        Start dan een klein lokaal servertje (zie README) of gebruik de reserve hieronder. */
     toonWedstrijden(reserveData);
-    melding.textContent = "Let op: voorbeeldgegevens uit de reserve. Zie de README om het echte bestand te laden.";
+    if (melding) melding.textContent = "Let op: voorbeeldgegevens uit de reserve. Zie de README om het echte bestand te laden.";
   });
 
 /* Logo van een team: eerst het opgegeven logo, anders het De Dijk-logo, anders een rondje met initialen */
@@ -140,6 +139,7 @@ function maakTeam(naam, logo, klasse) {
 }
 
 function toonWedstrijden(data) {
+  if (melding) melding.textContent = data._uitleg || "Voorbeeldgegevens.";
   const v = data.volgende;
   const blok = document.getElementById("volgende-wedstrijd");
   blok.textContent = "";

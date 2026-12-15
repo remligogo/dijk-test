@@ -1,4 +1,6 @@
-/* Toont een pagina uit content/paginas/<naam>.md  ->  pagina.html?p=<naam>
+/* Toont een pagina uit content/paginas/<map>/<naam>.md
+   ->  pagina.html?p=<map>/<naam>, bijvoorbeeld pagina.html?p=leden/contributie
+   De mappen volgen de menu-onderdelen: wedstrijden, leden, meiden, clubinfo, overig.
    De opbouw van de tekst staat in markdown.js. */
 
 const titelEl = document.getElementById("pagina-titel");
@@ -10,7 +12,7 @@ function toonFout(tekst) {
 }
 
 const naam = new URLSearchParams(location.search).get("p") || "";
-if (!/^[a-z0-9-]+$/.test(naam)) {
+if (!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(naam)) {
   toonFout("Deze pagina bestaat niet.");
 } else {
   fetch("content/paginas/" + naam + ".md", { cache: "no-cache" })

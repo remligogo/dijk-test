@@ -18,57 +18,56 @@ const MENU = [
   {
     titel: "Wedstrijden",
     items: [
-      { tekst: "Programma", link: "#volgende-wedstrijd" },
-      { tekst: "Afgelastingen", link: "pagina.html?p=afgelastingen" },
-      { tekst: "Uitslagen", link: "#wedstrijden" },
-      { tekst: "Trainingsschema 2026/2027", link: "https://www.asvdedijk.nl/1388/trainingsschema-2026-2027/" },
-      { tekst: "Toernooiagenda", link: "pagina.html?p=toernooiagenda" },
-      { tekst: "Voetbalkampen", link: "pagina.html?p=voetbalkampen" },
+      { tekst: "Programma", link: "programma.html" },
+      { tekst: "Afgelastingen", link: "pagina.html?p=wedstrijden/afgelastingen" },
+      { tekst: "Uitslagen", link: "uitslagen.html" },
+      { tekst: "Trainingsschema 2026/2027", link: "pagina.html?p=wedstrijden/trainingsschema" },
+      { tekst: "Toernooiagenda", link: "pagina.html?p=wedstrijden/toernooiagenda" },
+      { tekst: "Voetbalkampen", link: "pagina.html?p=wedstrijden/voetbalkampen" },
       { tekst: "Jaar Agenda", link: "jaaragenda.html" }
     ]
   },
   {
     titel: "Leden",
     items: [
-      { tekst: "Proeftrainingen formulier", link: "pagina.html?p=proeftrainingen-formulier" },
+      { tekst: "Proeftrainingen formulier", link: "pagina.html?p=leden/proeftrainingen-formulier" },
       { tekst: "Lid worden!", link: "lid-worden.html" },
-      { tekst: "Contributie", link: "pagina.html?p=contributie" },
-      { tekst: "Stadspas", link: "pagina.html?p=stadspas" },
-      { tekst: "Kleding", link: "#clubkleding" },
-      { tekst: "Uitschrijven/overschrijven", link: "pagina.html?p=uitschrijven-overschrijven" }
+      { tekst: "Contributie", link: "pagina.html?p=leden/contributie" },
+      { tekst: "Stadspas", link: "pagina.html?p=leden/stadspas" },
+      { tekst: "Uitschrijven/overschrijven", link: "pagina.html?p=leden/uitschrijven-overschrijven" }
     ]
   },
   {
     titel: "Meiden",
     items: [
-      { tekst: "Kom kennismaken", link: "pagina.html?p=kom-kennismaken" },
-      { tekst: "Meidenteams (jeugd)", link: "pagina.html?p=meidenteams-jeugd" },
-      { tekst: "Vrouwen 30+", link: "pagina.html?p=vrouwen-30plus" },
-      { tekst: "Meidenhub", link: "pagina.html?p=meidenhub" },
-      { tekst: "Meiden van 't IJ toernooi", link: "pagina.html?p=meiden-van-het-ij-toernooi" }
+      { tekst: "Kom kennismaken", link: "pagina.html?p=meiden/kom-kennismaken" },
+      { tekst: "Meidenteams (jeugd)", link: "pagina.html?p=meiden/meidenteams-jeugd" },
+      { tekst: "Vrouwen 30+", link: "pagina.html?p=meiden/vrouwen-30plus" },
+      { tekst: "Meidenhub", link: "pagina.html?p=meiden/meidenhub" },
+      { tekst: "Meiden van 't IJ toernooi", link: "pagina.html?p=meiden/meiden-van-het-ij-toernooi" }
     ]
   },
   { knop: true, tekst: "Lid worden", link: "lid-worden.html" },
   {
     titel: "Clubinfo",
     items: [
-      { tekst: "Historie", link: "pagina.html?p=historie" },
-      { tekst: "Missie en Visie", link: "pagina.html?p=missie-en-visie" },
-      { tekst: "Opleidingsvisie", link: "pagina.html?p=opleidingsvisie" },
-      { tekst: "Sportiviteit en Respect", link: "pagina.html?p=sportiviteit-en-respect" },
-      { tekst: "Sponsors", link: "#sponsors" },
-      { tekst: "Het Dijkgilde", link: "pagina.html?p=het-dijkgilde" }
+      { tekst: "Historie", link: "pagina.html?p=clubinfo/historie" },
+      { tekst: "Missie en Visie", link: "pagina.html?p=clubinfo/missie-en-visie" },
+      { tekst: "Opleidingsvisie", link: "pagina.html?p=clubinfo/opleidingsvisie" },
+      { tekst: "Sportiviteit en Respect", link: "pagina.html?p=clubinfo/sportiviteit-en-respect" },
+      { tekst: "Sponsors", link: "pagina.html?p=clubinfo/sponsors" },
+      { tekst: "Het Dijkgilde", link: "pagina.html?p=clubinfo/het-dijkgilde" }
     ]
   },
   {
     titel: "Overig",
     items: [
-      { tekst: "Inschrijven voor de nieuwsbrief", link: "pagina.html?p=inschrijven-nieuwsbrief" },
-      { tekst: "Formulieren", link: "pagina.html?p=formulieren" },
-      { tekst: "Veldindeling", link: "pagina.html?p=veldindeling" },
+      { tekst: "Inschrijven voor de nieuwsbrief", link: "pagina.html?p=overig/inschrijven-nieuwsbrief" },
+      { tekst: "Formulieren", link: "pagina.html?p=overig/formulieren" },
+      { tekst: "Veldindeling", link: "pagina.html?p=overig/veldindeling" },
       { tekst: "Protocol scouts", link: "https://www.asvdedijk.nl/965/protocol-scouts/" },
-      { tekst: "Documenten", link: "pagina.html?p=documenten" },
-      { tekst: "Gedragscodes", link: "pagina.html?p=gedragscodes" }
+      { tekst: "Documenten", link: "pagina.html?p=overig/documenten" },
+      { tekst: "Gedragscodes", link: "pagina.html?p=overig/gedragscodes" }
     ]
   }
 ];
@@ -173,8 +172,8 @@ function bouwVoet(doel) {
 
   const kolommen = [
     { kop: "ASV De Dijk", regels: [["Schellingwouderdijk 220", ""], ["1023 NL Amsterdam", ""]] },
-    { kop: "Snelle links", regels: [["Nieuws", "#nieuws"], ["Wedstrijden", "#wedstrijden"], ["Lid worden", "lid-worden.html"], ["Jaaragenda", "jaaragenda.html"]] },
-    { kop: "Informatie", regels: [["Contributie", "pagina.html?p=contributie"], ["Gedragscodes", "pagina.html?p=gedragscodes"], ["Sportiviteit en Respect", "pagina.html?p=sportiviteit-en-respect"]] }
+    { kop: "Snelle links", regels: [["Nieuws", "#nieuws"], ["Programma", "programma.html"], ["Uitslagen", "uitslagen.html"], ["Lid worden", "lid-worden.html"], ["Jaaragenda", "jaaragenda.html"]] },
+    { kop: "Informatie", regels: [["Contributie", "pagina.html?p=leden/contributie"], ["Gedragscodes", "pagina.html?p=overig/gedragscodes"], ["Sportiviteit en Respect", "pagina.html?p=clubinfo/sportiviteit-en-respect"]] }
   ];
   kolommen.forEach((kol) => {
     const vak = document.createElement("div");
