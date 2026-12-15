@@ -622,7 +622,3 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
   -webkit-mask-image: none;
   box-shadow: 0 4px 16px rgba(10, 4, 107, .10);
 }
-/* Het clublogo hangt onder de balk uit; bij scrollen maken we het kleiner
-   zodat het binnen de balk past en de tekst eronder leesbaar blijft. */
-.clublogo { transition: height .18s ease; }
-.kop.kop-vast .clublogo { height: 58px; }
