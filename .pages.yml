@@ -1,6 +1,12 @@
 # Instellingen voor het beheerscherm Pages CMS (app.pagescms.org).
 # Wat hier niet in staat, kunnen vrijwilligers niet wijzigen.
-# Het menu zit bewust NIET in het beheerscherm: dat past alleen de beheerder aan in index.html.
+#
+# De pagina's zijn opgedeeld per menu-onderdeel, net als op de site zelf.
+# In het linkermenu van Pages CMS zie je daardoor losse tabs:
+# Nieuwsberichten, Jaaragenda, Meiden, Wedstrijden, Leden, Clubinfo en Overig.
+#
+# Het menu van de site zit bewust NIET in het beheerscherm.
+# Dat past alleen de beheerder aan, in het bestand kop.js.
 
 media:
   - name: nieuws
@@ -44,10 +50,10 @@ content:
         options:
           values: [Nieuws, Actie, Club, Wedstrijdverslag, Jeugd]
       - name: summary
-        label: Korte tekst voor op de homepage
+        label: Korte tekst
         type: text
         required: true
-        description: Twee of drie zinnen.
+        description: Twee of drie zinnen. Dit staat op de kaart op de homepage.
       - name: image
         label: Foto (niet verplicht)
         type: image
@@ -56,27 +62,9 @@ content:
       - name: body
         label: Uitgebreide tekst (niet verplicht)
         type: rich-text
-        description: Laat leeg als er geen uitgebreid bericht is. Dan is de kaart op de homepage geen link.
         options:
           media: nieuws
-
-  - name: paginas
-    label: Pagina's
-    type: collection
-    path: content/paginas
-    filename: "{primary}.md"
-    view:
-      primary: title
-    fields:
-      - name: title
-        label: Titel van de pagina
-        type: string
-        required: true
-      - name: body
-        label: Tekst
-        type: rich-text
-        options:
-          media: paginas
+        description: Laat leeg als het bericht geen eigen pagina hoeft.
 
   - name: jaaragenda
     label: Jaaragenda
@@ -115,3 +103,98 @@ content:
         label: Bijzonderheden
         type: text
         description: Laat leeg als er niets bijzonders is.
+
+  - name: meiden
+    label: Meiden
+    type: collection
+    path: content/paginas/meiden
+    filename: "{primary}.md"
+    description: De pagina's onder het menu Meiden.
+    view:
+      primary: title
+    fields:
+      - name: title
+        label: Titel van de pagina
+        type: string
+        required: true
+      - name: body
+        label: Tekst
+        type: rich-text
+        options:
+          media: paginas
+
+  - name: paginas-wedstrijden
+    label: Wedstrijden
+    type: collection
+    path: content/paginas/wedstrijden
+    filename: "{primary}.md"
+    description: De pagina's onder het menu Wedstrijden. Programma, Uitslagen en de Jaar Agenda komen uit de bestanden met gegevens en staan hier niet bij.
+    view:
+      primary: title
+    fields:
+      - name: title
+        label: Titel van de pagina
+        type: string
+        required: true
+      - name: body
+        label: Tekst
+        type: rich-text
+        options:
+          media: paginas
+
+  - name: paginas-leden
+    label: Leden
+    type: collection
+    path: content/paginas/leden
+    filename: "{primary}.md"
+    description: De pagina's onder het menu Leden.
+    view:
+      primary: title
+    fields:
+      - name: title
+        label: Titel van de pagina
+        type: string
+        required: true
+      - name: body
+        label: Tekst
+        type: rich-text
+        options:
+          media: paginas
+
+  - name: paginas-clubinfo
+    label: Clubinfo
+    type: collection
+    path: content/paginas/clubinfo
+    filename: "{primary}.md"
+    description: De pagina's onder het menu Clubinfo.
+    view:
+      primary: title
+    fields:
+      - name: title
+        label: Titel van de pagina
+        type: string
+        required: true
+      - name: body
+        label: Tekst
+        type: rich-text
+        options:
+          media: paginas
+
+  - name: paginas-overig
+    label: Overig
+    type: collection
+    path: content/paginas/overig
+    filename: "{primary}.md"
+    description: De pagina's onder het menu Overig.
+    view:
+      primary: title
+    fields:
+      - name: title
+        label: Titel van de pagina
+        type: string
+        required: true
+      - name: body
+        label: Tekst
+        type: rich-text
+        options:
+          media: paginas
