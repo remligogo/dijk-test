@@ -35,7 +35,8 @@ jobs:
       - name: Alleen de site meenemen
         run: |
           mkdir _site
-          cp -r index.html onderwerp.html pagina.html nieuws.html *.js style.css assets content data _site/
+          cp -r *.html *.js style.css assets content data _site/
+          touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
