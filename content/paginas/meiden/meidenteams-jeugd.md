@@ -12,7 +12,7 @@ Onze huidige meiden jeugdteams zijn (seizoen 2026 - 2027):
 
 **⚽ Onze onderbouw teams (MO8 t/m MO12)**
 
-Contact coördinator onderbouw: Bart ter Steege, tel: 06-81287569
+Contact coördinator onderbouw: via de club
 
 | Leeftijd | Status | Spel-type | Teambegeleider |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Contact coördinator onderbouw: Bart ter Steege, tel: 06-81287569
 
 **⚽ Onze bovenbouw teams (MO13 t/m MO15)**
 
-Contact coördinator bovenbouw: Winston van Geene, tel: 06-28519713
+Contact coördinator bovenbouw: via de club
 
 | Leeftijd | Status | Spel-type | Teambegeleider |
 | --- | --- | --- | --- |

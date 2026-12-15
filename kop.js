@@ -79,6 +79,21 @@ function maakLink(link) {
   return link;
 }
 
+
+/* Balk bovenaan: dit is een ontwerpvoorbeeld, niet de echte clubsite.
+   Weghalen zodra de site officieel wordt: haal deze functie en de aanroep
+   onderaan dit bestand weg, plus het blok .proefbalk in style.css. */
+function bouwProefbalk() {
+  if (document.querySelector(".proefbalk")) return;
+  const balk = document.createElement("p");
+  balk.className = "proefbalk";
+  balk.setAttribute("role", "note");
+  const sterk = document.createElement("strong");
+  sterk.textContent = "Niet-officieel ontwerpvoorbeeld.";
+  balk.append(sterk, document.createTextNode(" Dit is niet de website van asv De Dijk."));
+  document.body.prepend(balk);
+}
+
 function bouwKop(doel) {
   const header = document.createElement("header");
   header.className = "kop";
@@ -246,6 +261,7 @@ function startMenu() {
 }
 
 /* De pagina's zetten <div id="kop-plek"></div> en <div id="voet-plek"></div> neer. */
+bouwProefbalk();
 const kopPlek = document.getElementById("kop-plek");
 if (kopPlek) bouwKop(kopPlek);
 const voetPlek = document.getElementById("voet-plek");

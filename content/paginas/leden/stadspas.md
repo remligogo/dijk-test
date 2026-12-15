@@ -27,7 +27,7 @@ Je kunt hier - **helemaal vertrouwelijk** - terecht met jouw vragen.
 **Contact asv De Dijk:**
 Mary-Jane Olumagba
 
-E-mail: darren.van.engel@ing.com
+Contact loopt via de club.
 
 **Regelingen van de gemeente Amsterdam (naast de Stadspas)**
 

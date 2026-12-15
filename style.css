@@ -524,3 +524,18 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
   .wed-team span { max-width: calc(100% - 44px); font-size: .9rem; }
   .wed-team .team-logo { width: 26px; height: 26px; }
 }
+
+/* ---------- Balk bovenaan: dit is een ontwerpvoorbeeld ----------
+   Weghalen zodra de site officieel wordt (zie ook bouwProefbalk in kop.js). */
+.proefbalk {
+  margin: 0;
+  padding: 9px 16px;
+  background: #1b1b2a;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.35;
+  text-align: center;
+  font-family: var(--lettertype);
+}
+.proefbalk strong { color: #fff; }
+@media (max-width: 600px) { .proefbalk { font-size: 13px; padding: 8px 12px; } }
