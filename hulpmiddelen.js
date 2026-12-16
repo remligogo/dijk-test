@@ -480,6 +480,272 @@ function stadspasCheck(inhoudEl) {
 }
 
 /* ============================================================
+   6. OPLEIDINGSVISIE: waar staan we nu in de selectieprocedure,
+   en de lange tekst in uitklapbare delen.
+   ============================================================ */
+const SELECTIEFASEN = [
+  { van: [5, 1],  titel: "Open Dagen",                  tekst: "In mei organiseert asv De Dijk Open Dagen voor de verschillende leeftijdsjaren." },
+  { van: [5, 15], titel: "Voorlopige teamindeling",     tekst: "Uiterlijk 15 mei wordt de voorlopige teamindeling gepubliceerd. Die is voorlopig: aanmeldingen, opzeggingen, blessures en verhuizingen kunnen nog tot wijzigingen leiden." },
+  { van: [5, 16], titel: "Oefenwedstrijden",            tekst: "Van 15 mei tot 18 juni zijn er oefenwedstrijden en trainingen ter voorbereiding op het nieuwe seizoen." },
+  { van: [6, 18], titel: "Zomerstop",                   tekst: "Vanaf 18 juni is het zomerstop." },
+  { van: [8, 15], titel: "Start nieuwe seizoen",        tekst: "Halverwege augustus begint het nieuwe seizoen." },
+  { van: [9, 1],  titel: "Teambijeenkomsten",           tekst: "In september organiseert de club teambijeenkomsten: spelers, trainers en teambegeleiders maken kennis en maken afspraken voor het seizoen." },
+  { van: [9, 12], titel: "Definitieve teamindeling",    tekst: "Uiterlijk 12 september staat de definitieve samenstelling van de teams vast. Die wordt via de website bekendgemaakt." }
+];
+
+function huidigeFase(vandaag) {
+  const jaar = vandaag.getFullYear();
+  const momenten = SELECTIEFASEN.map((f) => {
+    let d = new Date(jaar, f.van[0] - 1, f.van[1]);
+    if (d > vandaag) d = new Date(jaar - 1, f.van[0] - 1, f.van[1]);
+    return d;
+  });
+  let beste = 0;
+  momenten.forEach((d, i) => { if (d <= vandaag && d >= momenten[beste]) beste = i; });
+  return beste;
+}
+
+function opleidingsTijdlijn(inhoudEl) {
+  const vak = maakKader("Waar staan we nu?",
+    "De teamindeling voor volgend seizoen volgt een vast tijdpad. Hieronder zie je welke stap nu aan de beurt is.");
+  const nu = huidigeFase(new Date());
+  const lijst = maakEl("ol", "hm-tijdlijn");
+  SELECTIEFASEN.forEach((f, i) => {
+    const li = maakEl("li", "hm-stap" + (i < nu ? " hm-stap-gehad" : i === nu ? " hm-stap-nu" : ""));
+    const kop = maakEl("strong", null, f.titel);
+    li.append(kop);
+    if (i === nu) li.append(" ", maakEl("span", "hm-nulabel", "nu"));
+    li.append(maakEl("p", null, f.tekst));
+    lijst.append(li);
+  });
+  vak.append(lijst);
+  vak.append(maakVoetnoot("De data komen uit de tekst hieronder. De club kan er in een bijzonder jaar van afwijken."));
+  zetBoven(vak, inhoudEl);
+  vouwSecties(inhoudEl);
+}
+
+/* Lange tekst in uitklapbare delen, met een knop om alles te openen.
+   Het eerste deel staat open, zodat de pagina niet leeg lijkt. */
+function vouwSecties(inhoudEl) {
+  let niveau = null, koppen = [];
+  for (const tag of ["H2", "H3", "H4"]) {
+    const g = [...inhoudEl.querySelectorAll(tag.toLowerCase())];
+    if (g.length >= 3) { niveau = tag; koppen = g; break; }
+  }
+  if (!niveau) return;
+
+  const knop = maakEl("button", "hm-openalles", "Alles openklappen");
+  knop.type = "button";
+  inhoudEl.parentNode.insertBefore(knop, inhoudEl);
+
+  const vouwen = koppen.map((kop, i) => {
+    const deel = maakEl("details", "vraag hm-vouw");
+    const samen = maakEl("summary", null, kop.textContent.trim());
+    deel.append(samen);
+    const body = maakEl("div", "hm-vouwbody");
+    let n = kop.nextSibling;
+    while (n && !(n.nodeType === 1 && n.tagName === niveau)) {
+      const volgende = n.nextSibling;
+      body.append(n);
+      n = volgende;
+    }
+    deel.append(body);
+    kop.replaceWith(deel);
+    if (i === 0) deel.open = true;
+    return deel;
+  });
+
+  knop.addEventListener("click", () => {
+    const allesOpen = vouwen.every((d) => d.open);
+    vouwen.forEach((d) => { d.open = !allesOpen; });
+    knop.textContent = allesOpen ? "Alles openklappen" : "Alles dichtklappen";
+  });
+}
+
+/* ============================================================
+   7. SPORTIVITEIT EN RESPECT: wat doe ik nu?
+   ============================================================ */
+const MELDSTAPPEN = [
+  { id: "niets", vraag: "Ik heb er nog niets mee gedaan",
+    stap: 1, titel: "Spreek aan op storend gedrag",
+    tekst: "Spreek de betrokkene rechtstreeks en respectvol aan. Geef aan wat jou stoort en waarom dat gedrag niet past bij de kernwaarden plezier, respect en ambitie. Probeer afspraken te maken over hoe het beter kan. Vergeet geen positieve terugkoppeling te geven als het gedrag inderdaad verbetert.",
+    mail: false },
+  { id: "aangesproken", vraag: "Ik heb de betrokkene aangesproken, het is niet opgelost",
+    stap: 2, titel: "Bespreek het met de leider, trainer of coach",
+    tekst: "Die kan veel problemen oplossen als jullie er samen niet uit komen. Je kunt ook de leden van de Commissie Sportiviteit en Respect inschakelen.",
+    mail: true },
+  { id: "besproken", vraag: "Ik heb het met de trainer of leider besproken, het is niet opgelost",
+    stap: 3, titel: "Meld een escalatie bij de commissie",
+    tekst: "Stuur een mail aan de Commissie Sportiviteit en Respect en geef duidelijk aan wat je melding is. De commissie koppelt altijd aan je terug wat er met de melding is gebeurd. Zo nodig legt zij namens het bestuur sancties op.",
+    mail: true },
+  { id: "ernstig", vraag: "Ik vind de situatie ernstig",
+    stap: 3, titel: "Meld het direct bij de commissie",
+    tekst: "Vind je de situatie ernstig, dan hoef je niet eerst de andere stappen te doorlopen. Stuur een mail aan de Commissie Sportiviteit en Respect en geef duidelijk aan wat er speelt. De commissie koppelt altijd aan je terug.",
+    mail: true }
+];
+const MELDMAIL = "sportenrespect@asvdedijk.nl";
+
+function meldWijzer(inhoudEl) {
+  const vak = maakKader("Er speelt iets. Wat doe ik?",
+    "Bij De Dijk blijven we er niet mee rondlopen. Welke stap nu aan de beurt is, hangt af van wat je al hebt geprobeerd.");
+  const vragen = maakEl("div", "hm-vragen");
+  const keuze = maakVraag("Hoe ver ben je?",
+    MELDSTAPPEN.map((m) => ({ waarde: m.id, tekst: m.vraag })), toon);
+  vragen.append(keuze.veld);
+  const uitkomst = maakEl("div", "hm-uitkomst");
+  uitkomst.setAttribute("role", "status");
+  vak.append(vragen, uitkomst);
+  vak.append(maakVoetnoot("Gaat het om seksuele intimidatie? Dan doet de club een melding bij het Instituut Sportrechtspraak. Je kunt zelf ook terecht bij het Centrum Veilige Sport Nederland."));
+  zetBoven(vak, inhoudEl);
+
+  function toon() {
+    const m = MELDSTAPPEN.find((x) => x.id === keuze.sel.value);
+    uitkomst.textContent = "";
+    uitkomst.append(maakEl("h3", "hm-uitkomst-kop", "Stap " + m.stap + ": " + m.titel));
+    uitkomst.append(maakEl("p", null, m.tekst));
+    if (m.mail) uitkomst.append(maakEl("p", "hm-accent", "Mailen kan naar " + MELDMAIL));
+  }
+  toon();
+}
+
+/* ============================================================
+   8. HET DIJKGILDE: wat kost het en wat krijg ik ervoor
+   ============================================================ */
+function dijkgildeKiezer(inhoudEl) {
+  const vak = maakKader("Wat betekent meedoen?",
+    "Kies hieronder hoe je wilt bijdragen. Je ziet dan het bedrag per jaar en per maand, en wat je ervoor terugkrijgt.");
+  const vragen = maakEl("div", "hm-vragen");
+  const soort = maakVraag("Particulier of zakelijk?", [
+    { waarde: "particulier", tekst: "Particulier" },
+    { waarde: "zakelijk", tekst: "Zakelijk" }
+  ], () => { zetBedragen(); toon(); });
+  const bedrag = maakVraag("Welk bedrag per jaar?", [{ waarde: "100", tekst: "€ 100,-" }], toon);
+  vragen.append(soort.veld, bedrag.veld);
+  const uitkomst = maakEl("div", "hm-uitkomst");
+  uitkomst.setAttribute("role", "status");
+  vak.append(vragen, uitkomst);
+  vak.append(maakVoetnoot("Iedere euro komt volledig ten goede aan de jeugd. Aan het einde van elk seizoen publiceert Het Dijkgilde een overzicht van de bestedingen."));
+  zetBoven(vak, inhoudEl);
+
+  function zetBedragen() {
+    const minimum = soort.sel.value === "zakelijk" ? 250 : 100;
+    const opties = [100, 150, 200, 250, 500].filter((b) => b >= minimum);
+    bedrag.sel.textContent = "";
+    opties.forEach((b) => {
+      const op = maakEl("option", null, euro(b) + (b === minimum ? " (minimum)" : ""));
+      op.value = String(b);
+      bedrag.sel.append(op);
+    });
+  }
+
+  function toon() {
+    const b = Number(bedrag.sel.value);
+    const zakelijk = soort.sel.value === "zakelijk";
+    uitkomst.textContent = "";
+    uitkomst.append(maakEl("h3", "hm-uitkomst-kop", euro(b) + " per jaar"));
+    uitkomst.append(maakEl("p", null, "Dat is ongeveer " + euro(b / 12) + " per maand. Je ontvangt hiervoor jaarlijks op 15 februari een factuur."));
+    const ul = maakEl("ul", "hm-lijst");
+    [
+      "Je naam op het grote Dijkgildebord in de kantine, als je dat wilt.",
+      "Een uitnodiging voor twee personen voor de jaarlijkse Dijkgildeborrel met gastspreker, in combinatie met een thuiswedstrijd van zondag 1.",
+      "Een jaarrapportage van de doelstellingen en bestedingen van Het Dijkgilde."
+    ].forEach((t) => ul.append(maakEl("li", null, t)));
+    uitkomst.append(ul);
+    if (zakelijk) uitkomst.append(maakEl("p", "hm-let", "Bij een zakelijke donatie vragen wij ook je bedrijfsnaam. Het minimum is " + euro(250) + " per jaar."));
+    uitkomst.append(maakEl("p", "hm-accent", "Opzeggen kan jaarlijks, door voor 1 december een mail te sturen naar info@asvdedijk.nl."));
+  }
+  zetBedragen();
+  toon();
+}
+
+/* ============================================================
+   9. PROTOCOL SCOUTS: mag dit, en wat is de volgende stap?
+   ============================================================ */
+function stageVensterOpen(vandaag) {
+  const m = vandaag.getMonth() + 1;
+  return m >= 10 || m < 4; // 1 oktober tot 1 april
+}
+
+function scoutCheck(inhoudEl) {
+  const vak = maakKader("Mag dit, en wat is de volgende stap?",
+    "Het protocol geldt alleen voor Betaald Voetbal Organisaties. Beantwoord twee vragen, dan zie je wat er voor jou van toepassing is.");
+  const vragen = maakEl("div", "hm-vragen");
+  const wie = maakVraag("Wie ben je?", [
+    { waarde: "scout", tekst: "Scout of medewerker van een BVO" },
+    { waarde: "ouder", tekst: "Ouder of verzorger van een speler" },
+    { waarde: "trainer", tekst: "Trainer of teambegeleider van De Dijk" },
+    { waarde: "school", tekst: "Medewerker van een voetbalschool" }
+  ], toon);
+  const groep = maakVraag("Om welke leeftijdsgroep gaat het?", [
+    { waarde: "jong", tekst: "O7 tot en met O10" },
+    { waarde: "midden", tekst: "O11 tot en met O16" },
+    { waarde: "oud", tekst: "O17 of ouder" }
+  ], toon);
+  vragen.append(wie.veld, groep.veld);
+  const uitkomst = maakEl("div", "hm-uitkomst");
+  uitkomst.setAttribute("role", "status");
+  vak.append(vragen, uitkomst);
+  vak.append(maakVoetnoot("Dit hulpmiddel vat het protocol samen. De volledige richtlijnen staan hieronder en zijn leidend."));
+  zetBoven(vak, inhoudEl);
+
+  function toon() {
+    const open = stageVensterOpen(new Date());
+    const w = wie.sel.value, g = groep.sel.value;
+    uitkomst.textContent = "";
+
+    if (w === "school") {
+      uitkomst.append(maakEl("h3", "hm-uitkomst-kop", "Nee, hier werkt de club niet aan mee"));
+      uitkomst.append(maakEl("p", null, "De richtlijnen betreffen alleen BVO's. Asv De Dijk verleent geen medewerking aan scouting door voetbalscholen."));
+      return;
+    }
+
+    let kop, tekst;
+    const stappen = [];
+
+    if (g === "jong") {
+      kop = "Terughoudend";
+      tekst = "Asv De Dijk is geen voorstander van het te vroeg scouten van jonge spelers. Spelers uit O7 tot en met O10 adviseren wij niet te vroeg een overstap te maken. Een verzoek voor een tijdelijke stage nemen we in beraad, mits het niet te veel van de jonge speler vergt.";
+    } else if (g === "oud") {
+      kop = "Buiten de regeling";
+      tekst = "De toestemming voor BVO-stages geldt voor spelers uit O11 tot en met O16. Gaat het om een oudere speler, neem dan contact op met het Hoofd Jeugd Opleidingen om te overleggen.";
+    } else if (open) {
+      kop = "Dit kan, het stageseizoen loopt nu";
+      tekst = "Asv De Dijk geeft toestemming voor BVO-stages van 1 oktober tot 1 april, voor spelers uit O11 tot en met O16. Toestemming geldt in principe voor vier trainingen; daarna volgt een terugkoppeling tussen BVO, Hoofd Opleidingen en ouders.";
+    } else {
+      kop = "Nu niet, buiten het stageseizoen";
+      tekst = "Asv De Dijk geeft toestemming voor BVO-stages van 1 oktober tot 1 april. Na 1 april nemen we geen nieuwe uitnodigingen voor stages of andere activiteiten meer aan, zodat de teams zich rustig op het volgende seizoen kunnen voorbereiden.";
+    }
+
+    if (w === "scout") {
+      stappen.push("Meld je komst voor zaterdag schriftelijk per mail aan bij het Hoofd Opleidingen.");
+      stappen.push("Heb je interesse in een speler, maak dat kenbaar bij het Hoofd Opleidingen. Benader nooit rechtstreeks de trainer, de ouder of de speler.");
+      stappen.push("Stuur een uitnodiging altijd naar het Hoofd Opleidingen, niet naar de speler of de ouder.");
+      stappen.push("Stuur voor aanvang van het seizoen een lijst met de namen van jullie scouts.");
+    } else if (w === "ouder") {
+      stappen.push("Een stage mag alleen met vooraf schriftelijke toestemming van asv De Dijk. Zonder die toestemming gaat de stage niet door of wordt hij beëindigd.");
+      stappen.push("Zonder toestemming is je kind volgens de KNVB-reglementen niet verzekerd via de club.");
+      stappen.push("De uitnodiging loopt via het Hoofd Jeugd Opleidingen; die overhandigt hem aan jou en je kind.");
+      stappen.push("De club deelt pas gegevens met een scout na akkoord van de club én toestemming van de ouder of verzorger.");
+    } else {
+      stappen.push("Verwijs een scout die jou rechtstreeks benadert door naar het Hoofd Opleidingen.");
+      stappen.push("Het Hoofd Opleidingen beoordeelt samen met jou de aard en omvang van de stage en de gevolgen voor de speler en het team.");
+      stappen.push("Blessures, overbelasting, ziekte en teamverplichtingen zijn redenen om geen toestemming te geven.");
+    }
+
+    uitkomst.append(maakEl("h3", "hm-uitkomst-kop", kop));
+    uitkomst.append(maakEl("p", null, tekst));
+    const altijd = maakEl("div", "hm-altijd");
+    altijd.append(maakEl("h4", null, "Wat jij moet doen"));
+    const ul = maakEl("ul");
+    stappen.forEach((t) => ul.append(maakEl("li", null, t)));
+    altijd.append(ul);
+    uitkomst.append(altijd);
+    uitkomst.append(maakEl("p", "hm-accent", "Contact: Hassan Belhadji, Hoofd Jeugd Opleidingen — hjo@asvdedijk.nl"));
+  }
+  toon();
+}
+
+/* ============================================================
    Welke pagina krijgt welk hulpmiddel
    ============================================================ */
 const HULPMIDDELEN = {
@@ -488,8 +754,13 @@ const HULPMIDDELEN = {
   "leden/stadspas": stadspasCheck,
   "overig/gedragscodes": (inhoudEl) => maakTabbladen(inhoudEl,
     "Er zijn vier gedragscodes, voor vier verschillende rollen. Kies hieronder welke op jou van toepassing is."),
-  "clubinfo/sportiviteit-en-respect": (inhoudEl) => doorzoekbareTabel(inhoudEl,
-    "Zoek in de richtlijn voor het sanctiebeleid")
+  "clubinfo/sportiviteit-en-respect": (inhoudEl) => {
+    meldWijzer(inhoudEl);
+    doorzoekbareTabel(inhoudEl, "Zoek in de richtlijn voor het sanctiebeleid");
+  },
+  "clubinfo/opleidingsvisie": opleidingsTijdlijn,
+  "clubinfo/het-dijkgilde": dijkgildeKiezer,
+  "overig/protocol-scouts": scoutCheck
 };
 
 const alGedaan = new WeakSet();

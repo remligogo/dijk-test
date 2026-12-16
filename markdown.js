@@ -49,9 +49,23 @@ function maakMarkdown(tekst, doel) {
     doel.append(p); alinea = [];
   };
   const sluitLijst = () => { lijst = null; };
-  for (const regel of regels) {
+  for (let i = 0; i < regels.length; i++) {
+    const regel = regels[i];
     let m;
-    if (!regel.trim()) { sluitAlinea(); sluitLijst(); sluitTabel(); continue; }
+    /* Lege regel. Staat er na de lege regel nog een punt van dezelfde
+       lijst, dan laten we de lijst open: anders begint de nummering
+       bij elk punt opnieuw bij 1. */
+    if (!regel.trim()) {
+      sluitAlinea(); sluitTabel();
+      if (lijst) {
+        let k = i + 1;
+        while (k < regels.length && !regels[k].trim()) k++;
+        const volgt = k < regels.length && regels[k].match(/^\s*([-*+]|\d+\.)\s+/);
+        const zelfdeSoort = volgt && (/\d/.test(volgt[1]) ? "ol" : "ul") === lijst.tagName.toLowerCase();
+        if (!zelfdeSoort) sluitLijst();
+      }
+      continue;
+    }
     if ((m = regel.match(/^(#{1,4})\s+(.*)$/))) {
       sluitAlinea(); sluitLijst(); sluitTabel();
       const niveau = Math.min(m[1].length + 1, 4); /* # wordt h2: de paginatitel is al de h1 */

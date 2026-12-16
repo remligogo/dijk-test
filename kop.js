@@ -65,7 +65,7 @@ const MENU = [
       { tekst: "Inschrijven voor de nieuwsbrief", link: "pagina.html?p=overig/inschrijven-nieuwsbrief" },
       { tekst: "Formulieren", link: "pagina.html?p=overig/formulieren" },
       { tekst: "Veldindeling", link: "pagina.html?p=overig/veldindeling" },
-      { tekst: "Protocol scouts", link: "https://www.asvdedijk.nl/965/protocol-scouts/" },
+      { tekst: "Protocol scouts", link: "pagina.html?p=overig/protocol-scouts" },
       { tekst: "Documenten", link: "pagina.html?p=overig/documenten" },
       { tekst: "Gedragscodes", link: "pagina.html?p=overig/gedragscodes" }
     ]

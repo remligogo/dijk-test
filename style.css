@@ -800,3 +800,38 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
 /* Vetgedrukte tekst in een tabel binnen een blauw tekstvlak was wit op wit. */
 .pagina-tekst .pagina-tabel td strong, .pagina-tekst .pagina-tabel td b { color: var(--kleur-tekst); }
 .pagina-tekst .pagina-tabel th strong, .pagina-tekst .pagina-tabel th b { color: #fff; }
+
+/* ---------- Tijdlijn van de selectieprocedure ---------- */
+.hm-tijdlijn { list-style: none; margin: 0; padding: 0; }
+.hm-stap { position: relative; padding: 0 0 18px 30px; border-left: 3px solid #c9ccd4; }
+.hm-stap:last-child { padding-bottom: 0; border-left-color: transparent; }
+.hm-stap::before {
+  content: ""; position: absolute; left: -9px; top: 4px;
+  width: 15px; height: 15px; border-radius: 50%;
+  background: #fff; border: 3px solid #c9ccd4;
+}
+.hm-stap strong { color: var(--kleur-donker); }
+.hm-stap p { margin: 4px 0 0; font-size: .94rem; }
+.hm-stap-gehad { border-left-color: var(--kleur-donker); }
+.hm-stap-gehad::before { background: var(--kleur-donker); border-color: var(--kleur-donker); }
+.hm-stap-gehad strong, .hm-stap-gehad p { color: var(--kleur-grijs); }
+.hm-stap-nu::before { background: var(--kleur-hoofd); border-color: var(--kleur-hoofd); }
+.hm-stap-nu { border-left-color: #c9ccd4; }
+.hm-nulabel {
+  font-size: .7rem; text-transform: uppercase; letter-spacing: .07em;
+  background: var(--kleur-hoofd); color: #fff; border-radius: 999px; padding: 2px 8px; vertical-align: 2px;
+}
+
+/* ---------- Uitklapbare delen in een lange tekst ---------- */
+.hm-openalles {
+  display: block; margin: 0 auto 14px; font: inherit; font-weight: 800; cursor: pointer;
+  padding: 10px 18px; border-radius: 999px;
+  border: 2px solid var(--kleur-donker); background: #fff; color: var(--kleur-donker);
+}
+.hm-openalles:hover { background: #eef0ff; }
+.hm-openalles:focus-visible { outline: 3px solid var(--kleur-hoofd); outline-offset: 2px; }
+.pagina-tekst .hm-vouw { background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .25); margin-bottom: 10px; }
+.pagina-tekst .hm-vouw > summary { color: #fff; }
+.pagina-tekst .hm-vouw > summary::after { color: #fff; }
+.pagina-tekst .hm-vouwbody { padding: 0 18px 14px; }
+.pagina-tekst .hm-vouwbody > *:first-child { margin-top: 0; }
