@@ -521,7 +521,6 @@ function opleidingsTijdlijn(inhoudEl) {
   vak.append(lijst);
   vak.append(maakVoetnoot("De data komen uit de tekst hieronder. De club kan er in een bijzonder jaar van afwijken."));
   zetBoven(vak, inhoudEl);
-  vouwSecties(inhoudEl);
 }
 
 /* Lange tekst in uitklapbare delen, met een knop om alles te openen.
@@ -532,7 +531,7 @@ function vouwSecties(inhoudEl) {
     const g = [...inhoudEl.querySelectorAll(tag.toLowerCase())];
     if (g.length >= 3) { niveau = tag; koppen = g; break; }
   }
-  if (!niveau) return;
+  if (!niveau) return false;
 
   const knop = maakEl("button", "hm-openalles", "Alles openklappen");
   knop.type = "button";
@@ -560,6 +559,7 @@ function vouwSecties(inhoudEl) {
     vouwen.forEach((d) => { d.open = !allesOpen; });
     knop.textContent = allesOpen ? "Alles openklappen" : "Alles dichtklappen";
   });
+  return true;
 }
 
 /* ============================================================
@@ -783,9 +783,11 @@ function vouwHeleTekst(inhoudEl) {
   if (location.hash) zet(true);
 }
 
-/* Op deze pagina's wordt de volledige tekst ingeklapt. Gedragscodes
-   staat er bewust niet bij: die heeft tabbladen, en dan zou het
-   tabblad zelf ook verdwijnen. */
+/* Op deze pagina's wordt de tekst ingeklapt.
+   Heeft de pagina drie of meer kopjes, dan wordt hij opgedeeld in
+   uitklapbare delen. Heeft hij die niet, dan klapt de hele tekst in
+   achter één knop. Gedragscodes staat er bewust niet bij: die heeft
+   tabbladen, en dan zou het tabblad zelf ook verdwijnen. */
 const TEKST_INKLAPPEN = [
   "leden/contributie",
   "leden/stadspas",
@@ -828,7 +830,9 @@ function zetHulpmiddelNeer(slug, inhoudEl) {
     console.error("Hulpmiddel mislukt voor " + slug, fout);
   }
   if (TEKST_INKLAPPEN.includes(slug)) {
-    try { vouwHeleTekst(inhoudEl); } catch (fout) { console.error("Inklappen mislukt", fout); }
+    try {
+      if (!vouwSecties(inhoudEl)) vouwHeleTekst(inhoudEl);
+    } catch (fout) { console.error("Inklappen mislukt", fout); }
   }
 }
 

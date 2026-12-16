@@ -852,3 +852,38 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
 .hm-tekstknop-open { background: var(--kleur-donker); color: #fff; margin-bottom: 12px; }
 .hm-tekstknop-open:hover { background: #0a046b; }
 .hm-tekstknop-open::after { content: "\2013"; color: #fff; }
+
+/* ---------- Alle inklapbare balken rood ---------- */
+.hm-tekstknop { border-color: var(--kleur-hoofd); color: var(--kleur-hoofd); }
+.hm-tekstknop:hover { background: #fff1f3; }
+.hm-tekstknop::after { color: var(--kleur-hoofd); }
+.hm-tekstknop-open { background: var(--kleur-hoofd); border-color: var(--kleur-hoofd); color: #fff; }
+.hm-tekstknop-open:hover { background: #a8142c; }
+
+.hm-openalles { border-color: var(--kleur-hoofd); color: var(--kleur-hoofd); }
+.hm-openalles:hover { background: #fff1f3; }
+
+.pagina-tekst .hm-vouw {
+  background: transparent;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+.pagina-tekst .hm-vouw > summary {
+  background: var(--kleur-hoofd);
+  color: #fff;
+  border-radius: 12px;
+  padding: 14px 48px 14px 18px;
+}
+.pagina-tekst .hm-vouw[open] > summary { border-radius: 12px 12px 0 0; }
+.pagina-tekst .hm-vouw > summary:hover { background: #a8142c; }
+.pagina-tekst .hm-vouw > summary::after { color: #fff; right: 18px; }
+.pagina-tekst .hm-vouw > summary:focus-visible { outline: 3px solid #fff; outline-offset: -3px; }
+.pagina-tekst .hm-vouwbody {
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  padding: 16px 18px;
+}

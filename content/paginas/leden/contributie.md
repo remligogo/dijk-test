@@ -10,7 +10,7 @@ Het is zeer belangrijk dat de contactgegevens van u en uw kind volledig en juist
 
 Voor vragen over de contributie dient men contact op te nemen met ons contributiebedrijf NIKKI, contactgegevens staan op de factuur die u per email ontvangt.
 
-**Contributiebedragen van onze lidmaatschappen**
+## Contributiebedragen van onze lidmaatschappen
 
 **Instuif** (alleen trainen)
 
@@ -58,7 +58,7 @@ Voor vragen over de contributie dient men contact op te nemen met ons contributi
 
 **€ 100,-** : Gift
 
-**Kortingpercentages**
+## Kortingpercentages
 
 Als je tijdens het seizoen lid wordt, gelden de volgende kortingspercentages van het totale contributiebedrag:
 
@@ -66,10 +66,12 @@ Vanaf 1 januari 2027: 50% korting.
 
 Vanaf 1 april 2027: wordt er een deel van de contributie voor 2027-2028 gevraagd en kan speler/speelster tot het einde van het seizoen gratis meetrainen. Indien hij/zij in april of mei nog in een team ingedeeld wordt betaald men de maanden die er gespeeld wordt en wordt dan van inschrijvingsbedrag voor 2027-2028 afgetrokken.
 
-**Wedstrijdkleding in bruikleen**
+## Wedstrijdkleding in bruikleen
 
 Het gebruik van de wedstrijdkleding door alle jeugdteams (behalve de instuif) is onderdeel van de contributie. Lees meer over de tenues op de webpagina [kleding](index.html#clubkleding).
 Senioren en veteranen dienen zelf een tenue aan te schaffen via de club.
+
+## Betalen en facturen
 
 **Bestaande leden** krijgen een factuur van NIKKI.
 
@@ -101,7 +103,7 @@ Het bestuur heeft een aantal afspraken gemaakt met NIKKI, deze afspraken zal de 
 
 Als je je na juli 2026 inschrijft, dan gaat de regeling van 6 maanden op het moment van inschrijven in. En na 6 maanden geldt dus dan ook de boete van € 25,- voor te laat betalen en volgt het speel- en trainverbod.
 
-**Samenwerking met NIKKI**
+## Samenwerking met NIKKI
 
 Het bestuur heeft besloten om te professionaliseren en met de inning van de contributiegelden een samenwerking aan te gaan met NIKKI. NIKKI helpt en ondersteunt onze vereniging bij het innen en verwerken van de contributies. Betalingen kunnen worden gedaan via een iDeal-betaallink welke u zult ontvangen via email, sms of whatsapp.
 Concreet betekent de samenwerking met NIKKI dat zij uw contributie via het NIKKI-systeem verwerkt. Belangrijk om te weten is dat NIKKI geen vervanging is, maar een ondersteuning. Wij hebben met NIKKI afspraken gemaakt met betrekking tot reglementen en werkwijzen welke wij als vereniging hanteren. Ook is er voor het hele seizoen een tijdlijn uitgestippeld. Op deze manier kan NIKKI precies de regels volgen en daadwerkelijk onze vereniging op maat ontzorgen. NIKKI is een verlengstuk van onze vrijwilliger(s) en biedt daardoor zekerheid aan de vereniging.
@@ -110,7 +112,7 @@ U ontvangt in de eerste email een iDeal-betaallink om de contributie in één ke
 
 *Als u bij inschrijving een deel van de contributie betaald heeft, ontvangt u via NIKKI een factuur voor het resterende contributiebedrag. Wanneer u in het nieuwe seizoen geen bericht heeft ontvangen van NIKKI, verzoeken wij u een email te sturen naar* ledenadministratie@asvdedijk.nl*. Stuur in deze e-mail altijd de juiste persoonsgegevens (naam van het lid, postadres, emailadres en telefoonnummer), dan kunnen wij daar actie op ondernemen.*
 
-**Termijnbetalingen**
+## Termijnbetalingen
 
 Het bestuur van asv De Dijk heeft een vast bedrag afgesproken m.b.t. de servicekosten in het geval van maandelijkse termijnbetalingen. Deze servicekosten bedragen 10% van uw contributie, met een maximum van € 19,- per lid, per seizoen. Deze servicekosten worden opgeteld bij de contributie en verdeeld over de maandelijkse termijnen wanneer u in termijnen betaalt.
 
