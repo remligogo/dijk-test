@@ -821,10 +821,10 @@ const alGedaan = new WeakSet();
 function zetHulpmiddelNeer(slug, inhoudEl) {
   if (!inhoudEl || alGedaan.has(inhoudEl)) return;
   const maak = HULPMIDDELEN[slug];
-  if (!maak) return;
+  if (!maak && !TEKST_INKLAPPEN.includes(slug)) return;
   alGedaan.add(inhoudEl);
   try {
-    maak(inhoudEl);
+    if (maak) maak(inhoudEl);
   } catch (fout) {
     // Gaat er iets mis in een hulpmiddel, dan blijft de tekst gewoon staan.
     console.error("Hulpmiddel mislukt voor " + slug, fout);

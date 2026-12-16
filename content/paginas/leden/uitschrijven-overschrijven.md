@@ -4,7 +4,7 @@ title: "Uitschrijven/overschrijven"
 
 We betreuren het dat je je lidmaatschap van asv De Dijk wilt opzeggen. Als je hierover nog van gedachten wilt wisselen, mail dan naar info@asvdedijk.nl voor een persoonlijk gesprek.
 
-**OPZEGFORMULIER 2026/2027**
+## OPZEGFORMULIER 2026/2027
 
 Als je je lidmaatschap wilt opzeggen, dan gelden de volgende regels:
 
@@ -24,7 +24,7 @@ Dit dient **vóór 15 mei 2026** te gebeuren. Dit is vooral van belang voor de n
 
 Voordat wij akkoord kunnen gaan met opzegging dienen uiteraard uitstaande boetes, en/of (gedeeltelijke) contributies van het/de afgelopen seizoen(en) betaald te zijn en/of openstaande vorderingen van ons incassobureau voldaan te zijn. Ook moet de in bruikleen gegeven kleding **volledig, intact en schoon** ingeleverd worden bij de teambegeleider van het team of bij iemand van de kledingcommissie.
 
-**PROEFTRAINING VOLGEN BIJ EEN ANDERE VERENIGING**
+## PROEFTRAINING VOLGEN BIJ EEN ANDERE VERENIGING
 
 Leden van een voetbalclub kunnen aan het eind van een seizoen om verschillende redenen besluiten om elders een proeftraining te volgen. Het gevolg daarvan kan zijn dat een lid besluit om aan het eind van het seizoen naar een andere vereniging over te stappen, dat is natuurlijk ieders goed recht.
 
@@ -37,7 +37,7 @@ Voor de overschrijvingstermijn dienen verenigingen bepaald te hebben of er nieuw
 
 Voor leden die elders proeftrainingen volgen (en asv De Dijk dus mogelijk verlaten) kunnen en worden er geen plekken in specifieke teams "gereserveerd". Asv De Dijk gaat door met "samenstellen" van alle teams voor het volgende seizoen en kan logischerwijs niet wachten of een lid besluit al dan niet naar een andere vereniging over te stappen. Zou een lid na (een) proeftraining(en) alsnog besluiten bij asv De Dijk te blijven dan zorgen wij er natuurlijk voor dat het betreffende lid in een team ingedeeld wordt.
 
-**OVERSCHRIJVING NAAR EEN ANDERE VERENIGING**
+## OVERSCHRIJVING NAAR EEN ANDERE VERENIGING
 
 Als je (een lid) wilt overschrijven naar een andere vereniging, dan dient de speler ook keurig op te zeggen en gelden dezelfde regels als bij opzegging (zie hierboven). Daarnaast geldt, als er vóór 15 mei niet is opgezegd, het volgende:
 
@@ -45,7 +45,7 @@ Als je (een lid) wilt overschrijven naar een andere vereniging, dan dient de spe
 
 - Na de uiterste overschrijvingsdatum is het nog wel mogelijk om overschrijving aan te vragen voor de B-categorie (alle andere teams, niet zijnde de hogere selectieteams). Als dit gebeurt voor aanvang van de nieuwe competitie dan zijn de kosten € 100,-; wanneer de overschrijving pas bij aanvang van het nieuwe seizoen ingediend wordt, dan zal de volledige contributie betaald moeten worden.
 
-**HOE WERKT OVERSCHRIJVING NAAR EEN ANDERE VERENIGING?**
+## HOE WERKT OVERSCHRIJVING NAAR EEN ANDERE VERENIGING?
 
 Speler meldt zich aan bij nieuwe vereniging. Deze vereniging vraagt de aanvraag voor overschrijving aan bij de KNVB.
 Indien er geen bijzonderheden omtrent de speler zijn, wordt de overschrijving meteen verricht en wordt de speler 'vrijgegeven';
@@ -56,7 +56,7 @@ Om toestemming voor overschijving tijdens het seizoen te krijgen, dient de volle
 
 Zodra een speler aan alle (bovenstaande) verplichtingen heeft voldaan, wordt de (financiële) blokkade opgeheven en wordt er toestemming tot uitschrijving of overschrijving verleend. Zorg dus dat alles in orde is, dat voorkomt een hoop irritatie.
 
-**Vragen over bovenstaande?**
+## Vragen over bovenstaande?
 
 Mail naar info@asvdedijk.nl. We nemen dan zo snel mogelijk contact met je op.
 

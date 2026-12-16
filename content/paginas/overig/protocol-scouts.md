@@ -2,9 +2,11 @@
 title: "Protocol scouts"
 ---
 
-**Richtlijnen scoutingsactiviteiten bij asv De Dijk**
+## Richtlijnen scoutingsactiviteiten bij asv De Dijk
 
 Asv De Dijk is trots op zijn samenwerkingsverbanden met diverse Betaald Voetbal Organisaties (BVO) uit de regio. Onze talentvolle spelers worden regelmatig opgemerkt door diverse scouts wat vaak leidt tot een leerzaam stagetraject en voor sommige talenten zelfs een definitieve overstap. Asv De Dijk gunt talenten uiteraard de mogelijkheid om zich op deze manier verder te ontwikkelen, tegelijkertijd hechten wij eraan de rust en sfeer op onze vereniging te bewaken. Om de interesse in onze jeugdspelers in goede banen te leiden heeft asv De Dijk daarom de volgende richtlijnen voor BVO's opgesteld.
+
+## De richtlijnen
 
 1. Voor aanvang van het seizoen ontvangen wij van iedere BVO uit de regio graag een lijst met namen van scouts. Zo weten wij wie wij op ons complex kunnen verwachten en welke BVO zij vertegenwoordigen;
 
@@ -32,7 +34,7 @@ Asv De Dijk is trots op zijn samenwerkingsverbanden met diverse Betaald Voetbal 
 
 13. Bovenstaande richtlijnen betreffen alleen BVO's. Asv De Dijk verleent geen medewerking aan scouting door voetbalscholen.
 
-**Contactgegevens Hoofd Jeugd Opleidingen (HJO) asv De Dijk:**
+## Contactgegevens Hoofd Jeugd Opleidingen (HJO)
 
 Hassan Belhadji
 
