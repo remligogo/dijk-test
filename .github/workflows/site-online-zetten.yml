@@ -13,9 +13,11 @@ permissions:
   pages: write
   id-token: write
 
+# Eén versie tegelijk online zetten. Een bouw die al bezig is, maken we
+# netjes af; staan er meerdere te wachten, dan wint de nieuwste.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   online-zetten:
@@ -24,10 +26,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 24
       - name: Nieuwslijst maken
         run: |
           npm install --no-save js-yaml
@@ -37,8 +39,10 @@ jobs:
           mkdir _site
           cp -r *.html *.js style.css assets content data _site/
           touch _site/.nojekyll
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          # .nojekyll begint met een punt en zou anders wegvallen
+          include-hidden-files: true
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
