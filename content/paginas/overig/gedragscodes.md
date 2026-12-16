@@ -2,7 +2,7 @@
 title: "Gedragscodes"
 ---
 
-**Gedragscode voor trainers/coaches en begeleiders**
+## Gedragscode voor trainers/coaches en begeleiders
 
 Als trainer/coach en begeleider is hij/zij een belangrijke factor in de cultuur van asv De Dijk. In deze functie draagt hij/zij de verantwoordelijkheid om voor alle sporters en zijn/haar team een zo veilig mogelijke omgeving te creëren, waar iedereen zichzelf mag zijn, op zijn of haar eigen niveau.
 
@@ -32,7 +32,7 @@ Is voorzichtig. Stelt nooit informatie beschikbaar die nog niet openbaar is gema
 
 Drinkt tijdens het coachen geen alcohol en spreekt met jeugdteams af dat er geen alcohol wordt gedronken.
 
-**Gedragscode voor scheidsrechters en officials**
+## Gedragscode voor scheidsrechters en officials
 
 Is **neutraal** bij het leiden of jureren van wedstrijden en voorkomt de (schijn van) belangenverstrengeling.
 
@@ -58,7 +58,7 @@ Ziet toe op naleving van regels en normen in samenwerking met de trainers/coache
 
 **Is zich bewust van de risico's van matchfixing**, handelt voorzichtig en meldt eventuele signalen bij het bestuur.
 
-**Gedragscodes voor sporters**
+## Gedragscodes voor sporters
 
 **Is open.** Als hij/zij wordt gevraagd om iets te doen dat tegen zijn/haar eigen gevoel, normen en waarden ingaat: dan meldt hij/zij dit, bijvoorbeeld bij het bestuur. Voor vragen en meldingen kan hij/zij ook terecht bij het Centrum Veilige Sport Nederland. Ook wanneer hij/zij wordt gevraagd om vals te spelen, dan meldt hij/zij dit.
 
@@ -84,7 +84,7 @@ Ziet toe op naleving van regels en normen in samenwerking met de trainers/coache
 
 **Drinkt na het sporten geen alcohol (of met mate) en drinkt niet als hij of zij nog moet deelnemen aan het verkeer.**
 
-**Gedragscode voor functionarissen**
+## Gedragscode voor functionarissen
 
 **Een bestuurder, werknemer, of andere functionaris:**
 
@@ -127,7 +127,7 @@ Deze risicogebieden zijn door Justis gekozen omdat hier sprake kan zijn van mach
 
 **Ziet toe op de naleving van regels en normen.** Zorgt dat iedereen de reglementen, de huisregels en gedragscode naleeft.
 
-**Aandachtsgebieden bij het aannamebeleid van alle functionarissen**
+## Aandachtsgebieden bij het aannamebeleid van alle functionarissen
 
 De volgende punten zijn als voetbalclub asv De Dijk aandachtsgebieden bij het aanname beleid van alle functionarissen, trainers/coaches, begeleiders, scheidsrechters/officials en andere vrijwilligers.
 

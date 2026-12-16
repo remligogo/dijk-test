@@ -23,6 +23,12 @@ if (!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(naam)) {
       document.title = (titel || naam) + " | ASV De Dijk";
       inhoudEl.innerHTML = "";
       maakMarkdown(tekst, inhoudEl);
+      /* Sommige pagina's krijgen er een hulpmiddel bij: een rekenhulp,
+         een wijzer of tabbladen. Die staan in hulpmiddelen.js en worden
+         hier aangeroepen. De tekst zelf blijft gewoon in Pages CMS staan. */
+      if (typeof window.naPaginaGeladen === "function") {
+        window.naPaginaGeladen(naam, inhoudEl);
+      }
     })
     .catch(() => toonFout("Deze pagina bestaat niet of kon niet worden geladen."));
 }

@@ -687,7 +687,7 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
   padding: 11px 18px; border-radius: 999px;
   border: 2px solid var(--kleur-donker); background: #fff; color: var(--kleur-donker);
 }
-.ts-dag:hover { background: #eef0ff; }
+.ts-dag:hover:not(.ts-dag-actief) { background: #eef0ff; }
 .ts-dag:focus-visible { outline: 3px solid var(--kleur-hoofd); outline-offset: 2px; }
 .ts-dag-actief { background: var(--kleur-donker); color: #fff; }
 .ts-vandaag {
@@ -725,3 +725,78 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
   .ts-dagen { gap: 6px; }
   .ts-dag { padding: 9px 13px; font-size: .9rem; }
 }
+
+/* ============================================================
+   Hulpmiddelen boven de tekstpagina's: rekenhulp, wijzers,
+   tabbladen en de doorzoekbare tabel.
+   ============================================================ */
+.hulpmiddel {
+  max-width: 52rem;
+  margin: 0 auto 24px;
+  text-align: left;
+  background: #eef0ff;
+  border: 2px solid var(--kleur-donker);
+  border-radius: var(--rand);
+  padding: clamp(20px, 3.4vw, 36px);
+}
+.hm-titel {
+  margin: 0 0 6px;
+  color: var(--kleur-donker);
+  font-size: clamp(21px, 2.6vw, 30px);
+  letter-spacing: -.02em;
+}
+.hm-inleiding { margin: 0 0 20px; color: var(--kleur-tekst); }
+.hm-inleiding-los { max-width: 52rem; margin: 0 auto 16px; text-align: left; }
+
+.hm-vragen { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.hm-vraag label { display: block; font-weight: 700; margin-bottom: 5px; font-size: .95rem; }
+.hm-vraag select {
+  width: 100%; padding: 10px 12px; font: inherit; color: var(--kleur-tekst);
+  background: #fff; border: 2px solid var(--kleur-donker); border-radius: 10px;
+}
+.hm-vraag select:focus-visible { outline: 3px solid var(--kleur-hoofd); outline-offset: 2px; }
+
+.hm-uitkomst { margin-top: 22px; background: #fff; border-radius: 12px; padding: clamp(16px, 2.6vw, 26px); }
+.hm-uitkomst-kop { margin: 0 0 12px; color: var(--kleur-donker); font-size: clamp(18px, 2.2vw, 24px); }
+.hm-uitkomst p { margin: 0 0 10px; }
+.hm-uitkomst .tabel-schuif { margin-bottom: 12px; }
+.hm-tabel th { background: transparent; color: var(--kleur-tekst); font-weight: 500; }
+.hm-tabel td, .hm-tabel th { border-color: #e2e4ea; }
+.hm-bedrag { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hm-totaalrij th, .hm-totaalrij td { font-weight: 900; font-size: 1.1rem; color: var(--kleur-donker); border-top: 3px solid var(--kleur-donker); }
+.hm-accent {
+  background: var(--kleur-hoofd); color: #fff; font-weight: 700;
+  padding: 12px 15px; border-radius: 10px; margin: 14px 0 0;
+}
+.hm-let { background: #fff7e6; border-left: 5px solid #e0a300; padding: 11px 14px; border-radius: 8px; margin: 12px 0 0; font-size: .94rem; }
+.hm-lijst { margin: 0; padding-left: 1.2em; }
+.hm-lijst li { margin-bottom: 6px; }
+.hm-altijd { margin-top: 18px; border-top: 2px solid #e2e4ea; padding-top: 14px; }
+.hm-altijd h4 { margin: 0 0 8px; color: var(--kleur-donker); font-size: 1rem; }
+.hm-altijd ul { margin: 0; padding-left: 1.2em; }
+.hm-altijd li { margin-bottom: 6px; font-size: .94rem; }
+.hm-voetnoot { margin: 16px 0 0; font-size: .85rem; color: var(--kleur-grijs); }
+
+/* Tabbladen */
+.hm-tabs { display: flex; flex-wrap: wrap; gap: 8px; max-width: 52rem; margin: 0 auto 14px; }
+.hm-tab {
+  font: inherit; font-weight: 800; cursor: pointer; padding: 10px 16px; border-radius: 999px;
+  border: 2px solid var(--kleur-donker); background: #fff; color: var(--kleur-donker);
+}
+.hm-tab:hover:not(.hm-tab-actief) { background: #eef0ff; }
+.hm-tab:focus-visible { outline: 3px solid var(--kleur-hoofd); outline-offset: 2px; }
+.hm-tab-actief { background: var(--kleur-donker); color: #fff; }
+
+/* Zoekveld boven een tabel, staat binnen het blauwe tekstvlak */
+.hm-tabelzoek { margin: 0 0 14px; }
+.hm-tabelzoek label { display: block; font-weight: 700; margin-bottom: 6px; color: #fff; }
+.hm-tabelzoek input {
+  width: 100%; max-width: 26rem; padding: 10px 13px; font: inherit;
+  color: var(--kleur-tekst); background: #fff; border: 2px solid #fff; border-radius: 10px;
+}
+.hm-tabelzoek input:focus-visible { outline: 3px solid var(--kleur-hoofd); outline-offset: 2px; }
+.hm-tabeltelling { margin: 8px 0 0; font-size: .88rem; color: #ccd0f2; }
+
+/* Vetgedrukte tekst in een tabel binnen een blauw tekstvlak was wit op wit. */
+.pagina-tekst .pagina-tabel td strong, .pagina-tekst .pagina-tabel td b { color: var(--kleur-tekst); }
+.pagina-tekst .pagina-tabel th strong, .pagina-tekst .pagina-tabel th b { color: #fff; }
