@@ -835,3 +835,20 @@ main>#kalender{background-color:var(--kleur-donker);background-image:var(--grid-
 .pagina-tekst .hm-vouw > summary::after { color: #fff; }
 .pagina-tekst .hm-vouwbody { padding: 0 18px 14px; }
 .pagina-tekst .hm-vouwbody > *:first-child { margin-top: 0; }
+
+/* ---------- Knop om de volledige tekst in en uit te klappen ---------- */
+.hm-tekstknop {
+  display: block; width: 100%; max-width: 52rem; margin: 0 auto 24px;
+  font: inherit; font-weight: 800; font-size: 1.02rem; cursor: pointer; text-align: left;
+  padding: 16px 52px 16px 20px; border-radius: var(--rand); position: relative;
+  border: 2px solid var(--kleur-donker); background: #fff; color: var(--kleur-donker);
+}
+.hm-tekstknop:hover { background: #eef0ff; }
+.hm-tekstknop:focus-visible { outline: 3px solid var(--kleur-hoofd); outline-offset: 2px; }
+.hm-tekstknop::after {
+  content: "+"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%);
+  font-size: 1.5rem; line-height: 1; color: var(--kleur-hoofd); font-weight: 700;
+}
+.hm-tekstknop-open { background: var(--kleur-donker); color: #fff; margin-bottom: 12px; }
+.hm-tekstknop-open:hover { background: #0a046b; }
+.hm-tekstknop-open::after { content: "\2013"; color: #fff; }

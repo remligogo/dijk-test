@@ -746,6 +746,57 @@ function scoutCheck(inhoudEl) {
 }
 
 /* ============================================================
+   De volledige tekst inklappen
+   ------------------------------------------------------------
+   Op pagina's met een hulpmiddel staat het antwoord bovenaan.
+   De volledige tekst blijft eronder staan, maar ingeklapt, zodat
+   je niet meteen tegen een lap tekst aankijkt.
+   ============================================================ */
+function vouwHeleTekst(inhoudEl) {
+  if (!inhoudEl || inhoudEl.dataset.vouwbaar === "ja") return;
+  inhoudEl.dataset.vouwbaar = "ja";
+
+  /* textContent, niet innerText: delen die al ingeklapt zijn tellen anders niet mee. */
+  const woorden = (inhoudEl.textContent || "").trim().split(/\s+/).filter(Boolean).length;
+  const aantal = woorden.toLocaleString("nl-NL");
+
+  const knop = maakEl("button", "hm-tekstknop");
+  knop.type = "button";
+  if (!inhoudEl.id) inhoudEl.id = "pagina-inhoud";
+  knop.setAttribute("aria-controls", inhoudEl.id);
+
+  function zet(open) {
+    inhoudEl.hidden = !open;
+    knop.setAttribute("aria-expanded", open ? "true" : "false");
+    knop.textContent = open
+      ? "Volledige tekst verbergen"
+      : "Lees de volledige tekst (" + aantal + " woorden)";
+    knop.classList.toggle("hm-tekstknop-open", open);
+  }
+  knop.addEventListener("click", () => zet(inhoudEl.hidden));
+
+  inhoudEl.parentNode.insertBefore(knop, inhoudEl);
+  zet(false);
+
+  /* Komt iemand binnen op een plek in de tekst, of zoekt de browser
+     erin, dan klappen we hem alsnog open. */
+  if (location.hash) zet(true);
+}
+
+/* Op deze pagina's wordt de volledige tekst ingeklapt. Gedragscodes
+   staat er bewust niet bij: die heeft tabbladen, en dan zou het
+   tabblad zelf ook verdwijnen. */
+const TEKST_INKLAPPEN = [
+  "leden/contributie",
+  "leden/stadspas",
+  "leden/uitschrijven-overschrijven",
+  "clubinfo/opleidingsvisie",
+  "clubinfo/sportiviteit-en-respect",
+  "clubinfo/het-dijkgilde",
+  "overig/protocol-scouts"
+];
+
+/* ============================================================
    Welke pagina krijgt welk hulpmiddel
    ============================================================ */
 const HULPMIDDELEN = {
@@ -775,6 +826,9 @@ function zetHulpmiddelNeer(slug, inhoudEl) {
   } catch (fout) {
     // Gaat er iets mis in een hulpmiddel, dan blijft de tekst gewoon staan.
     console.error("Hulpmiddel mislukt voor " + slug, fout);
+  }
+  if (TEKST_INKLAPPEN.includes(slug)) {
+    try { vouwHeleTekst(inhoudEl); } catch (fout) { console.error("Inklappen mislukt", fout); }
   }
 }
 
