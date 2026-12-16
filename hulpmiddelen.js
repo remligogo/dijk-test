@@ -492,13 +492,28 @@ const HULPMIDDELEN = {
     "Zoek in de richtlijn voor het sanctiebeleid")
 };
 
-window.naPaginaGeladen = function (slug, inhoudEl) {
+const alGedaan = new WeakSet();
+
+function zetHulpmiddelNeer(slug, inhoudEl) {
+  if (!inhoudEl || alGedaan.has(inhoudEl)) return;
   const maak = HULPMIDDELEN[slug];
   if (!maak) return;
+  alGedaan.add(inhoudEl);
   try {
     maak(inhoudEl);
   } catch (fout) {
     // Gaat er iets mis in een hulpmiddel, dan blijft de tekst gewoon staan.
     console.error("Hulpmiddel mislukt voor " + slug, fout);
   }
-};
+}
+
+/* pagina.js meldt op twee manieren dat de tekst klaar is. Welke van de
+   twee bestanden het eerst wordt ingeladen, verschilt per bezoek, dus
+   luisteren we naar allebei. */
+document.addEventListener("pagina-geladen", (e) => {
+  zetHulpmiddelNeer(e.detail.slug, e.detail.element);
+});
+if (window.paginaKlaar) {
+  zetHulpmiddelNeer(window.paginaKlaar.slug, window.paginaKlaar.element);
+}
+window.naPaginaGeladen = zetHulpmiddelNeer;

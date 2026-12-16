@@ -25,10 +25,15 @@ if (!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(naam)) {
       maakMarkdown(tekst, inhoudEl);
       /* Sommige pagina's krijgen er een hulpmiddel bij: een rekenhulp,
          een wijzer of tabbladen. Die staan in hulpmiddelen.js en worden
-         hier aangeroepen. De tekst zelf blijft gewoon in Pages CMS staan. */
-      if (typeof window.naPaginaGeladen === "function") {
-        window.naPaginaGeladen(naam, inhoudEl);
-      }
+         hier aangeroepen. De tekst zelf blijft gewoon in Pages CMS staan.
+
+         We melden het op twee manieren, want de tekst kan al binnen zijn
+         voordat hulpmiddelen.js is ingeladen. Wie het eerst klaar is,
+         laat een berichtje achter voor de ander. */
+      window.paginaKlaar = { slug: naam, element: inhoudEl };
+      document.dispatchEvent(new CustomEvent("pagina-geladen", {
+        detail: { slug: naam, element: inhoudEl }
+      }));
     })
     .catch(() => toonFout("Deze pagina bestaat niet of kon niet worden geladen."));
 }
